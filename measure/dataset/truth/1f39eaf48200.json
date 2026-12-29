@@ -1,0 +1,52 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 302,
+   "text": "sure"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 294,
+   "text": "it's on the bill here, um"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 294,
+   "text": "policy number A W"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 385,
+   "text": "four eight four oh"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 852,
+   "text": "double five one six"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "I got a past due notice and wanted to sort it out"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    45,
+    87
+   ],
+   "span_written": [
+    45,
+    55
+   ],
+   "type": "policy_number",
+   "value": "AW48405516"
+  }
+ ],
+ "template_id": "billing_payment-05",
+ "text": "sure it's on the bill here, um policy number A W four eight four oh double five one six I got a past due notice and wanted to sort it out",
+ "utt_id": "1f39eaf48200",
+ "written": "Sure it's on the bill here, um policy number AW48405516 I got a past due notice and wanted to sort it out."
+}

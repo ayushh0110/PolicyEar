@@ -1,0 +1,79 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 317,
+   "text": "okay, so"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 388,
+   "text": "VIN is two tango one"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 378,
+   "text": "five tango bravo x-ray lima six"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 441,
+   "text": "sierra x-ray five one seven one four nine"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 386,
+   "text": "and, uh, the policy I want it on"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 369,
+   "text": "that's K G"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 366,
+   "text": "five five nine eight"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 765,
+   "text": "four six three five"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "I think that's my auto policy, I have homeowners with you too"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    16,
+    103
+   ],
+   "span_written": [
+    16,
+    33
+   ],
+   "type": "vin",
+   "value": "2T15TBXL6SX517149"
+  },
+  {
+   "span_spoken": [
+    144,
+    188
+   ],
+   "span_written": [
+    74,
+    84
+   ],
+   "type": "policy_number",
+   "value": "KG55984635"
+  }
+ ],
+ "template_id": "policy_change-07",
+ "text": "okay, so VIN is two tango one five tango bravo x-ray lima six sierra x-ray five one seven one four nine and, uh, the policy I want it on that's K G five five nine eight four six three five I think that's my auto policy, I have homeowners with you too",
+ "utt_id": "b04e7fba9170",
+ "written": "Okay, so VIN is 2T15TBXL6SX517149 and, uh, the policy I want it on that's KG55984635 I think that's my auto policy, I have homeowners with you too."
+}

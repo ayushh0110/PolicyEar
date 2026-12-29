@@ -1,0 +1,69 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 386,
+   "text": "okay"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 266,
+   "text": "date of birth, March seventh nineteen forty nine"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 367,
+   "text": "and, um, my Medicare ID, let me see"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 327,
+   "text": "three mike foxtrot"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 424,
+   "text": "four x-ray november five"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 843,
+   "text": "hotel uniform two two"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "my husband's on a different plan, just so you know"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    20,
+    53
+   ],
+   "span_written": [
+    20,
+    33
+   ],
+   "type": "dob",
+   "value": "1949-03-07"
+  },
+  {
+   "span_spoken": [
+    90,
+    155
+   ],
+   "span_written": [
+    70,
+    81
+   ],
+   "type": "mbi",
+   "value": "3MF4XN5HU22"
+  }
+ ],
+ "template_id": "medicare_intake-12",
+ "text": "okay date of birth, March seventh nineteen forty nine and, um, my Medicare ID, let me see three mike foxtrot four x-ray november five hotel uniform two two my husband's on a different plan, just so you know",
+ "utt_id": "9b3e978fc12a",
+ "written": "Okay date of birth, March 7, 1949 and, um, my Medicare ID, let me see 3MF4XN5HU22 my husband's on a different plan, just so you know."
+}

@@ -1,0 +1,52 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 427,
+   "text": "alright, um"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 441,
+   "text": "I have the card right here, so"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 250,
+   "text": "it says six yankee five"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 320,
+   "text": "two whiskey nine one"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 753,
+   "text": "juliet kilo eight three"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "I'm looking at it right now"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    51,
+    111
+   ],
+   "span_written": [
+    51,
+    62
+   ],
+   "type": "mbi",
+   "value": "6Y52W91JK83"
+  }
+ ],
+ "template_id": "medicare_intake-13",
+ "text": "alright, um I have the card right here, so it says six yankee five two whiskey nine one juliet kilo eight three I'm looking at it right now",
+ "utt_id": "efc20578a682",
+ "written": "Alright, um I have the card right here, so it says 6Y52W91JK83 I'm looking at it right now."
+}

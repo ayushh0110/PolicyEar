@@ -1,0 +1,91 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 424,
+   "text": "okay, yes"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 386,
+   "text": "I was born the ninth of November, fifty eight"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 255,
+   "text": "and, um, my Medicare number, the card's in my purse, here it is"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 366,
+   "text": "seven D five three"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 343,
+   "text": "N two six"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 379,
+   "text": "P X two two"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 405,
+   "text": "and, uh, the ZIP"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 835,
+   "text": "should be zero seven three eight seven"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "I'm calling about the plans in my area"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    21,
+    55
+   ],
+   "span_written": [
+    21,
+    45
+   ],
+   "type": "dob",
+   "value": "1958-11-09"
+  },
+  {
+   "span_spoken": [
+    120,
+    160
+   ],
+   "span_written": [
+    110,
+    123
+   ],
+   "type": "mbi",
+   "value": "7D53N26PX22"
+  },
+  {
+   "span_spoken": [
+    188,
+    216
+   ],
+   "span_written": [
+    151,
+    156
+   ],
+   "type": "zip",
+   "value": "07387"
+  }
+ ],
+ "template_id": "medicare_intake-15",
+ "text": "okay, yes I was born the ninth of November, fifty eight and, um, my Medicare number, the card's in my purse, here it is seven D five three N two six P X two two and, uh, the ZIP should be zero seven three eight seven I'm calling about the plans in my area",
+ "utt_id": "a49df61aa326",
+ "written": "Okay, yes I was born the 9th of November, '58 and, um, my Medicare number, the card's in my purse, here it is 7D53-N26-PX22 and, uh, the ZIP should be 07387 I'm calling about the plans in my area."
+}

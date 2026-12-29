@@ -1,0 +1,72 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "policyear"
+version = "0.1.0"
+description = "Scores speech-to-text on insurance slot values over phone audio, counts format-valid wrong values, and gates pipeline changes on them"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=1.26",
+    "scipy>=1.11",
+    "jiwer==4.0.0",          # pinned so WER numbers are comparable across machines
+    "regex>=2023.0",         # needed by the vendored Whisper EnglishTextNormalizer
+    "more-itertools>=10.0",  # needed by the vendored Whisper EnglishTextNormalizer
+]
+
+[project.optional-dependencies]
+# Runs here (PyPI only): eSpeak NG via ctypes, PocketSphinx with its bundled en-us model.
+sandbox = ["espeakng-loader>=0.2.4", "pocketsphinx>=5.0"]
+# Runs on a machine that can fetch Hugging Face weights (Kokoro-82M, faster-whisper *.en). kokoro: Python 3.10 to
+# 3.12 only. Pinned to the versions the first reference measurement ran with (measure/day1/timing.json, packages; Dec 25).
+# misaki[en] also installs spacy-curated-transformers, which fails to import on torch 2.16 and is not used:
+# `make venv-reference` uninstalls it (MEASURE.md). spaCy's en_core_web_sm comes from `--fetch`, not from here.
+reference = [
+    "kokoro==0.9.4", "misaki[en]==0.9.4", "torch==2.16.0", "transformers==5.27.1", "huggingface-hub==2.8.0",
+    "faster-whisper==1.2.1", "ctranslate2==4.9.5", "spacy==3.8.21", "thinc==10.0.0", "phonemizer-fork==3.3.2",
+    "espeakng-loader==0.2.4", "numpy==2.5.5", "soundfile==0.14.0",
+]
+dev = ["pytest>=8", "ruff>=0.6", "mypy>=1.10"]
+
+[project.scripts]
+policyear = "policyear.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+policyear = ["data/*.json", "whisper_normalizer/*.json"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+extend-exclude = ["src/policyear/whisper_normalizer/basic.py", "src/policyear/whisper_normalizer/english.py"]  # vendored unchanged
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "SIM"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["policyear"]
+
+[tool.mypy]
+python_version = "3.11"
+files = ["src/policyear", "tests"]
+exclude = ["src/policyear/whisper_normalizer/(basic|english)\\.py"]
+warn_unused_ignores = true
+warn_redundant_casts = true
+
+[[tool.mypy.overrides]]
+module = ["policyear.*"]
+disallow_untyped_defs = true
+
+[[tool.mypy.overrides]]
+module = ["jiwer.*", "scipy.*", "pocketsphinx.*", "espeakng_loader.*", "policyear.whisper_normalizer.english",
+          "faster_whisper.*", "kokoro.*", "torch.*", "huggingface_hub.*"]
+ignore_missing_imports = true
+follow_imports = "skip"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-p no:cacheprovider"

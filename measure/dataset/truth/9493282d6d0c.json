@@ -1,0 +1,52 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 339,
+   "text": "alright, um"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 314,
+   "text": "I have the card right here, so"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 312,
+   "text": "it says five K T three"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 334,
+   "text": "M one one"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 755,
+   "text": "Q D six four"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "I'm looking at it right now"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    51,
+    88
+   ],
+   "span_written": [
+    51,
+    64
+   ],
+   "type": "mbi",
+   "value": "5KT3M11QD64"
+  }
+ ],
+ "template_id": "medicare_intake-13",
+ "text": "alright, um I have the card right here, so it says five K T three M one one Q D six four I'm looking at it right now",
+ "utt_id": "9493282d6d0c",
+ "written": "Alright, um I have the card right here, so it says 5KT3-M11-QD64 I'm looking at it right now."
+}

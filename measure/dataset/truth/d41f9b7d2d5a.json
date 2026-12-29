@@ -1,0 +1,69 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 279,
+   "text": "yeah"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 339,
+   "text": "my insurance now is through Veloria Assurance"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 441,
+   "text": "and, well, the car I need covered, the VIN is"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 260,
+   "text": "two T one V W"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 295,
+   "text": "X V W six two"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 757,
+   "text": "D oh nine double six seven nine"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "it's a used car I'm buying this weekend"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    33,
+    50
+   ],
+   "span_written": [
+    33,
+    50
+   ],
+   "type": "carrier",
+   "value": "Veloria Assurance"
+  },
+  {
+   "span_spoken": [
+    97,
+    156
+   ],
+   "span_written": [
+    97,
+    114
+   ],
+   "type": "vin",
+   "value": "2T1VWXVW62D096679"
+  }
+ ],
+ "template_id": "quote_intake-16",
+ "text": "yeah my insurance now is through Veloria Assurance and, well, the car I need covered, the VIN is two T one V W X V W six two D oh nine double six seven nine it's a used car I'm buying this weekend",
+ "utt_id": "d41f9b7d2d5a",
+ "written": "Yeah my insurance now is through Veloria Assurance and, well, the car I need covered, the VIN is 2T1VWXVW62D096679 it's a used car I'm buying this weekend."
+}

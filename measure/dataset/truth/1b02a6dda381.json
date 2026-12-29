@@ -1,0 +1,37 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 446,
+   "text": "well, um"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 801,
+   "text": "my birthday's the twenty eighth of September, fifty one"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "I am new to Medicare, so bear with me"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    23,
+    64
+   ],
+   "span_written": [
+    23,
+    49
+   ],
+   "type": "dob",
+   "value": "1951-09-28"
+  }
+ ],
+ "template_id": "medicare_intake-08",
+ "text": "well, um my birthday's the twenty eighth of September, fifty one I am new to Medicare, so bear with me",
+ "utt_id": "1b02a6dda381",
+ "written": "Well, um my birthday's the 28th of September, '51 I am new to Medicare, so bear with me."
+}

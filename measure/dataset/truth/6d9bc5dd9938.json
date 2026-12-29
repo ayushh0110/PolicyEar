@@ -1,0 +1,86 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 306,
+   "text": "yes, um"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 422,
+   "text": "I live in ZIP code six zero eight double four"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 356,
+   "text": "and my, uh, date of birth is"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 450,
+   "text": "oh two oh seven nineteen forty five"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 344,
+   "text": "and, well, the Medicare number, I have it written down, it's"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 450,
+   "text": "seven W seven six A six"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 824,
+   "text": "seven A V double four"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "okay, what happens next"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    27,
+    53
+   ],
+   "span_written": [
+    27,
+    32
+   ],
+   "type": "zip",
+   "value": "60844"
+  },
+  {
+   "span_spoken": [
+    83,
+    118
+   ],
+   "span_written": [
+    62,
+    72
+   ],
+   "type": "dob",
+   "value": "1945-02-07"
+  },
+  {
+   "span_spoken": [
+    180,
+    225
+   ],
+   "span_written": [
+    134,
+    145
+   ],
+   "type": "mbi",
+   "value": "7W76A67AV44"
+  }
+ ],
+ "template_id": "medicare_intake-10",
+ "text": "yes, um I live in ZIP code six zero eight double four and my, uh, date of birth is oh two oh seven nineteen forty five and, well, the Medicare number, I have it written down, it's seven W seven six A six seven A V double four okay, what happens next",
+ "utt_id": "6d9bc5dd9938",
+ "written": "Yes, um I live in ZIP code 60844 and my, uh, date of birth is 02/07/1945 and, well, the Medicare number, I have it written down, it's 7W76A67AV44 okay, what happens next."
+}

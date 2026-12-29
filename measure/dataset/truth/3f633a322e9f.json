@@ -1,0 +1,106 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 272,
+   "text": "um, yeah"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 258,
+   "text": "policy number seven three"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 371,
+   "text": "M E"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 251,
+   "text": "double five two"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 435,
+   "text": "five eight seven"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 359,
+   "text": "and, I mean, we moved last month, so"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 319,
+   "text": "the garaging ZIP is now oh seven oh six seven"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 362,
+   "text": "and the car we're adding, uh, the VIN is"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 314,
+   "text": "one G one"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 341,
+   "text": "K L S J nine eight"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 792,
+   "text": "eight M double three seven oh nine eight"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "sorry, I know that's a lot"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    23,
+    71
+   ],
+   "span_written": [
+    23,
+    33
+   ],
+   "type": "policy_number",
+   "value": "73ME552587"
+  },
+  {
+   "span_spoken": [
+    133,
+    154
+   ],
+   "span_written": [
+    95,
+    100
+   ],
+   "type": "zip",
+   "value": "07067"
+  },
+  {
+   "span_spoken": [
+    196,
+    265
+   ],
+   "span_written": [
+    142,
+    159
+   ],
+   "type": "vin",
+   "value": "1G1KLSJ988M337098"
+  }
+ ],
+ "template_id": "policy_change-08",
+ "text": "um, yeah policy number seven three M E double five two five eight seven and, I mean, we moved last month, so the garaging ZIP is now oh seven oh six seven and the car we're adding, uh, the VIN is one G one K L S J nine eight eight M double three seven oh nine eight sorry, I know that's a lot",
+ "utt_id": "3f633a322e9f",
+ "written": "Um, yeah policy number 73ME552587 and, I mean, we moved last month, so the garaging ZIP is now 07067 and the car we're adding, uh, the VIN is 1G1KLSJ988M337098 sorry, I know that's a lot."
+}

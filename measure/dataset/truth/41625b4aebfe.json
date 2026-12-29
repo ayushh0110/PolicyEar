@@ -1,0 +1,69 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 252,
+   "text": "yeah, um"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 335,
+   "text": "I moved to one six double one three"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 401,
+   "text": "and, uh, it's for the, like, the Honda, the VIN is"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 300,
+   "text": "J H M"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 370,
+   "text": "P two T D H eight"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 896,
+   "text": "C E double three six two three six"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "the other car stays where it is"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    20,
+    44
+   ],
+   "span_written": [
+    20,
+    25
+   ],
+   "type": "zip",
+   "value": "16113"
+  },
+  {
+   "span_spoken": [
+    96,
+    154
+   ],
+   "span_written": [
+    77,
+    94
+   ],
+   "type": "vin",
+   "value": "JHMP2TDH8CE336236"
+  }
+ ],
+ "template_id": "policy_change-05",
+ "text": "yeah, um I moved to one six double one three and, uh, it's for the, like, the Honda, the VIN is J H M P two T D H eight C E double three six two three six the other car stays where it is",
+ "utt_id": "41625b4aebfe",
+ "written": "Yeah, um I moved to 16113 and, uh, it's for the, like, the Honda, the VIN is JHMP2TDH8CE336236 the other car stays where it is."
+}

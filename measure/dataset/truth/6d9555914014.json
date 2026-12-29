@@ -1,0 +1,52 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 447,
+   "text": "hi, okay"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 338,
+   "text": "hang on, it's on my card here, um"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 410,
+   "text": "it should be A F S"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 416,
+   "text": "double four six"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 755,
+   "text": "six seven eight one"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "I'm calling because I need to make a change"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    56,
+    97
+   ],
+   "span_written": [
+    56,
+    66
+   ],
+   "type": "policy_number",
+   "value": "AFS4466781"
+  }
+ ],
+ "template_id": "policy_change-06",
+ "text": "hi, okay hang on, it's on my card here, um it should be A F S double four six six seven eight one I'm calling because I need to make a change",
+ "utt_id": "6d9555914014",
+ "written": "Hi, okay hang on, it's on my card here, um it should be AFS4466781 I'm calling because I need to make a change."
+}

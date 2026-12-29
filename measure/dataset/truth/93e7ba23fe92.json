@@ -1,0 +1,69 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 313,
+   "text": "well"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 389,
+   "text": "I was born February twenty third nineteen thirty seven"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 268,
+   "text": "and the, um, the Medicare number, hold on, I need my glasses"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 310,
+   "text": "it's one golf hotel"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 340,
+   "text": "nine tango golf eight"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 868,
+   "text": "romeo golf one five"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "I hope I read that right"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    16,
+    59
+   ],
+   "span_written": [
+    16,
+    33
+   ],
+   "type": "dob",
+   "value": "1937-02-23"
+  },
+  {
+   "span_spoken": [
+    126,
+    182
+   ],
+   "span_written": [
+    100,
+    111
+   ],
+   "type": "mbi",
+   "value": "1GH9TG8RG15"
+  }
+ ],
+ "template_id": "medicare_intake-02",
+ "text": "well I was born February twenty third nineteen thirty seven and the, um, the Medicare number, hold on, I need my glasses it's one golf hotel nine tango golf eight romeo golf one five I hope I read that right",
+ "utt_id": "93e7ba23fe92",
+ "written": "Well I was born February 23, 1937 and the, um, the Medicare number, hold on, I need my glasses it's 1GH9TG8RG15 I hope I read that right."
+}

@@ -1,0 +1,91 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 281,
+   "text": "alright"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 366,
+   "text": "my date of birth is November second nineteen forty seven"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 412,
+   "text": "and I'm at, um"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 335,
+   "text": "oh double six three two"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 295,
+   "text": "and you wanted the Medicare number too, right, okay, it's"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 365,
+   "text": "five november three"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 330,
+   "text": "three echo one three"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 860,
+   "text": "charlie mike one zero"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "that's everything on the card"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    28,
+    64
+   ],
+   "span_written": [
+    28,
+    44
+   ],
+   "type": "dob",
+   "value": "1947-11-02"
+  },
+  {
+   "span_spoken": [
+    80,
+    103
+   ],
+   "span_written": [
+    60,
+    65
+   ],
+   "type": "zip",
+   "value": "06632"
+  },
+  {
+   "span_spoken": [
+    162,
+    224
+   ],
+   "span_written": [
+    124,
+    135
+   ],
+   "type": "mbi",
+   "value": "5N33E13CM10"
+  }
+ ],
+ "template_id": "medicare_intake-06",
+ "text": "alright my date of birth is November second nineteen forty seven and I'm at, um oh double six three two and you wanted the Medicare number too, right, okay, it's five november three three echo one three charlie mike one zero that's everything on the card",
+ "utt_id": "1effa220a119",
+ "written": "Alright my date of birth is November 2, 1947 and I'm at, um 06632 and you wanted the Medicare number too, right, okay, it's 5N33E13CM10 that's everything on the card."
+}

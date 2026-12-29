@@ -1,0 +1,101 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 350,
+   "text": "okay, um, hi"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 365,
+   "text": "policy number is A V"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 286,
+   "text": "nine nine seven"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 266,
+   "text": "Y six six nine six"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 285,
+   "text": "and I sold my old car and got a new one, uh, the VIN"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 418,
+   "text": "it's J H M five V P"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 417,
+   "text": "N P five G F"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 360,
+   "text": "seven three four seven two six"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 270,
+   "text": "and, like, it's parked at"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 729,
+   "text": "ZIP oh one eight one four"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "same as before, nothing changed there"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    30,
+    68
+   ],
+   "span_written": [
+    30,
+    40
+   ],
+   "type": "policy_number",
+   "value": "AV997Y6696"
+  },
+  {
+   "span_spoken": [
+    127,
+    185
+   ],
+   "span_written": [
+    99,
+    116
+   ],
+   "type": "vin",
+   "value": "JHM5VPNP5GF734726"
+  },
+  {
+   "span_spoken": [
+    216,
+    237
+   ],
+   "span_written": [
+    147,
+    152
+   ],
+   "type": "zip",
+   "value": "01814"
+  }
+ ],
+ "template_id": "policy_change-15",
+ "text": "okay, um, hi policy number is A V nine nine seven Y six six nine six and I sold my old car and got a new one, uh, the VIN it's J H M five V P N P five G F seven three four seven two six and, like, it's parked at ZIP oh one eight one four same as before, nothing changed there",
+ "utt_id": "e461b4f3e7f0",
+ "written": "Okay, um, hi policy number is AV997Y6696 and I sold my old car and got a new one, uh, the VIN it's JHM5VPNP5GF734726 and, like, it's parked at ZIP 01814 same as before, nothing changed there."
+}

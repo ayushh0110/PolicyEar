@@ -1,0 +1,47 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 362,
+   "text": "sure, um"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 251,
+   "text": "the VIN on the new truck is one N four five C"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 369,
+   "text": "C G X X F"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 874,
+   "text": "N double four six nine six six"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "and I'm trading in the old car, so take that off please"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    37,
+    95
+   ],
+   "span_written": [
+    37,
+    54
+   ],
+   "type": "vin",
+   "value": "1N45CCGXXFN446966"
+  }
+ ],
+ "template_id": "policy_change-03",
+ "text": "sure, um the VIN on the new truck is one N four five C C G X X F N double four six nine six six and I'm trading in the old car, so take that off please",
+ "utt_id": "1051a50dca77",
+ "written": "Sure, um the VIN on the new truck is 1N45CCGXXFN446966 and I'm trading in the old car, so take that off please."
+}

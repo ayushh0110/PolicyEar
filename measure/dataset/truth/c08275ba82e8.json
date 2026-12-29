@@ -1,0 +1,91 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 418,
+   "text": "okay so"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 250,
+   "text": "Medicare number seven V T"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 256,
+   "text": "nine R G five"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 317,
+   "text": "Y U zero two"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 307,
+   "text": "um, date of birth"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 390,
+   "text": "the twenty sixth of February, forty five"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 250,
+   "text": "and, uh, I live in"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 775,
+   "text": "ZIP code oh three double seven one"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "my daughter usually helps me with this stuff"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    24,
+    60
+   ],
+   "span_written": [
+    24,
+    35
+   ],
+   "type": "mbi",
+   "value": "7VT9RG5YU02"
+  },
+  {
+   "span_spoken": [
+    79,
+    119
+   ],
+   "span_written": [
+    54,
+    79
+   ],
+   "type": "dob",
+   "value": "1945-02-26"
+  },
+  {
+   "span_spoken": [
+    148,
+    173
+   ],
+   "span_written": [
+    108,
+    113
+   ],
+   "type": "zip",
+   "value": "03771"
+  }
+ ],
+ "template_id": "medicare_intake-04",
+ "text": "okay so Medicare number seven V T nine R G five Y U zero two um, date of birth the twenty sixth of February, forty five and, uh, I live in ZIP code oh three double seven one my daughter usually helps me with this stuff",
+ "utt_id": "c08275ba82e8",
+ "written": "Okay so Medicare number 7VT9RG5YU02 um, date of birth the 26th of February, '45 and, uh, I live in ZIP code 03771 my daughter usually helps me with this stuff."
+}

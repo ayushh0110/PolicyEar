@@ -1,0 +1,47 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 256,
+   "text": "sure, um"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 257,
+   "text": "the VIN on the new truck is five Y as in yellow J as in john two nine"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 278,
+   "text": "B as in boy three seven oh R as in robert"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 709,
+   "text": "S as in sam double two double one five four"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "and I'm trading in the old car, so take that off please"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    37,
+    164
+   ],
+   "span_written": [
+    37,
+    54
+   ],
+   "type": "vin",
+   "value": "5YJ29B370RS221154"
+  }
+ ],
+ "template_id": "policy_change-03",
+ "text": "sure, um the VIN on the new truck is five Y as in yellow J as in john two nine B as in boy three seven oh R as in robert S as in sam double two double one five four and I'm trading in the old car, so take that off please",
+ "utt_id": "7110f514cb14",
+ "written": "Sure, um the VIN on the new truck is 5YJ29B370RS221154 and I'm trading in the old car, so take that off please."
+}

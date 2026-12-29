@@ -1,0 +1,81 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 408,
+   "text": "well, let me see"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 316,
+   "text": "deductible would be two thousand dollars"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 443,
+   "text": "and my, uh, date of birth"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 401,
+   "text": "it's the twenty fourth of June, eighty five"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 293,
+   "text": "and I'm with, um"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 841,
+   "text": "Calloway Ridge Insurance"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "right now, yeah, that's all of it"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    37,
+    57
+   ],
+   "span_written": [
+    37,
+    43
+   ],
+   "type": "deductible",
+   "value": "2000"
+  },
+  {
+   "span_spoken": [
+    89,
+    127
+   ],
+   "span_written": [
+    75,
+    96
+   ],
+   "type": "dob",
+   "value": "1985-06-24"
+  },
+  {
+   "span_spoken": [
+    145,
+    169
+   ],
+   "span_written": [
+    114,
+    138
+   ],
+   "type": "carrier",
+   "value": "Calloway Ridge Insurance"
+  }
+ ],
+ "template_id": "quote_intake-13",
+ "text": "well, let me see deductible would be two thousand dollars and my, uh, date of birth it's the twenty fourth of June, eighty five and I'm with, um Calloway Ridge Insurance right now, yeah, that's all of it",
+ "utt_id": "d503220403db",
+ "written": "Well, let me see deductible would be $2,000 and my, uh, date of birth it's the 24th of June, '85 and I'm with, um Calloway Ridge Insurance right now, yeah, that's all of it."
+}

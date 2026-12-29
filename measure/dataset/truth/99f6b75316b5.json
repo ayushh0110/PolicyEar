@@ -1,0 +1,69 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 315,
+   "text": "yeah, hi"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 410,
+   "text": "my policy number is two nine six"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 365,
+   "text": "T one five zero"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 401,
+   "text": "nine one five"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 323,
+   "text": "and I want to, um, pay"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 861,
+   "text": "two hundred one dollars and fifty two cents"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "that's the full balance I think"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    29,
+    71
+   ],
+   "span_written": [
+    29,
+    39
+   ],
+   "type": "policy_number",
+   "value": "296T150915"
+  },
+  {
+   "span_spoken": [
+    95,
+    138
+   ],
+   "span_written": [
+    63,
+    70
+   ],
+   "type": "amount",
+   "value": "201.52"
+  }
+ ],
+ "template_id": "billing_payment-01",
+ "text": "yeah, hi my policy number is two nine six T one five zero nine one five and I want to, um, pay two hundred one dollars and fifty two cents that's the full balance I think",
+ "utt_id": "99f6b75316b5",
+ "written": "Yeah, hi my policy number is 296T150915 and I want to, um, pay $201.52 that's the full balance I think."
+}

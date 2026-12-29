@@ -1,0 +1,69 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 424,
+   "text": "yeah so"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 351,
+   "text": "I want to put one hundred forty three dollars and ninety cents on it"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 310,
+   "text": "and, like, that's for policy"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 393,
+   "text": "D as in david triple two"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 433,
+   "text": "four five seven"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 841,
+   "text": "seven four four"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "same card as last time please"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    22,
+    70
+   ],
+   "span_written": [
+    22,
+    29
+   ],
+   "type": "amount",
+   "value": "143.90"
+  },
+  {
+   "span_spoken": [
+    106,
+    162
+   ],
+   "span_written": [
+    65,
+    75
+   ],
+   "type": "policy_number",
+   "value": "D222457744"
+  }
+ ],
+ "template_id": "billing_payment-06",
+ "text": "yeah so I want to put one hundred forty three dollars and ninety cents on it and, like, that's for policy D as in david triple two four five seven seven four four same card as last time please",
+ "utt_id": "fce692caa709",
+ "written": "Yeah so I want to put $143.90 on it and, like, that's for policy D222457744 same card as last time please."
+}

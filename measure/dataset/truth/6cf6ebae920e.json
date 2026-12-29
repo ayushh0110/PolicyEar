@@ -1,0 +1,106 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 410,
+   "text": "okay, um, hi"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 435,
+   "text": "policy number is Y J A"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 352,
+   "text": "one nine six"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 344,
+   "text": "one four eight seven"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 259,
+   "text": "and I sold my old car and got a new one, uh, the VIN"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 303,
+   "text": "it's two T one Z"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 386,
+   "text": "F G E zero"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 328,
+   "text": "two five H four"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 295,
+   "text": "one eight nine five five"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 391,
+   "text": "and, like, it's parked at"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 725,
+   "text": "ZIP zero two eight four nine"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "same as before, nothing changed there"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    30,
+    69
+   ],
+   "span_written": [
+    30,
+    40
+   ],
+   "type": "policy_number",
+   "value": "YJA1961487"
+  },
+  {
+   "span_spoken": [
+    128,
+    191
+   ],
+   "span_written": [
+    99,
+    116
+   ],
+   "type": "vin",
+   "value": "2T1ZFGE025H418955"
+  },
+  {
+   "span_spoken": [
+    222,
+    246
+   ],
+   "span_written": [
+    147,
+    152
+   ],
+   "type": "zip",
+   "value": "02849"
+  }
+ ],
+ "template_id": "policy_change-15",
+ "text": "okay, um, hi policy number is Y J A one nine six one four eight seven and I sold my old car and got a new one, uh, the VIN it's two T one Z F G E zero two five H four one eight nine five five and, like, it's parked at ZIP zero two eight four nine same as before, nothing changed there",
+ "utt_id": "6cf6ebae920e",
+ "written": "Okay, um, hi policy number is YJA1961487 and I sold my old car and got a new one, uh, the VIN it's 2T1ZFGE025H418955 and, like, it's parked at ZIP 02849 same as before, nothing changed there."
+}

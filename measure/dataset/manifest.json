@@ -1,0 +1,16 @@
+{
+ "counts": {
+  "dev": 100,
+  "heldout": 100
+ },
+ "n": 200,
+ "redrawn": {
+  "billing_payment": 0,
+  "medicare_intake": 0,
+  "policy_change": 8,
+  "quote_intake": 2
+ },
+ "seed": 0,
+ "templates_sha256": "24d2fc585325047880742440d5be80a176696c65930d2e860f21943e2f5e21f6",
+ "utterances_sha256": "1563adc5c80536746be5fccc45e397b368ee585f4034caaa9616a94560681125"
+}

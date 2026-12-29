@@ -1,0 +1,64 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 368,
+   "text": "yeah, um"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 325,
+   "text": "my ZIP is oh three one five one"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 429,
+   "text": "and, like, the Medicare ID, it's kind of long, it's"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 414,
+   "text": "five W two one K F"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 895,
+   "text": "nine N Q eight nine"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "thank you, dear"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    19,
+    40
+   ],
+   "span_written": [
+    19,
+    24
+   ],
+   "type": "zip",
+   "value": "03151"
+  },
+  {
+   "span_spoken": [
+    93,
+    131
+   ],
+   "span_written": [
+    77,
+    88
+   ],
+   "type": "mbi",
+   "value": "5W21KF9NQ89"
+  }
+ ],
+ "template_id": "medicare_intake-05",
+ "text": "yeah, um my ZIP is oh three one five one and, like, the Medicare ID, it's kind of long, it's five W two one K F nine N Q eight nine thank you, dear",
+ "utt_id": "27b1de66e683",
+ "written": "Yeah, um my ZIP is 03151 and, like, the Medicare ID, it's kind of long, it's 5W21KF9NQ89 thank you, dear."
+}

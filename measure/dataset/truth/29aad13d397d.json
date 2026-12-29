@@ -1,0 +1,84 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 438,
+   "text": "yeah so"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 335,
+   "text": "my policy number's L V"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 276,
+   "text": "four eight double nine"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 410,
+   "text": "eight six one nine"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 287,
+   "text": "and, like, I'm replacing my car, the VIN, let me read it off the paperwork"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 329,
+   "text": "one H as in henry G as in george F as in frank"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 260,
+   "text": "nine L as in larry nine V as in victor"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 421,
+   "text": "eight five five three"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 796,
+   "text": "one one triple three"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "did I read that right"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    27,
+    72
+   ],
+   "span_written": [
+    27,
+    37
+   ],
+   "type": "policy_number",
+   "value": "LV48998619"
+  },
+  {
+   "span_spoken": [
+    148,
+    276
+   ],
+   "span_written": [
+    113,
+    130
+   ],
+   "type": "vin",
+   "value": "1HGF9L9V855311333"
+  }
+ ],
+ "template_id": "policy_change-10",
+ "text": "yeah so my policy number's L V four eight double nine eight six one nine and, like, I'm replacing my car, the VIN, let me read it off the paperwork one H as in henry G as in george F as in frank nine L as in larry nine V as in victor eight five five three one one triple three did I read that right",
+ "utt_id": "29aad13d397d",
+ "written": "Yeah so my policy number's LV48998619 and, like, I'm replacing my car, the VIN, let me read it off the paperwork 1HGF9L9V855311333 did I read that right."
+}

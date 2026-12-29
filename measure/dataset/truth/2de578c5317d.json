@@ -1,0 +1,69 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 391,
+   "text": "uh, okay"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 377,
+   "text": "the payment is three thousand seven hundred thirty nine dollars and twenty two cents"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 384,
+   "text": "and, you know, the policy"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 333,
+   "text": "it's B E H"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 382,
+   "text": "one six eight"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 771,
+   "text": "nine zero two three"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "I think autopay failed last month"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    24,
+    93
+   ],
+   "span_written": [
+    24,
+    33
+   ],
+   "type": "amount",
+   "value": "3739.22"
+  },
+  {
+   "span_spoken": [
+    125,
+    164
+   ],
+   "span_written": [
+    65,
+    75
+   ],
+   "type": "policy_number",
+   "value": "BEH1689023"
+  }
+ ],
+ "template_id": "billing_payment-10",
+ "text": "uh, okay the payment is three thousand seven hundred thirty nine dollars and twenty two cents and, you know, the policy it's B E H one six eight nine zero two three I think autopay failed last month",
+ "utt_id": "2de578c5317d",
+ "written": "Uh, okay the payment is $3,739.22 and, you know, the policy it's BEH1689023 I think autopay failed last month."
+}

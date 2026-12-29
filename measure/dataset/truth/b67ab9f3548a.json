@@ -1,0 +1,84 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 421,
+   "text": "yeah, hi"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 327,
+   "text": "my policy number, let me grab it"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 290,
+   "text": "J five zero four"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 330,
+   "text": "seven eight one"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 418,
+   "text": "seven zero six"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 449,
+   "text": "and I'm adding, um, a car I just bought, the VIN is"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 364,
+   "text": "one H G X one"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 260,
+   "text": "eight M three two E"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 869,
+   "text": "V nine nine nine one seven nine"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "I picked it up yesterday"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    42,
+    89
+   ],
+   "span_written": [
+    42,
+    52
+   ],
+   "type": "policy_number",
+   "value": "J504781706"
+  },
+  {
+   "span_spoken": [
+    142,
+    207
+   ],
+   "span_written": [
+    105,
+    122
+   ],
+   "type": "vin",
+   "value": "1HGX18M32EV999179"
+  }
+ ],
+ "template_id": "policy_change-01",
+ "text": "yeah, hi my policy number, let me grab it J five zero four seven eight one seven zero six and I'm adding, um, a car I just bought, the VIN is one H G X one eight M three two E V nine nine nine one seven nine I picked it up yesterday",
+ "utt_id": "b67ab9f3548a",
+ "written": "Yeah, hi my policy number, let me grab it J504781706 and I'm adding, um, a car I just bought, the VIN is 1HGX18M32EV999179 I picked it up yesterday."
+}

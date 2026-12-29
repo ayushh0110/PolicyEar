@@ -1,0 +1,86 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 404,
+   "text": "okay, yes"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 275,
+   "text": "I was born August fifth nineteen fifty one"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 297,
+   "text": "and, um, my Medicare number, the card's in my purse, here it is"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 290,
+   "text": "one juliet seven seven golf victor"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 327,
+   "text": "six quebec mike one zero"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 259,
+   "text": "and, uh, the ZIP"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 746,
+   "text": "should be oh six five five one"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "I'm calling about the plans in my area"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    21,
+    52
+   ],
+   "span_written": [
+    21,
+    35
+   ],
+   "type": "dob",
+   "value": "1951-08-05"
+  },
+  {
+   "span_spoken": [
+    117,
+    176
+   ],
+   "span_written": [
+    100,
+    111
+   ],
+   "type": "mbi",
+   "value": "1J77GV6QM10"
+  },
+  {
+   "span_spoken": [
+    204,
+    224
+   ],
+   "span_written": [
+    139,
+    144
+   ],
+   "type": "zip",
+   "value": "06551"
+  }
+ ],
+ "template_id": "medicare_intake-15",
+ "text": "okay, yes I was born August fifth nineteen fifty one and, um, my Medicare number, the card's in my purse, here it is one juliet seven seven golf victor six quebec mike one zero and, uh, the ZIP should be oh six five five one I'm calling about the plans in my area",
+ "utt_id": "4c42a8190f7a",
+ "written": "Okay, yes I was born August 5, 1951 and, um, my Medicare number, the card's in my purse, here it is 1J77GV6QM10 and, uh, the ZIP should be 06551 I'm calling about the plans in my area."
+}

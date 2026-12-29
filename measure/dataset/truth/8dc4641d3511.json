@@ -1,0 +1,37 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 438,
+   "text": "oh, um, yeah"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 836,
+   "text": "I have Ostrand Casualty"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "but honestly I'm not happy with them"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    20,
+    36
+   ],
+   "span_written": [
+    20,
+    36
+   ],
+   "type": "carrier",
+   "value": "Ostrand Casualty"
+  }
+ ],
+ "template_id": "quote_intake-12",
+ "text": "oh, um, yeah I have Ostrand Casualty but honestly I'm not happy with them",
+ "utt_id": "8dc4641d3511",
+ "written": "Oh, um, yeah I have Ostrand Casualty but honestly I'm not happy with them."
+}

@@ -1,0 +1,59 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 424,
+   "text": "yeah, um"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 267,
+   "text": "currently it's Dunmere Indemnity"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 266,
+   "text": "and for the deductible, I guess"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 870,
+   "text": "two fifty"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "thanks so much, have a good one"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    24,
+    41
+   ],
+   "span_written": [
+    24,
+    41
+   ],
+   "type": "carrier",
+   "value": "Dunmere Indemnity"
+  },
+  {
+   "span_spoken": [
+    74,
+    83
+   ],
+   "span_written": [
+    74,
+    78
+   ],
+   "type": "deductible",
+   "value": "250"
+  }
+ ],
+ "template_id": "quote_intake-02",
+ "text": "yeah, um currently it's Dunmere Indemnity and for the deductible, I guess two fifty thanks so much, have a good one",
+ "utt_id": "e7c81d790df1",
+ "written": "Yeah, um currently it's Dunmere Indemnity and for the deductible, I guess $250 thanks so much, have a good one."
+}

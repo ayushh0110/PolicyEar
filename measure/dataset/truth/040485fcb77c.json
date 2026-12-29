@@ -1,0 +1,101 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 272,
+   "text": "sure"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 281,
+   "text": "the vehicle I'm adding has VIN J H M"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 279,
+   "text": "K nine oh nine Z nine"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 326,
+   "text": "seven H four oh nine nine double three"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 283,
+   "text": "and, um, like, it'll be at"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 289,
+   "text": "one double eight one nine"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 277,
+   "text": "and you probably need my policy number, so, uh"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 393,
+   "text": "delta five six eight"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 404,
+   "text": "five one two"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 729,
+   "text": "seven three five"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "thanks for your help with this"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    36,
+    102
+   ],
+   "span_written": [
+    36,
+    53
+   ],
+   "type": "vin",
+   "value": "JHMK909Z97H409933"
+  },
+  {
+   "span_spoken": [
+    130,
+    155
+   ],
+   "span_written": [
+    81,
+    86
+   ],
+   "type": "zip",
+   "value": "18819"
+  },
+  {
+   "span_spoken": [
+    203,
+    253
+   ],
+   "span_written": [
+    134,
+    144
+   ],
+   "type": "policy_number",
+   "value": "D568512735"
+  }
+ ],
+ "template_id": "policy_change-13",
+ "text": "sure the vehicle I'm adding has VIN J H M K nine oh nine Z nine seven H four oh nine nine double three and, um, like, it'll be at one double eight one nine and you probably need my policy number, so, uh delta five six eight five one two seven three five thanks for your help with this",
+ "utt_id": "040485fcb77c",
+ "written": "Sure the vehicle I'm adding has VIN JHMK909Z97H409933 and, um, like, it'll be at 18819 and you probably need my policy number, so, uh D568512735 thanks for your help with this."
+}

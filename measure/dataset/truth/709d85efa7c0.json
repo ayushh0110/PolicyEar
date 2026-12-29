@@ -1,0 +1,69 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 434,
+   "text": "yeah, um, okay"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 309,
+   "text": "policy W as in william Y as in yellow"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 408,
+   "text": "eight three zero two"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 371,
+   "text": "zero two seven seven"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 448,
+   "text": "and, um, I'd like to pay, uh"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 725,
+   "text": "six hundred ninety six dollars and ninety one cents"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "whatever the minimum due is, I think that's it"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    22,
+    94
+   ],
+   "span_written": [
+    22,
+    32
+   ],
+   "type": "policy_number",
+   "value": "WY83020277"
+  },
+  {
+   "span_spoken": [
+    124,
+    175
+   ],
+   "span_written": [
+    62,
+    69
+   ],
+   "type": "amount",
+   "value": "696.91"
+  }
+ ],
+ "template_id": "billing_payment-11",
+ "text": "yeah, um, okay policy W as in william Y as in yellow eight three zero two zero two seven seven and, um, I'd like to pay, uh six hundred ninety six dollars and ninety one cents whatever the minimum due is, I think that's it",
+ "utt_id": "709d85efa7c0",
+ "written": "Yeah, um, okay policy WY83020277 and, um, I'd like to pay, uh $696.91 whatever the minimum due is, I think that's it."
+}

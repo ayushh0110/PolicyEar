@@ -1,0 +1,84 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 422,
+   "text": "yeah, hi"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 353,
+   "text": "my policy number, let me grab it"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 342,
+   "text": "T C"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 303,
+   "text": "two four one one"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 342,
+   "text": "four nine two three"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 411,
+   "text": "and I'm adding, um, a car I just bought, the VIN is"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 311,
+   "text": "one N four F E"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 337,
+   "text": "J E B X seven"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 828,
+   "text": "four four four four six five three"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "I picked it up yesterday"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    42,
+    82
+   ],
+   "span_written": [
+    42,
+    52
+   ],
+   "type": "policy_number",
+   "value": "TC24114923"
+  },
+  {
+   "span_spoken": [
+    135,
+    198
+   ],
+   "span_written": [
+    105,
+    122
+   ],
+   "type": "vin",
+   "value": "1N4FEJEBX74444653"
+  }
+ ],
+ "template_id": "policy_change-01",
+ "text": "yeah, hi my policy number, let me grab it T C two four one one four nine two three and I'm adding, um, a car I just bought, the VIN is one N four F E J E B X seven four four four four six five three I picked it up yesterday",
+ "utt_id": "47110c53c1c0",
+ "written": "Yeah, hi my policy number, let me grab it TC24114923 and I'm adding, um, a car I just bought, the VIN is 1N4FEJEBX74444653 I picked it up yesterday."
+}

@@ -1,0 +1,81 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 254,
+   "text": "well, let me see"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 327,
+   "text": "deductible would be one thousand two hundred fifty"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 384,
+   "text": "and my, uh, date of birth"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 295,
+   "text": "it's the eleventh of April, forty nine"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 317,
+   "text": "and I'm with, um"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 752,
+   "text": "Calloway Ridge Insurance"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "right now, yeah, that's all of it"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    37,
+    67
+   ],
+   "span_written": [
+    37,
+    43
+   ],
+   "type": "deductible",
+   "value": "1250"
+  },
+  {
+   "span_spoken": [
+    99,
+    132
+   ],
+   "span_written": [
+    75,
+    97
+   ],
+   "type": "dob",
+   "value": "1949-04-11"
+  },
+  {
+   "span_spoken": [
+    150,
+    174
+   ],
+   "span_written": [
+    115,
+    139
+   ],
+   "type": "carrier",
+   "value": "Calloway Ridge Insurance"
+  }
+ ],
+ "template_id": "quote_intake-13",
+ "text": "well, let me see deductible would be one thousand two hundred fifty and my, uh, date of birth it's the eleventh of April, forty nine and I'm with, um Calloway Ridge Insurance right now, yeah, that's all of it",
+ "utt_id": "675469677b5e",
+ "written": "Well, let me see deductible would be $1,250 and my, uh, date of birth it's the 11th of April, '49 and I'm with, um Calloway Ridge Insurance right now, yeah, that's all of it."
+}

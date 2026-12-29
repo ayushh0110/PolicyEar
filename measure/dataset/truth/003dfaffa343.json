@@ -1,0 +1,91 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 338,
+   "text": "uh, okay"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 357,
+   "text": "my Medicare number is four A U three"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 312,
+   "text": "F Q one"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 329,
+   "text": "X R nine one"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 290,
+   "text": "and I was, um, born"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 274,
+   "text": "the twenty first of March, thirty one"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 384,
+   "text": "and the ZIP code, uh, it's"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 833,
+   "text": "one zero four nine three"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "can you transfer me to the agent now"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    31,
+    66
+   ],
+   "span_written": [
+    31,
+    44
+   ],
+   "type": "mbi",
+   "value": "4AU3FQ1XR91"
+  },
+  {
+   "span_spoken": [
+    87,
+    124
+   ],
+   "span_written": [
+    65,
+    87
+   ],
+   "type": "dob",
+   "value": "1931-03-21"
+  },
+  {
+   "span_spoken": [
+    152,
+    176
+   ],
+   "span_written": [
+    115,
+    120
+   ],
+   "type": "zip",
+   "value": "10493"
+  }
+ ],
+ "template_id": "medicare_intake-14",
+ "text": "uh, okay my Medicare number is four A U three F Q one X R nine one and I was, um, born the twenty first of March, thirty one and the ZIP code, uh, it's one zero four nine three can you transfer me to the agent now",
+ "utt_id": "003dfaffa343",
+ "written": "Uh, okay my Medicare number is 4AU3-FQ1-XR91 and I was, um, born the 21st of March, '31 and the ZIP code, uh, it's 10493 can you transfer me to the agent now."
+}

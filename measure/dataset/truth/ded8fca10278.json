@@ -1,0 +1,76 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 329,
+   "text": "okay so, um"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 401,
+   "text": "my current carrier is Tilbury Crest Assurance"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 383,
+   "text": "and, you know, the car's garaged at"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 394,
+   "text": "ZIP six oh eight oh eight"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 816,
+   "text": "deductible, let's do one thousand"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "and that's about it"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    34,
+    57
+   ],
+   "span_written": [
+    34,
+    57
+   ],
+   "type": "carrier",
+   "value": "Tilbury Crest Assurance"
+  },
+  {
+   "span_spoken": [
+    98,
+    119
+   ],
+   "span_written": [
+    98,
+    103
+   ],
+   "type": "zip",
+   "value": "60808"
+  },
+  {
+   "span_spoken": [
+    141,
+    153
+   ],
+   "span_written": [
+    125,
+    131
+   ],
+   "type": "deductible",
+   "value": "1000"
+  }
+ ],
+ "template_id": "quote_intake-10",
+ "text": "okay so, um my current carrier is Tilbury Crest Assurance and, you know, the car's garaged at ZIP six oh eight oh eight deductible, let's do one thousand and that's about it",
+ "utt_id": "ded8fca10278",
+ "written": "Okay so, um my current carrier is Tilbury Crest Assurance and, you know, the car's garaged at ZIP 60808 deductible, let's do $1,000 and that's about it."
+}

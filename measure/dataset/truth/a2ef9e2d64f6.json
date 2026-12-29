@@ -1,0 +1,76 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 364,
+   "text": "uh, sure"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 438,
+   "text": "these days I'm insured through Fennick Hollow Mutual"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 282,
+   "text": "my birthday is September eighteenth nineteen ninety one"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 285,
+   "text": "and the deductible, um, I'd want to go with"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 857,
+   "text": "one hundred dollars"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "great, thank you"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    40,
+    61
+   ],
+   "span_written": [
+    40,
+    61
+   ],
+   "type": "carrier",
+   "value": "Fennick Hollow Mutual"
+  },
+  {
+   "span_spoken": [
+    77,
+    117
+   ],
+   "span_written": [
+    77,
+    95
+   ],
+   "type": "dob",
+   "value": "1991-09-18"
+  },
+  {
+   "span_spoken": [
+    162,
+    181
+   ],
+   "span_written": [
+    140,
+    144
+   ],
+   "type": "deductible",
+   "value": "100"
+  }
+ ],
+ "template_id": "quote_intake-08",
+ "text": "uh, sure these days I'm insured through Fennick Hollow Mutual my birthday is September eighteenth nineteen ninety one and the deductible, um, I'd want to go with one hundred dollars great, thank you",
+ "utt_id": "a2ef9e2d64f6",
+ "written": "Uh, sure these days I'm insured through Fennick Hollow Mutual my birthday is September 18, 1991 and the deductible, um, I'd want to go with $100 great, thank you."
+}

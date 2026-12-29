@@ -1,0 +1,79 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 373,
+   "text": "yeah so"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 349,
+   "text": "my policy number's M one six eight"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 284,
+   "text": "eight five six"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 317,
+   "text": "six two three"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 408,
+   "text": "and, like, I'm replacing my car, the VIN, let me read it off the paperwork"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 364,
+   "text": "three victor whiskey charlie juliet delta"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 437,
+   "text": "seven hotel four mike lima"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 883,
+   "text": "seven eight two three eight five"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "did I read that right"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    27,
+    71
+   ],
+   "span_written": [
+    27,
+    37
+   ],
+   "type": "policy_number",
+   "value": "M168856623"
+  },
+  {
+   "span_spoken": [
+    147,
+    248
+   ],
+   "span_written": [
+    113,
+    130
+   ],
+   "type": "vin",
+   "value": "3VWCJD7H4ML782385"
+  }
+ ],
+ "template_id": "policy_change-10",
+ "text": "yeah so my policy number's M one six eight eight five six six two three and, like, I'm replacing my car, the VIN, let me read it off the paperwork three victor whiskey charlie juliet delta seven hotel four mike lima seven eight two three eight five did I read that right",
+ "utt_id": "de801f0ac04e",
+ "written": "Yeah so my policy number's M168856623 and, like, I'm replacing my car, the VIN, let me read it off the paperwork 3VWCJD7H4ML782385 did I read that right."
+}

@@ -1,0 +1,69 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 311,
+   "text": "yeah"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 440,
+   "text": "my insurance now is through Corrin Bay Indemnity"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 444,
+   "text": "and, well, the car I need covered, the VIN is"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 357,
+   "text": "two tango one five lima"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 414,
+   "text": "victor uniform three two juliet"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 713,
+   "text": "sierra seven seven two five three oh"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "it's a used car I'm buying this weekend"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    33,
+    53
+   ],
+   "span_written": [
+    33,
+    53
+   ],
+   "type": "carrier",
+   "value": "Corrin Bay Indemnity"
+  },
+  {
+   "span_spoken": [
+    100,
+    192
+   ],
+   "span_written": [
+    100,
+    117
+   ],
+   "type": "vin",
+   "value": "2T15LVU32JS772530"
+  }
+ ],
+ "template_id": "quote_intake-16",
+ "text": "yeah my insurance now is through Corrin Bay Indemnity and, well, the car I need covered, the VIN is two tango one five lima victor uniform three two juliet sierra seven seven two five three oh it's a used car I'm buying this weekend",
+ "utt_id": "8c2609de7df4",
+ "written": "Yeah my insurance now is through Corrin Bay Indemnity and, well, the car I need covered, the VIN is 2T15LVU32JS772530 it's a used car I'm buying this weekend."
+}

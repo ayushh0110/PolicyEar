@@ -1,0 +1,84 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 444,
+   "text": "yeah so"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 351,
+   "text": "my policy number's lima victor"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 295,
+   "text": "one seven double one"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 421,
+   "text": "one eight four oh"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 282,
+   "text": "and, like, I'm replacing my car, the VIN, let me read it off the paperwork"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 331,
+   "text": "four T one U"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 368,
+   "text": "B five H E"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 277,
+   "text": "five D F seven"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 867,
+   "text": "zero three zero four nine"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "did I read that right"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    27,
+    77
+   ],
+   "span_written": [
+    27,
+    37
+   ],
+   "type": "policy_number",
+   "value": "LV17111840"
+  },
+  {
+   "span_spoken": [
+    153,
+    217
+   ],
+   "span_written": [
+    113,
+    130
+   ],
+   "type": "vin",
+   "value": "4T1UB5HE5DF703049"
+  }
+ ],
+ "template_id": "policy_change-10",
+ "text": "yeah so my policy number's lima victor one seven double one one eight four oh and, like, I'm replacing my car, the VIN, let me read it off the paperwork four T one U B five H E five D F seven zero three zero four nine did I read that right",
+ "utt_id": "655efa5b11cc",
+ "written": "Yeah so my policy number's LV17111840 and, like, I'm replacing my car, the VIN, let me read it off the paperwork 4T1UB5HE5DF703049 did I read that right."
+}

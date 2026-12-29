@@ -1,0 +1,91 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 336,
+   "text": "okay so"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 435,
+   "text": "the VIN is K M H D"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 420,
+   "text": "eight seven U M"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 312,
+   "text": "four N Y three"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 373,
+   "text": "four eight eight oh eight"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 439,
+   "text": "um, and right now"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 300,
+   "text": "I'm with Veloria Assurance"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 783,
+   "text": "and I'd want the deductible at two thousand five hundred"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "that's what I have now, so whatever's cheaper"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    19,
+    83
+   ],
+   "span_written": [
+    19,
+    36
+   ],
+   "type": "vin",
+   "value": "KMHD87UM4NY348808"
+  },
+  {
+   "span_spoken": [
+    111,
+    128
+   ],
+   "span_written": [
+    64,
+    81
+   ],
+   "type": "carrier",
+   "value": "Veloria Assurance"
+  },
+  {
+   "span_spoken": [
+    160,
+    185
+   ],
+   "span_written": [
+    113,
+    119
+   ],
+   "type": "deductible",
+   "value": "2500"
+  }
+ ],
+ "template_id": "quote_intake-01",
+ "text": "okay so the VIN is K M H D eight seven U M four N Y three four eight eight oh eight um, and right now I'm with Veloria Assurance and I'd want the deductible at two thousand five hundred that's what I have now, so whatever's cheaper",
+ "utt_id": "1cefbe393227",
+ "written": "Okay so the VIN is KMHD87UM4NY348808 um, and right now I'm with Veloria Assurance and I'd want the deductible at $2,500 that's what I have now, so whatever's cheaper."
+}

@@ -1,0 +1,47 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 296,
+   "text": "yes"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 383,
+   "text": "the number on my red, white and blue card is two G as in george K as in king"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 385,
+   "text": "two V as in victor G as in george six"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 822,
+   "text": "H as in henry T as in tom eight eight"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "is that the number you wanted"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    49,
+    156
+   ],
+   "span_written": [
+    49,
+    60
+   ],
+   "type": "mbi",
+   "value": "2GK2VG6HT88"
+  }
+ ],
+ "template_id": "medicare_intake-03",
+ "text": "yes the number on my red, white and blue card is two G as in george K as in king two V as in victor G as in george six H as in henry T as in tom eight eight is that the number you wanted",
+ "utt_id": "812a953ff0e9",
+ "written": "Yes the number on my red, white and blue card is 2GK2VG6HT88 is that the number you wanted."
+}

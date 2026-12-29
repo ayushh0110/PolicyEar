@@ -1,0 +1,47 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 361,
+   "text": "yes"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 371,
+   "text": "the number on my red, white and blue card is three W X one"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 323,
+   "text": "E four six"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 814,
+   "text": "C M double four"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "is that the number you wanted"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    49,
+    89
+   ],
+   "span_written": [
+    49,
+    62
+   ],
+   "type": "mbi",
+   "value": "3WX1E46CM44"
+  }
+ ],
+ "template_id": "medicare_intake-03",
+ "text": "yes the number on my red, white and blue card is three W X one E four six C M double four is that the number you wanted",
+ "utt_id": "d74c2ab30b3b",
+ "written": "Yes the number on my red, white and blue card is 3WX1-E46-CM44 is that the number you wanted."
+}

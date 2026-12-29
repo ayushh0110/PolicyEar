@@ -1,0 +1,91 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 320,
+   "text": "uh, okay"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 292,
+   "text": "my Medicare number is four romeo foxtrot"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 337,
+   "text": "six alpha papa zero"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 259,
+   "text": "echo charlie eight zero"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 295,
+   "text": "and I was, um, born"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 286,
+   "text": "oh eight oh five nineteen forty two"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 266,
+   "text": "and the ZIP code, uh, it's"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 810,
+   "text": "six two double one six"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "can you transfer me to the agent now"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    31,
+    93
+   ],
+   "span_written": [
+    31,
+    42
+   ],
+   "type": "mbi",
+   "value": "4RF6AP0EC80"
+  },
+  {
+   "span_spoken": [
+    114,
+    149
+   ],
+   "span_written": [
+    63,
+    73
+   ],
+   "type": "dob",
+   "value": "1942-08-05"
+  },
+  {
+   "span_spoken": [
+    177,
+    199
+   ],
+   "span_written": [
+    101,
+    106
+   ],
+   "type": "zip",
+   "value": "62116"
+  }
+ ],
+ "template_id": "medicare_intake-14",
+ "text": "uh, okay my Medicare number is four romeo foxtrot six alpha papa zero echo charlie eight zero and I was, um, born oh eight oh five nineteen forty two and the ZIP code, uh, it's six two double one six can you transfer me to the agent now",
+ "utt_id": "1a856a026f11",
+ "written": "Uh, okay my Medicare number is 4RF6AP0EC80 and I was, um, born 08/05/1942 and the ZIP code, uh, it's 62116 can you transfer me to the agent now."
+}

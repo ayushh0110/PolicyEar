@@ -1,0 +1,81 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 339,
+   "text": "sure"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 390,
+   "text": "my date of birth is oh four twenty one nineteen forty nine"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 259,
+   "text": "uh, my current insurance is"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 369,
+   "text": "Brinemoor Casualty"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 450,
+   "text": "and, I mean, I'd keep the deductible the same, so"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 878,
+   "text": "five hundred"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "if you can beat my rate that'd be great"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    25,
+    63
+   ],
+   "span_written": [
+    25,
+    35
+   ],
+   "type": "dob",
+   "value": "1949-04-21"
+  },
+  {
+   "span_spoken": [
+    92,
+    110
+   ],
+   "span_written": [
+    64,
+    82
+   ],
+   "type": "carrier",
+   "value": "Brinemoor Casualty"
+  },
+  {
+   "span_spoken": [
+    161,
+    173
+   ],
+   "span_written": [
+    133,
+    137
+   ],
+   "type": "deductible",
+   "value": "500"
+  }
+ ],
+ "template_id": "quote_intake-03",
+ "text": "sure my date of birth is oh four twenty one nineteen forty nine uh, my current insurance is Brinemoor Casualty and, I mean, I'd keep the deductible the same, so five hundred if you can beat my rate that'd be great",
+ "utt_id": "628cde5c85b7",
+ "written": "Sure my date of birth is 04/21/1949 uh, my current insurance is Brinemoor Casualty and, I mean, I'd keep the deductible the same, so $500 if you can beat my rate that'd be great."
+}

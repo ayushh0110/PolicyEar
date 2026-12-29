@@ -1,0 +1,69 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 387,
+   "text": "okay, um"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 265,
+   "text": "it should be C R"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 450,
+   "text": "three three seven four"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 337,
+   "text": "double zero double five"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 359,
+   "text": "and, I mean, I'd like to pay"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 761,
+   "text": "the amount of two thousand seven hundred fifty two dollars and fifty one cents"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "and please don't cancel anything, I'm paying now"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    22,
+    72
+   ],
+   "span_written": [
+    22,
+    32
+   ],
+   "type": "policy_number",
+   "value": "CR33740055"
+  },
+  {
+   "span_spoken": [
+    116,
+    180
+   ],
+   "span_written": [
+    76,
+    85
+   ],
+   "type": "amount",
+   "value": "2752.51"
+  }
+ ],
+ "template_id": "billing_payment-07",
+ "text": "okay, um it should be C R three three seven four double zero double five and, I mean, I'd like to pay the amount of two thousand seven hundred fifty two dollars and fifty one cents and please don't cancel anything, I'm paying now",
+ "utt_id": "0eef7082c57d",
+ "written": "Okay, um it should be CR33740055 and, I mean, I'd like to pay the amount of $2,752.51 and please don't cancel anything, I'm paying now."
+}

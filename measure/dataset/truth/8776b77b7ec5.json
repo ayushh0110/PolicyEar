@@ -1,0 +1,69 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 334,
+   "text": "yeah, um"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 357,
+   "text": "I moved to one five nine four six"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 379,
+   "text": "and, uh, it's for the, like, the Honda, the VIN is"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 447,
+   "text": "one N four B S Y"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 403,
+   "text": "M five three eight five"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 883,
+   "text": "six six double oh six one"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "the other car stays where it is"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    20,
+    42
+   ],
+   "span_written": [
+    20,
+    25
+   ],
+   "type": "zip",
+   "value": "15946"
+  },
+  {
+   "span_spoken": [
+    94,
+    160
+   ],
+   "span_written": [
+    77,
+    94
+   ],
+   "type": "vin",
+   "value": "1N4BSYM5385660061"
+  }
+ ],
+ "template_id": "policy_change-05",
+ "text": "yeah, um I moved to one five nine four six and, uh, it's for the, like, the Honda, the VIN is one N four B S Y M five three eight five six six double oh six one the other car stays where it is",
+ "utt_id": "8776b77b7ec5",
+ "written": "Yeah, um I moved to 15946 and, uh, it's for the, like, the Honda, the VIN is 1N4BSYM5385660061 the other car stays where it is."
+}

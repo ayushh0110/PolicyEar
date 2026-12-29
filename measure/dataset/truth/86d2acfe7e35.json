@@ -1,0 +1,69 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 278,
+   "text": "yeah, hi, um"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 288,
+   "text": "it's T as in tom C as in cat"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 269,
+   "text": "one two oh eight"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 299,
+   "text": "one double eight four"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 295,
+   "text": "and, uh, I'd like to pay"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 766,
+   "text": "three thousand eight hundred seventy four dollars and thirty seven cents"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "and can you tell me when the next bill is due"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    18,
+    80
+   ],
+   "span_written": [
+    18,
+    28
+   ],
+   "type": "policy_number",
+   "value": "TC12081884"
+  },
+  {
+   "span_spoken": [
+    106,
+    178
+   ],
+   "span_written": [
+    54,
+    63
+   ],
+   "type": "amount",
+   "value": "3874.37"
+  }
+ ],
+ "template_id": "billing_payment-15",
+ "text": "yeah, hi, um it's T as in tom C as in cat one two oh eight one double eight four and, uh, I'd like to pay three thousand eight hundred seventy four dollars and thirty seven cents and can you tell me when the next bill is due",
+ "utt_id": "86d2acfe7e35",
+ "written": "Yeah, hi, um it's TC12081884 and, uh, I'd like to pay $3,874.37 and can you tell me when the next bill is due."
+}

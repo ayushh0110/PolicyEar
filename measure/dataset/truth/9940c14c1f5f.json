@@ -1,0 +1,64 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 385,
+   "text": "um, alright"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 274,
+   "text": "the Medicare number is four M as in mary H as in henry oh P as in peter E as in edward"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 315,
+   "text": "six H as in henry D as in david eight eight"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 370,
+   "text": "and, well, my birthday"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 793,
+   "text": "that's April fifteenth nineteen thirty three"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "thank you for your patience"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    35,
+    142
+   ],
+   "span_written": [
+    35,
+    46
+   ],
+   "type": "mbi",
+   "value": "4MH0PE6HD88"
+  },
+  {
+   "span_spoken": [
+    173,
+    210
+   ],
+   "span_written": [
+    77,
+    91
+   ],
+   "type": "dob",
+   "value": "1933-04-15"
+  }
+ ],
+ "template_id": "medicare_intake-16",
+ "text": "um, alright the Medicare number is four M as in mary H as in henry oh P as in peter E as in edward six H as in henry D as in david eight eight and, well, my birthday that's April fifteenth nineteen thirty three thank you for your patience",
+ "utt_id": "9940c14c1f5f",
+ "written": "Um, alright the Medicare number is 4MH0PE6HD88 and, well, my birthday that's April 15, 1933 thank you for your patience."
+}

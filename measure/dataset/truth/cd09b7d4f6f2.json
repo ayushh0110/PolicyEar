@@ -1,0 +1,74 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 253,
+   "text": "okay, um"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 330,
+   "text": "let me get my card out, okay, my Medicare number is"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 387,
+   "text": "one M C"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 430,
+   "text": "five P C four"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 313,
+   "text": "T F seven seven"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 371,
+   "text": "and, uh, my birthday is"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 770,
+   "text": "February fifth nineteen thirty four"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "is there anything else you need from me"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    61,
+    98
+   ],
+   "span_written": [
+    61,
+    72
+   ],
+   "type": "mbi",
+   "value": "1MC5PC4TF77"
+  },
+  {
+   "span_spoken": [
+    123,
+    158
+   ],
+   "span_written": [
+    97,
+    113
+   ],
+   "type": "dob",
+   "value": "1934-02-05"
+  }
+ ],
+ "template_id": "medicare_intake-01",
+ "text": "okay, um let me get my card out, okay, my Medicare number is one M C five P C four T F seven seven and, uh, my birthday is February fifth nineteen thirty four is there anything else you need from me",
+ "utt_id": "cd09b7d4f6f2",
+ "written": "Okay, um let me get my card out, okay, my Medicare number is 1MC5PC4TF77 and, uh, my birthday is February 5, 1934 is there anything else you need from me."
+}

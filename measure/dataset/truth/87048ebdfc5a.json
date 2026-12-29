@@ -1,0 +1,101 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 260,
+   "text": "sure"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 276,
+   "text": "the vehicle I'm adding has VIN one F T T C three"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 399,
+   "text": "N F three nine three"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 257,
+   "text": "seven oh five oh double seven"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 370,
+   "text": "and, um, like, it'll be at"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 333,
+   "text": "one seven six seven four"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 364,
+   "text": "and you probably need my policy number, so, uh"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 326,
+   "text": "Y L P"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 426,
+   "text": "four two one"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 803,
+   "text": "two triple three"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "thanks for your help with this"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    36,
+    104
+   ],
+   "span_written": [
+    36,
+    53
+   ],
+   "type": "vin",
+   "value": "1FTTC3NF393705077"
+  },
+  {
+   "span_spoken": [
+    132,
+    156
+   ],
+   "span_written": [
+    81,
+    86
+   ],
+   "type": "zip",
+   "value": "17674"
+  },
+  {
+   "span_spoken": [
+    204,
+    239
+   ],
+   "span_written": [
+    134,
+    144
+   ],
+   "type": "policy_number",
+   "value": "YLP4212333"
+  }
+ ],
+ "template_id": "policy_change-13",
+ "text": "sure the vehicle I'm adding has VIN one F T T C three N F three nine three seven oh five oh double seven and, um, like, it'll be at one seven six seven four and you probably need my policy number, so, uh Y L P four two one two triple three thanks for your help with this",
+ "utt_id": "87048ebdfc5a",
+ "written": "Sure the vehicle I'm adding has VIN 1FTTC3NF393705077 and, um, like, it'll be at 17674 and you probably need my policy number, so, uh YLP4212333 thanks for your help with this."
+}

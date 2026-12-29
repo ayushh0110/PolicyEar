@@ -1,0 +1,91 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 347,
+   "text": "yeah so"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 408,
+   "text": "it's two delta mike"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 279,
+   "text": "six hotel x-ray eight"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 279,
+   "text": "november alpha four three"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 257,
+   "text": "um, and the ZIP"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 270,
+   "text": "that's one five seven oh five"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 272,
+   "text": "and, like, my birthday, it's"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 790,
+   "text": "oh three oh six nineteen forty two"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "thanks for being patient with me"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    13,
+    75
+   ],
+   "span_written": [
+    13,
+    24
+   ],
+   "type": "mbi",
+   "value": "2DM6HX8NA43"
+  },
+  {
+   "span_spoken": [
+    99,
+    121
+   ],
+   "span_written": [
+    48,
+    53
+   ],
+   "type": "zip",
+   "value": "15705"
+  },
+  {
+   "span_spoken": [
+    151,
+    185
+   ],
+   "span_written": [
+    83,
+    93
+   ],
+   "type": "dob",
+   "value": "1942-03-06"
+  }
+ ],
+ "template_id": "medicare_intake-11",
+ "text": "yeah so it's two delta mike six hotel x-ray eight november alpha four three um, and the ZIP that's one five seven oh five and, like, my birthday, it's oh three oh six nineteen forty two thanks for being patient with me",
+ "utt_id": "da4e26964dbd",
+ "written": "Yeah so it's 2DM6HX8NA43 um, and the ZIP that's 15705 and, like, my birthday, it's 03/06/1942 thanks for being patient with me."
+}

@@ -1,0 +1,91 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 382,
+   "text": "yeah so"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 320,
+   "text": "I've been with Ostrand Casualty"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 345,
+   "text": "for, like, years, and"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 289,
+   "text": "the deductible is twenty five hundred dollars"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 326,
+   "text": "and, uh, hang on, the VIN, I've got it on my phone, it's"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 338,
+   "text": "three V W X S"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 373,
+   "text": "B A B three G"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 850,
+   "text": "N seven double two three eight six"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "sorry, that took a minute"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    23,
+    39
+   ],
+   "span_written": [
+    23,
+    39
+   ],
+   "type": "carrier",
+   "value": "Ostrand Casualty"
+  },
+  {
+   "span_spoken": [
+    80,
+    107
+   ],
+   "span_written": [
+    80,
+    86
+   ],
+   "type": "deductible",
+   "value": "2500"
+  },
+  {
+   "span_spoken": [
+    165,
+    227
+   ],
+   "span_written": [
+    144,
+    161
+   ],
+   "type": "vin",
+   "value": "3VWXSBAB3GN722386"
+  }
+ ],
+ "template_id": "quote_intake-06",
+ "text": "yeah so I've been with Ostrand Casualty for, like, years, and the deductible is twenty five hundred dollars and, uh, hang on, the VIN, I've got it on my phone, it's three V W X S B A B three G N seven double two three eight six sorry, that took a minute",
+ "utt_id": "1bb3891573ba",
+ "written": "Yeah so I've been with Ostrand Casualty for, like, years, and the deductible is $2,500 and, uh, hang on, the VIN, I've got it on my phone, it's 3VWXSBAB3GN722386 sorry, that took a minute."
+}

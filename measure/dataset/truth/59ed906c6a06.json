@@ -1,0 +1,91 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 343,
+   "text": "yes, um"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 260,
+   "text": "I live in ZIP code zero two eight seven one"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 331,
+   "text": "and my, uh, date of birth is"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 328,
+   "text": "March second nineteen forty seven"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 318,
+   "text": "and, well, the Medicare number, I have it written down, it's"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 383,
+   "text": "one U H five"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 287,
+   "text": "C double nine"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 708,
+   "text": "V N two three"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "okay, what happens next"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    27,
+    51
+   ],
+   "span_written": [
+    27,
+    32
+   ],
+   "type": "zip",
+   "value": "02871"
+  },
+  {
+   "span_spoken": [
+    81,
+    114
+   ],
+   "span_written": [
+    62,
+    75
+   ],
+   "type": "dob",
+   "value": "1947-03-02"
+  },
+  {
+   "span_spoken": [
+    176,
+    216
+   ],
+   "span_written": [
+    137,
+    150
+   ],
+   "type": "mbi",
+   "value": "1UH5C99VN23"
+  }
+ ],
+ "template_id": "medicare_intake-10",
+ "text": "yes, um I live in ZIP code zero two eight seven one and my, uh, date of birth is March second nineteen forty seven and, well, the Medicare number, I have it written down, it's one U H five C double nine V N two three okay, what happens next",
+ "utt_id": "59ed906c6a06",
+ "written": "Yes, um I live in ZIP code 02871 and my, uh, date of birth is March 2, 1947 and, well, the Medicare number, I have it written down, it's 1UH5-C99-VN23 okay, what happens next."
+}

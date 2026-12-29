@@ -1,0 +1,76 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 438,
+   "text": "uh, sure"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 255,
+   "text": "these days I'm insured through Wrenfield Mutual"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 336,
+   "text": "my birthday is the fifteenth of November, thirty four"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 334,
+   "text": "and the deductible, um, I'd want to go with"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 840,
+   "text": "two fifty"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "great, thank you"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    40,
+    56
+   ],
+   "span_written": [
+    40,
+    56
+   ],
+   "type": "carrier",
+   "value": "Wrenfield Mutual"
+  },
+  {
+   "span_spoken": [
+    72,
+    110
+   ],
+   "span_written": [
+    72,
+    97
+   ],
+   "type": "dob",
+   "value": "1934-11-15"
+  },
+  {
+   "span_spoken": [
+    155,
+    164
+   ],
+   "span_written": [
+    142,
+    146
+   ],
+   "type": "deductible",
+   "value": "250"
+  }
+ ],
+ "template_id": "quote_intake-08",
+ "text": "uh, sure these days I'm insured through Wrenfield Mutual my birthday is the fifteenth of November, thirty four and the deductible, um, I'd want to go with two fifty great, thank you",
+ "utt_id": "c1f46759c98b",
+ "written": "Uh, sure these days I'm insured through Wrenfield Mutual my birthday is the 15th of November, '34 and the deductible, um, I'd want to go with $250 great, thank you."
+}

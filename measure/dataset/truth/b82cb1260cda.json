@@ -1,0 +1,91 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 368,
+   "text": "um, okay"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 260,
+   "text": "the VIN, it's on the windshield, hold on"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 394,
+   "text": "four T double one K K"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 301,
+   "text": "oh X five one two"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 353,
+   "text": "five three six six four five"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 420,
+   "text": "and, uh, my date of birth"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 405,
+   "text": "is oh seven twenty two nineteen eighty six"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 736,
+   "text": "and a deductible of seven hundred fifty dollars is fine"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "I just want the basics"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    50,
+    118
+   ],
+   "span_written": [
+    50,
+    67
+   ],
+   "type": "vin",
+   "value": "4T11KK0X512536645"
+  },
+  {
+   "span_spoken": [
+    148,
+    187
+   ],
+   "span_written": [
+    97,
+    107
+   ],
+   "type": "dob",
+   "value": "1986-07-22"
+  },
+  {
+   "span_spoken": [
+    208,
+    235
+   ],
+   "span_written": [
+    128,
+    132
+   ],
+   "type": "deductible",
+   "value": "750"
+  }
+ ],
+ "template_id": "quote_intake-15",
+ "text": "um, okay the VIN, it's on the windshield, hold on four T double one K K oh X five one two five three six six four five and, uh, my date of birth is oh seven twenty two nineteen eighty six and a deductible of seven hundred fifty dollars is fine I just want the basics",
+ "utt_id": "b82cb1260cda",
+ "written": "Um, okay the VIN, it's on the windshield, hold on 4T11KK0X512536645 and, uh, my date of birth is 07/22/1986 and a deductible of $750 is fine I just want the basics."
+}

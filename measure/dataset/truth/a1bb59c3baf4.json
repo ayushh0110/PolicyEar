@@ -1,0 +1,37 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 370,
+   "text": "oh, um, yeah"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 745,
+   "text": "I have Ambervale Insurance"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "but honestly I'm not happy with them"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    20,
+    39
+   ],
+   "span_written": [
+    20,
+    39
+   ],
+   "type": "carrier",
+   "value": "Ambervale Insurance"
+  }
+ ],
+ "template_id": "quote_intake-12",
+ "text": "oh, um, yeah I have Ambervale Insurance but honestly I'm not happy with them",
+ "utt_id": "a1bb59c3baf4",
+ "written": "Oh, um, yeah I have Ambervale Insurance but honestly I'm not happy with them."
+}

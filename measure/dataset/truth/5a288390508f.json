@@ -1,0 +1,69 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 404,
+   "text": "yeah, um, okay"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 294,
+   "text": "policy L V"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 368,
+   "text": "double three zero five"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 288,
+   "text": "three six five two"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 349,
+   "text": "and, um, I'd like to pay, uh"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 741,
+   "text": "ninety nine dollars and eighty seven cents"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "whatever the minimum due is, I think that's it"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    22,
+    67
+   ],
+   "span_written": [
+    22,
+    32
+   ],
+   "type": "policy_number",
+   "value": "LV33053652"
+  },
+  {
+   "span_spoken": [
+    97,
+    139
+   ],
+   "span_written": [
+    62,
+    68
+   ],
+   "type": "amount",
+   "value": "99.87"
+  }
+ ],
+ "template_id": "billing_payment-11",
+ "text": "yeah, um, okay policy L V double three zero five three six five two and, um, I'd like to pay, uh ninety nine dollars and eighty seven cents whatever the minimum due is, I think that's it",
+ "utt_id": "5a288390508f",
+ "written": "Yeah, um, okay policy LV33053652 and, um, I'd like to pay, uh $99.87 whatever the minimum due is, I think that's it."
+}

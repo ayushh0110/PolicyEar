@@ -1,0 +1,47 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 397,
+   "text": "sure, um"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 425,
+   "text": "the VIN on the new truck is one golf one hotel romeo seven"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 311,
+   "text": "eight romeo seven sierra whiskey"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 876,
+   "text": "three seven four eight three one"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "and I'm trading in the old car, so take that off please"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    37,
+    133
+   ],
+   "span_written": [
+    37,
+    54
+   ],
+   "type": "vin",
+   "value": "1G1HR78R7SW374831"
+  }
+ ],
+ "template_id": "policy_change-03",
+ "text": "sure, um the VIN on the new truck is one golf one hotel romeo seven eight romeo seven sierra whiskey three seven four eight three one and I'm trading in the old car, so take that off please",
+ "utt_id": "c1284e3edff6",
+ "written": "Sure, um the VIN on the new truck is 1G1HR78R7SW374831 and I'm trading in the old car, so take that off please."
+}

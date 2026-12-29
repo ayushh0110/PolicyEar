@@ -1,0 +1,52 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 285,
+   "text": "sure, um"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 375,
+   "text": "the VIN on the new truck is three victor whiskey alpha"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 326,
+   "text": "lima x-ray two sierra"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 445,
+   "text": "seven three mike four"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 813,
+   "text": "four three nine six oh"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "and I'm trading in the old car, so take that off please"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    37,
+    130
+   ],
+   "span_written": [
+    37,
+    54
+   ],
+   "type": "vin",
+   "value": "3VWALX2S73M443960"
+  }
+ ],
+ "template_id": "policy_change-03",
+ "text": "sure, um the VIN on the new truck is three victor whiskey alpha lima x-ray two sierra seven three mike four four three nine six oh and I'm trading in the old car, so take that off please",
+ "utt_id": "c3e2d0e50d58",
+ "written": "Sure, um the VIN on the new truck is 3VWALX2S73M443960 and I'm trading in the old car, so take that off please."
+}

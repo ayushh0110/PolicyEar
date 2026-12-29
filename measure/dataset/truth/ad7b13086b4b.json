@@ -1,0 +1,69 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 396,
+   "text": "yeah, um"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 271,
+   "text": "my ZIP is six one zero three two"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 339,
+   "text": "and, like, the Medicare ID, it's kind of long, it's"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 255,
+   "text": "one E as in edward X as in x-ray"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 437,
+   "text": "seven Y as in yellow Y as in yellow eight"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 790,
+   "text": "Q as in queen F as in frank six six"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "thank you, dear"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    19,
+    41
+   ],
+   "span_written": [
+    19,
+    24
+   ],
+   "type": "zip",
+   "value": "61032"
+  },
+  {
+   "span_spoken": [
+    94,
+    204
+   ],
+   "span_written": [
+    77,
+    88
+   ],
+   "type": "mbi",
+   "value": "1EX7YY8QF66"
+  }
+ ],
+ "template_id": "medicare_intake-05",
+ "text": "yeah, um my ZIP is six one zero three two and, like, the Medicare ID, it's kind of long, it's one E as in edward X as in x-ray seven Y as in yellow Y as in yellow eight Q as in queen F as in frank six six thank you, dear",
+ "utt_id": "ad7b13086b4b",
+ "written": "Yeah, um my ZIP is 61032 and, like, the Medicare ID, it's kind of long, it's 1EX7YY8QF66 thank you, dear."
+}

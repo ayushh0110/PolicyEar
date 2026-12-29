@@ -1,0 +1,10 @@
+# Check text out with LF on every OS (Git for Windows defaults to CRLF). data/templates.json is hashed byte for byte
+# into every dataset manifest, and the vendored whisper_normalizer/english.json is checked against its upstream
+# sha256, so a CRLF checkout would change both hashes. The package writes its own text files with LF too.
+* text=auto eol=lf
+*.wav binary
+*.zip binary
+*.gz binary
+*.pt binary
+*.pth binary
+*.bin binary

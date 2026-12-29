@@ -1,0 +1,79 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 333,
+   "text": "yeah so"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 449,
+   "text": "my policy number's D two two zero"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 314,
+   "text": "five zero one"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 337,
+   "text": "five eight zero"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 312,
+   "text": "and, like, I'm replacing my car, the VIN, let me read it off the paperwork"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 303,
+   "text": "W B A"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 276,
+   "text": "four eight Z J double three"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 819,
+   "text": "F Z oh two five four four nine"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "did I read that right"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    27,
+    71
+   ],
+   "span_written": [
+    27,
+    37
+   ],
+   "type": "policy_number",
+   "value": "D220501580"
+  },
+  {
+   "span_spoken": [
+    147,
+    211
+   ],
+   "span_written": [
+    113,
+    130
+   ],
+   "type": "vin",
+   "value": "WBA48ZJ33FZ025449"
+  }
+ ],
+ "template_id": "policy_change-10",
+ "text": "yeah so my policy number's D two two zero five zero one five eight zero and, like, I'm replacing my car, the VIN, let me read it off the paperwork W B A four eight Z J double three F Z oh two five four four nine did I read that right",
+ "utt_id": "1a9f84ded3e5",
+ "written": "Yeah so my policy number's D220501580 and, like, I'm replacing my car, the VIN, let me read it off the paperwork WBA48ZJ33FZ025449 did I read that right."
+}

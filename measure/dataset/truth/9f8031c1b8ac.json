@@ -1,0 +1,69 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 418,
+   "text": "yeah, hi"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 375,
+   "text": "my policy number is A V"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 266,
+   "text": "seven seven five"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 402,
+   "text": "U five one nine three"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 262,
+   "text": "and I want to, um, pay"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 881,
+   "text": "two thousand six hundred two dollars and seventeen cents"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "that's the full balance I think"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    29,
+    71
+   ],
+   "span_written": [
+    29,
+    39
+   ],
+   "type": "policy_number",
+   "value": "AV775U5193"
+  },
+  {
+   "span_spoken": [
+    95,
+    151
+   ],
+   "span_written": [
+    63,
+    72
+   ],
+   "type": "amount",
+   "value": "2602.17"
+  }
+ ],
+ "template_id": "billing_payment-01",
+ "text": "yeah, hi my policy number is A V seven seven five U five one nine three and I want to, um, pay two thousand six hundred two dollars and seventeen cents that's the full balance I think",
+ "utt_id": "9f8031c1b8ac",
+ "written": "Yeah, hi my policy number is AV775U5193 and I want to, um, pay $2,602.17 that's the full balance I think."
+}

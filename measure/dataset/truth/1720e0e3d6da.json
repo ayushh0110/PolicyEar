@@ -1,0 +1,76 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 403,
+   "text": "okay so, um"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 414,
+   "text": "my current carrier is Harrowgate Mutual"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 416,
+   "text": "and, you know, the car's garaged at"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 411,
+   "text": "ZIP six two five six one"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 783,
+   "text": "deductible, let's do two hundred fifty"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "and that's about it"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    34,
+    51
+   ],
+   "span_written": [
+    34,
+    51
+   ],
+   "type": "carrier",
+   "value": "Harrowgate Mutual"
+  },
+  {
+   "span_spoken": [
+    92,
+    112
+   ],
+   "span_written": [
+    92,
+    97
+   ],
+   "type": "zip",
+   "value": "62561"
+  },
+  {
+   "span_spoken": [
+    134,
+    151
+   ],
+   "span_written": [
+    119,
+    123
+   ],
+   "type": "deductible",
+   "value": "250"
+  }
+ ],
+ "template_id": "quote_intake-10",
+ "text": "okay so, um my current carrier is Harrowgate Mutual and, you know, the car's garaged at ZIP six two five six one deductible, let's do two hundred fifty and that's about it",
+ "utt_id": "1720e0e3d6da",
+ "written": "Okay so, um my current carrier is Harrowgate Mutual and, you know, the car's garaged at ZIP 62561 deductible, let's do $250 and that's about it."
+}

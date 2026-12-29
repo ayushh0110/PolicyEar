@@ -1,0 +1,74 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 275,
+   "text": "hi, yeah"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 277,
+   "text": "hold on, let me pull up the email, okay, the policy number is"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 423,
+   "text": "H as in henry four one six"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 424,
+   "text": "two eight six"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 292,
+   "text": "zero zero nine"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 352,
+   "text": "and, uh, I want to pay"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 730,
+   "text": "two thousand four hundred twenty eight dollars and twenty four cents"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "thank you so much"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    71,
+    126
+   ],
+   "span_written": [
+    71,
+    81
+   ],
+   "type": "policy_number",
+   "value": "H416286009"
+  },
+  {
+   "span_spoken": [
+    150,
+    218
+   ],
+   "span_written": [
+    105,
+    114
+   ],
+   "type": "amount",
+   "value": "2428.24"
+  }
+ ],
+ "template_id": "billing_payment-09",
+ "text": "hi, yeah hold on, let me pull up the email, okay, the policy number is H as in henry four one six two eight six zero zero nine and, uh, I want to pay two thousand four hundred twenty eight dollars and twenty four cents thank you so much",
+ "utt_id": "a5902f5400b2",
+ "written": "Hi, yeah hold on, let me pull up the email, okay, the policy number is H416286009 and, uh, I want to pay $2,428.24 thank you so much."
+}

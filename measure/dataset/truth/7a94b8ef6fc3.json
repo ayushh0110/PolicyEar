@@ -1,0 +1,37 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 429,
+   "text": "oh, um, yeah"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 835,
+   "text": "I have Quillon Indemnity"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "but honestly I'm not happy with them"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    20,
+    37
+   ],
+   "span_written": [
+    20,
+    37
+   ],
+   "type": "carrier",
+   "value": "Quillon Indemnity"
+  }
+ ],
+ "template_id": "quote_intake-12",
+ "text": "oh, um, yeah I have Quillon Indemnity but honestly I'm not happy with them",
+ "utt_id": "7a94b8ef6fc3",
+ "written": "Oh, um, yeah I have Quillon Indemnity but honestly I'm not happy with them."
+}

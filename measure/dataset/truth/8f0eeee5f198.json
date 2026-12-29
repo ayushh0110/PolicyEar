@@ -1,0 +1,59 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 445,
+   "text": "alright"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 351,
+   "text": "I think seven fifty for the deductible"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 307,
+   "text": "and, uh, wait, that's the mailing address, the car's actually kept at my mom's, so the ZIP there is"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 732,
+   "text": "one eight two three two"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "she lives pretty close by"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    16,
+    27
+   ],
+   "span_written": [
+    16,
+    20
+   ],
+   "type": "deductible",
+   "value": "750"
+  },
+  {
+   "span_spoken": [
+    147,
+    170
+   ],
+   "span_written": [
+    140,
+    145
+   ],
+   "type": "zip",
+   "value": "18232"
+  }
+ ],
+ "template_id": "quote_intake-09",
+ "text": "alright I think seven fifty for the deductible and, uh, wait, that's the mailing address, the car's actually kept at my mom's, so the ZIP there is one eight two three two she lives pretty close by",
+ "utt_id": "8f0eeee5f198",
+ "written": "Alright I think $750 for the deductible and, uh, wait, that's the mailing address, the car's actually kept at my mom's, so the ZIP there is 18232 she lives pretty close by."
+}

@@ -1,0 +1,64 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 404,
+   "text": "okay, hang on"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 263,
+   "text": "the number on the card is seven V J six V five"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 379,
+   "text": "six T J double five"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 361,
+   "text": "and, um, I was born on"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 721,
+   "text": "the twenty third of March, thirty three"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "that should do it"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    40,
+    80
+   ],
+   "span_written": [
+    40,
+    51
+   ],
+   "type": "mbi",
+   "value": "7VJ6V56TJ55"
+  },
+  {
+   "span_spoken": [
+    104,
+    143
+   ],
+   "span_written": [
+    75,
+    97
+   ],
+   "type": "dob",
+   "value": "1933-03-23"
+  }
+ ],
+ "template_id": "medicare_intake-09",
+ "text": "okay, hang on the number on the card is seven V J six V five six T J double five and, um, I was born on the twenty third of March, thirty three that should do it",
+ "utt_id": "081cc224cb55",
+ "written": "Okay, hang on the number on the card is 7VJ6V56TJ55 and, um, I was born on the 23rd of March, '33 that should do it."
+}

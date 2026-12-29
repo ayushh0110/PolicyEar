@@ -1,0 +1,86 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 374,
+   "text": "alright"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 444,
+   "text": "my date of birth is April twenty fifth nineteen forty one"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 364,
+   "text": "and I'm at, um"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 345,
+   "text": "six one triple eight"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 273,
+   "text": "and you wanted the Medicare number too, right, okay, it's"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 392,
+   "text": "seven R six zero X D"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 807,
+   "text": "eight F M two six"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "that's everything on the card"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    28,
+    65
+   ],
+   "span_written": [
+    28,
+    42
+   ],
+   "type": "dob",
+   "value": "1941-04-25"
+  },
+  {
+   "span_spoken": [
+    81,
+    101
+   ],
+   "span_written": [
+    58,
+    63
+   ],
+   "type": "zip",
+   "value": "61888"
+  },
+  {
+   "span_spoken": [
+    160,
+    198
+   ],
+   "span_written": [
+    122,
+    133
+   ],
+   "type": "mbi",
+   "value": "7R60XD8FM26"
+  }
+ ],
+ "template_id": "medicare_intake-06",
+ "text": "alright my date of birth is April twenty fifth nineteen forty one and I'm at, um six one triple eight and you wanted the Medicare number too, right, okay, it's seven R six zero X D eight F M two six that's everything on the card",
+ "utt_id": "07dca01a04a6",
+ "written": "Alright my date of birth is April 25, 1941 and I'm at, um 61888 and you wanted the Medicare number too, right, okay, it's 7R60XD8FM26 that's everything on the card."
+}

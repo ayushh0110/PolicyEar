@@ -1,0 +1,47 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 290,
+   "text": "yes"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 341,
+   "text": "the number on my red, white and blue card is seven yankee quebec seven"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 316,
+   "text": "golf five seven"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 730,
+   "text": "uniform uniform three four"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "is that the number you wanted"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    49,
+    117
+   ],
+   "span_written": [
+    49,
+    62
+   ],
+   "type": "mbi",
+   "value": "7YQ7G57UU34"
+  }
+ ],
+ "template_id": "medicare_intake-03",
+ "text": "yes the number on my red, white and blue card is seven yankee quebec seven golf five seven uniform uniform three four is that the number you wanted",
+ "utt_id": "d78aac76c8f5",
+ "written": "Yes the number on my red, white and blue card is 7YQ7-G57-UU34 is that the number you wanted."
+}

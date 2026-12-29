@@ -1,0 +1,86 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 394,
+   "text": "yeah so"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 298,
+   "text": "it's seven K as in king J as in john five G as in george J as in john"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 275,
+   "text": "three T as in tom F as in frank six five"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 265,
+   "text": "um, and the ZIP"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 254,
+   "text": "that's oh two nine five nine"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 266,
+   "text": "and, like, my birthday, it's"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 708,
+   "text": "February twenty seventh nineteen fifty seven"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "thanks for being patient with me"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    13,
+    118
+   ],
+   "span_written": [
+    13,
+    24
+   ],
+   "type": "mbi",
+   "value": "7KJ5GJ3TF65"
+  },
+  {
+   "span_spoken": [
+    142,
+    163
+   ],
+   "span_written": [
+    48,
+    53
+   ],
+   "type": "zip",
+   "value": "02959"
+  },
+  {
+   "span_spoken": [
+    193,
+    237
+   ],
+   "span_written": [
+    83,
+    100
+   ],
+   "type": "dob",
+   "value": "1957-02-27"
+  }
+ ],
+ "template_id": "medicare_intake-11",
+ "text": "yeah so it's seven K as in king J as in john five G as in george J as in john three T as in tom F as in frank six five um, and the ZIP that's oh two nine five nine and, like, my birthday, it's February twenty seventh nineteen fifty seven thanks for being patient with me",
+ "utt_id": "5dd128919c4d",
+ "written": "Yeah so it's 7KJ5GJ3TF65 um, and the ZIP that's 02959 and, like, my birthday, it's February 27, 1957 thanks for being patient with me."
+}

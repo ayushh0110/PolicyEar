@@ -1,0 +1,59 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 328,
+   "text": "okay, um, let me think"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 380,
+   "text": "I'd say a deductible of seven fifty dollars"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 304,
+   "text": "and like, who I have now is"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 852,
+   "text": "Quillon Indemnity"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "they just raised my rate so I'm shopping around"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    47,
+    66
+   ],
+   "span_written": [
+    47,
+    51
+   ],
+   "type": "deductible",
+   "value": "750"
+  },
+  {
+   "span_spoken": [
+    95,
+    112
+   ],
+   "span_written": [
+    80,
+    97
+   ],
+   "type": "carrier",
+   "value": "Quillon Indemnity"
+  }
+ ],
+ "template_id": "quote_intake-05",
+ "text": "okay, um, let me think I'd say a deductible of seven fifty dollars and like, who I have now is Quillon Indemnity they just raised my rate so I'm shopping around",
+ "utt_id": "5b7981137163",
+ "written": "Okay, um, let me think I'd say a deductible of $750 and like, who I have now is Quillon Indemnity they just raised my rate so I'm shopping around."
+}

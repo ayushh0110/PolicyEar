@@ -1,0 +1,86 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 395,
+   "text": "okay so"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 443,
+   "text": "the VIN is five Y J Y double seven"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 444,
+   "text": "N V seven J L"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 351,
+   "text": "seven eight five three four three"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 260,
+   "text": "um, and right now"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 404,
+   "text": "I'm with Veloria Assurance"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 883,
+   "text": "and I'd want the deductible at five hundred"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "that's what I have now, so whatever's cheaper"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    19,
+    90
+   ],
+   "span_written": [
+    19,
+    36
+   ],
+   "type": "vin",
+   "value": "5YJY77NV7JL785343"
+  },
+  {
+   "span_spoken": [
+    118,
+    135
+   ],
+   "span_written": [
+    64,
+    81
+   ],
+   "type": "carrier",
+   "value": "Veloria Assurance"
+  },
+  {
+   "span_spoken": [
+    167,
+    179
+   ],
+   "span_written": [
+    113,
+    117
+   ],
+   "type": "deductible",
+   "value": "500"
+  }
+ ],
+ "template_id": "quote_intake-01",
+ "text": "okay so the VIN is five Y J Y double seven N V seven J L seven eight five three four three um, and right now I'm with Veloria Assurance and I'd want the deductible at five hundred that's what I have now, so whatever's cheaper",
+ "utt_id": "5c5c36f4f1fd",
+ "written": "Okay so the VIN is 5YJY77NV7JL785343 um, and right now I'm with Veloria Assurance and I'd want the deductible at $500 that's what I have now, so whatever's cheaper."
+}

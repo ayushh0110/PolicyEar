@@ -1,0 +1,91 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 409,
+   "text": "yeah so"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 250,
+   "text": "I've been with Torvale Insurance"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 365,
+   "text": "for, like, years, and"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 275,
+   "text": "the deductible is one thousand two hundred fifty dollars"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 377,
+   "text": "and, uh, hang on, the VIN, I've got it on my phone, it's"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 425,
+   "text": "one F T"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 376,
+   "text": "four oh eight B V eight"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 807,
+   "text": "four two six six seven seven two three"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "sorry, that took a minute"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    23,
+    40
+   ],
+   "span_written": [
+    23,
+    40
+   ],
+   "type": "carrier",
+   "value": "Torvale Insurance"
+  },
+  {
+   "span_spoken": [
+    81,
+    119
+   ],
+   "span_written": [
+    81,
+    87
+   ],
+   "type": "deductible",
+   "value": "1250"
+  },
+  {
+   "span_spoken": [
+    177,
+    247
+   ],
+   "span_written": [
+    145,
+    162
+   ],
+   "type": "vin",
+   "value": "1FT408BV842667723"
+  }
+ ],
+ "template_id": "quote_intake-06",
+ "text": "yeah so I've been with Torvale Insurance for, like, years, and the deductible is one thousand two hundred fifty dollars and, uh, hang on, the VIN, I've got it on my phone, it's one F T four oh eight B V eight four two six six seven seven two three sorry, that took a minute",
+ "utt_id": "5ed853c582e2",
+ "written": "Yeah so I've been with Torvale Insurance for, like, years, and the deductible is $1,250 and, uh, hang on, the VIN, I've got it on my phone, it's 1FT408BV842667723 sorry, that took a minute."
+}

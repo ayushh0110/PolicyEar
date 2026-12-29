@@ -1,0 +1,37 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 363,
+   "text": "well, um"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 884,
+   "text": "my birthday's eleven oh nine nineteen fifty three"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "I am new to Medicare, so bear with me"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    23,
+    58
+   ],
+   "span_written": [
+    23,
+    33
+   ],
+   "type": "dob",
+   "value": "1953-11-09"
+  }
+ ],
+ "template_id": "medicare_intake-08",
+ "text": "well, um my birthday's eleven oh nine nineteen fifty three I am new to Medicare, so bear with me",
+ "utt_id": "19c1b7f678d0",
+ "written": "Well, um my birthday's 11/09/1953 I am new to Medicare, so bear with me."
+}

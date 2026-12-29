@@ -1,0 +1,84 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 325,
+   "text": "yeah so"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 319,
+   "text": "my policy number's zero seven five"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 267,
+   "text": "Z as in zebra eight one nine"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 411,
+   "text": "eight three nine"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 324,
+   "text": "and, like, I'm replacing my car, the VIN, let me read it off the paperwork"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 353,
+   "text": "three victor whiskey juliet"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 336,
+   "text": "two delta echo oh"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 272,
+   "text": "seven charlie two six"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 828,
+   "text": "triple one five two"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "did I read that right"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    27,
+    88
+   ],
+   "span_written": [
+    27,
+    37
+   ],
+   "type": "policy_number",
+   "value": "075Z819839"
+  },
+  {
+   "span_spoken": [
+    164,
+    251
+   ],
+   "span_written": [
+    113,
+    130
+   ],
+   "type": "vin",
+   "value": "3VWJ2DE07C2611152"
+  }
+ ],
+ "template_id": "policy_change-10",
+ "text": "yeah so my policy number's zero seven five Z as in zebra eight one nine eight three nine and, like, I'm replacing my car, the VIN, let me read it off the paperwork three victor whiskey juliet two delta echo oh seven charlie two six triple one five two did I read that right",
+ "utt_id": "36c6bc8d7132",
+ "written": "Yeah so my policy number's 075Z819839 and, like, I'm replacing my car, the VIN, let me read it off the paperwork 3VWJ2DE07C2611152 did I read that right."
+}

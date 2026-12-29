@@ -1,0 +1,59 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 330,
+   "text": "okay, um, let me think"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 423,
+   "text": "I'd say a deductible of two thousand"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 294,
+   "text": "and like, who I have now is"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 850,
+   "text": "Torvale Insurance"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "they just raised my rate so I'm shopping around"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    47,
+    59
+   ],
+   "span_written": [
+    47,
+    53
+   ],
+   "type": "deductible",
+   "value": "2000"
+  },
+  {
+   "span_spoken": [
+    88,
+    105
+   ],
+   "span_written": [
+    82,
+    99
+   ],
+   "type": "carrier",
+   "value": "Torvale Insurance"
+  }
+ ],
+ "template_id": "quote_intake-05",
+ "text": "okay, um, let me think I'd say a deductible of two thousand and like, who I have now is Torvale Insurance they just raised my rate so I'm shopping around",
+ "utt_id": "08d96317a0ed",
+ "written": "Okay, um, let me think I'd say a deductible of $2,000 and like, who I have now is Torvale Insurance they just raised my rate so I'm shopping around."
+}

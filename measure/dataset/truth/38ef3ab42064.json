@@ -1,0 +1,81 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 390,
+   "text": "okay"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 356,
+   "text": "it's kept in ZIP code double seven four zero seven"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 348,
+   "text": "and, um, I was born"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 381,
+   "text": "November fifteenth nineteen ninety six"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 410,
+   "text": "and currently, like, I'm insured with"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 845,
+   "text": "Fennick Hollow Mutual"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "thanks for checking for me"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    27,
+    55
+   ],
+   "span_written": [
+    27,
+    32
+   ],
+   "type": "zip",
+   "value": "77407"
+  },
+  {
+   "span_spoken": [
+    76,
+    114
+   ],
+   "span_written": [
+    53,
+    70
+   ],
+   "type": "dob",
+   "value": "1996-11-15"
+  },
+  {
+   "span_spoken": [
+    153,
+    174
+   ],
+   "span_written": [
+    109,
+    130
+   ],
+   "type": "carrier",
+   "value": "Fennick Hollow Mutual"
+  }
+ ],
+ "template_id": "quote_intake-14",
+ "text": "okay it's kept in ZIP code double seven four zero seven and, um, I was born November fifteenth nineteen ninety six and currently, like, I'm insured with Fennick Hollow Mutual thanks for checking for me",
+ "utt_id": "38ef3ab42064",
+ "written": "Okay it's kept in ZIP code 77407 and, um, I was born November 15, 1996 and currently, like, I'm insured with Fennick Hollow Mutual thanks for checking for me."
+}

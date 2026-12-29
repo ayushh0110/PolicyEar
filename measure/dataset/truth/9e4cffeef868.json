@@ -1,0 +1,69 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 389,
+   "text": "okay"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 339,
+   "text": "the VIN, it's one F as in frank T as in tom"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 299,
+   "text": "Z as in zebra F as in frank C as in cat nine M as in mary six"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 255,
+   "text": "one U as in uncle nine two two nine three eight"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 359,
+   "text": "and, um, it's going to be kept at my work now, which is"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 757,
+   "text": "ZIP code zero two triple nine"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "I park in the garage there overnight"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    19,
+    158
+   ],
+   "span_written": [
+    19,
+    36
+   ],
+   "type": "vin",
+   "value": "1FTZFC9M61U922938"
+  },
+  {
+   "span_spoken": [
+    224,
+    244
+   ],
+   "span_written": [
+    102,
+    107
+   ],
+   "type": "zip",
+   "value": "02999"
+  }
+ ],
+ "template_id": "policy_change-11",
+ "text": "okay the VIN, it's one F as in frank T as in tom Z as in zebra F as in frank C as in cat nine M as in mary six one U as in uncle nine two two nine three eight and, um, it's going to be kept at my work now, which is ZIP code zero two triple nine I park in the garage there overnight",
+ "utt_id": "9e4cffeef868",
+ "written": "Okay the VIN, it's 1FTZFC9M61U922938 and, um, it's going to be kept at my work now, which is ZIP code 02999 I park in the garage there overnight."
+}

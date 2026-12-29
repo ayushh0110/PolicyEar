@@ -1,0 +1,20 @@
+{
+ "backend": "reference",
+ "channels": [
+  "g711",
+  "g711_snr10"
+ ],
+ "clips": 100,
+ "config": "base",
+ "dataset": "measure/dataset",
+ "dataset_sha256": "e592778433d685374f38e94a22e713e2edc64c498b13b6c51ccff1ca9d196285",
+ "elapsed_s": 258.796,
+ "label": "reference engines: Kokoro-82M TTS, faster-whisper STT",
+ "representative": true,
+ "seed": 0,
+ "splits": [
+  "heldout"
+ ],
+ "stt_decodes": 200,
+ "stt_model": "small.en"
+}

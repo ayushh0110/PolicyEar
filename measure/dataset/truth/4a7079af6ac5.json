@@ -1,0 +1,91 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 263,
+   "text": "um, okay"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 394,
+   "text": "the VIN, it's on the windshield, hold on"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 253,
+   "text": "one F T"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 416,
+   "text": "E four nine five A two"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 313,
+   "text": "L G five nine oh seven nine two"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 363,
+   "text": "and, uh, my date of birth"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 340,
+   "text": "is oh four ten nineteen fifty"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 888,
+   "text": "and a deductible of two thousand is fine"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "I just want the basics"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    50,
+    112
+   ],
+   "span_written": [
+    50,
+    67
+   ],
+   "type": "vin",
+   "value": "1FTE495A2LG590792"
+  },
+  {
+   "span_spoken": [
+    142,
+    168
+   ],
+   "span_written": [
+    97,
+    107
+   ],
+   "type": "dob",
+   "value": "1950-04-10"
+  },
+  {
+   "span_spoken": [
+    189,
+    201
+   ],
+   "span_written": [
+    128,
+    134
+   ],
+   "type": "deductible",
+   "value": "2000"
+  }
+ ],
+ "template_id": "quote_intake-15",
+ "text": "um, okay the VIN, it's on the windshield, hold on one F T E four nine five A two L G five nine oh seven nine two and, uh, my date of birth is oh four ten nineteen fifty and a deductible of two thousand is fine I just want the basics",
+ "utt_id": "4a7079af6ac5",
+ "written": "Um, okay the VIN, it's on the windshield, hold on 1FTE495A2LG590792 and, uh, my date of birth is 04/10/1950 and a deductible of $2,000 is fine I just want the basics."
+}

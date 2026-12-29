@@ -1,0 +1,76 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 284,
+   "text": "uh, sure"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 256,
+   "text": "these days I'm insured through Northmoor Assurance"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 360,
+   "text": "my birthday is February first two thousand seven"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 449,
+   "text": "and the deductible, um, I'd want to go with"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 817,
+   "text": "fifteen hundred dollars"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "great, thank you"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    40,
+    59
+   ],
+   "span_written": [
+    40,
+    59
+   ],
+   "type": "carrier",
+   "value": "Northmoor Assurance"
+  },
+  {
+   "span_spoken": [
+    75,
+    108
+   ],
+   "span_written": [
+    75,
+    91
+   ],
+   "type": "dob",
+   "value": "2007-02-01"
+  },
+  {
+   "span_spoken": [
+    153,
+    176
+   ],
+   "span_written": [
+    136,
+    142
+   ],
+   "type": "deductible",
+   "value": "1500"
+  }
+ ],
+ "template_id": "quote_intake-08",
+ "text": "uh, sure these days I'm insured through Northmoor Assurance my birthday is February first two thousand seven and the deductible, um, I'd want to go with fifteen hundred dollars great, thank you",
+ "utt_id": "642209294fc3",
+ "written": "Uh, sure these days I'm insured through Northmoor Assurance my birthday is February 1, 2007 and the deductible, um, I'd want to go with $1,500 great, thank you."
+}

@@ -1,0 +1,128 @@
+reference engines: Kokoro-82M TTS, faster-whisper STT
+entity-weighted WER at weight 3 inside entity spans
+PolicyEar bench: backend reference (STT base.en), 200 utterances (100 held-out), channels g711_snr10, g711_loss2, 5 calibration reruns on dev (seeds 1 to 5) and 5 test reruns on held-out (seeds 6 to 10)
+thresholds: sd-M, alpha 0.05, M policyear 9, wer 1, cer 1, entity 2
+slot types scored: vin, mbi, policy_number, zip, dob, deductible, amount, carrier
+renders: 200 clips at rate 1.0; af_heart 50 dev, 50 held-out; am_michael 50 dev, 50 held-out
+clips over 30 s (Whisper's window): 0 of 200 (over 28 s: 0; longest 24.4 s)
+every number below is on the held-out split
+
+silent errors (base, g711_snr10): 4/214 slot values wrong but format-valid (reference engines: Kokoro-82M TTS, faster-whisper STT)
+silent errors (base, g711_loss2): 2/214 slot values wrong but format-valid (reference engines: Kokoro-82M TTS, faster-whisper STT)
+ZIP prefix table (decides which wrong ZIPs are silent): typed from memory, unverified: not checked against the USPS prefix list; check it and record the file or URL here before any ZIP silent-error number is quoted
+digit groups joined (base, g711_snr10): zip 7/30 (5 right, by hyphen 6, repeat 1, space or sentence break 1); policy_number 25/33 (10 right, by comma 17, decimal 1, hyphen 8, repeat 1, space or sentence break 3); vin 7/29 (2 right, by comma 2, hyphen 6, repeat 1); mbi 8/23 (2 right, by comma 2, decimal 1, hyphen 5, space or sentence break 1)
+digit groups joined (base, g711_loss2): zip 5/30 (2 right, by hyphen 5, repeat 1); policy_number 29/33 (16 right, by comma 22, decimal 1, hyphen 5, repeat 3, space or sentence break 2); vin 10/29 (6 right, by comma 5, decimal 1, hyphen 8, space or sentence break 1); mbi 9/23 (7 right, by comma 1, hyphen 6, space or sentence break 2)
+
+silent-error table (base run; reference engines: Kokoro-82M TTS, faster-whisper STT)
+channel      slot              n  correct  silent  detectable  missing
+g711_snr10   vin              29        3       0          14       12
+g711_snr10   mbi              23        5       2          14        2
+g711_snr10   policy_number    33       13       0          18        2
+g711_snr10   zip              30       22       0           6        2
+g711_snr10   dob              30       26       1           0        3
+g711_snr10   deductible       19       19       0           0        0
+g711_snr10   amount           20       20       0           0        0
+g711_snr10   carrier          30       26       1           0        3
+g711_loss2   vin              29       13       1           9        6
+g711_loss2   mbi              23       12       0           8        3
+g711_loss2   policy_number    33       18       0          15        0
+g711_loss2   zip              30       25       0           5        0
+g711_loss2   dob              30       26       1           0        3
+g711_loss2   deductible       19       19       0           0        0
+g711_loss2   amount           20       20       0           0        0
+g711_loss2   carrier          30       30       0           0        0
+
+silent-error sweep (held-out; models other than the bench's on the stated sample only)
+  base.en   clean16k    errors 57/214, silent 2/214; digit values joined 54/115 (29 right)
+  base.en   g711        errors 55/214, silent 2/214; digit values joined 53/115 (29 right)
+  base.en   g711_snr10  errors 80/214, silent 4/214; digit values joined 47/115 (19 right)
+  base.en   g711_loss2  errors 51/214, silent 2/214; digit values joined 53/115 (31 right)
+  tiny.en   g711        errors 59/214, silent 7/214; digit values joined 64/115 (42 right)
+  tiny.en   g711_snr10  errors 98/214, silent 9/214; digit values joined 56/115 (19 right)
+  small.en  g711        errors 28/214, silent 3/214; digit values joined 45/115 (40 right)
+  small.en  g711_snr10  errors 54/214, silent 4/214; digit values joined 40/115 (25 right)
+
+gate table (reference engines: Kokoro-82M TTS, faster-whisper STT)
+BLOCK = the gate blocks the change; pass = it lets it through; blind = PolicyEar cannot see any slot type (no verdict, never a pass); none = no verdict for another reason (the why line names it); n/a = the backend lacks what the case changes
+case                     kind        policyear  wer        cer        entity     note
+no_resample              regression  BLOCK      BLOCK      BLOCK      BLOCK      every gate should block it
+vad_onset_clip           regression  BLOCK      BLOCK      BLOCK      BLOCK
+lowpass_2500             regression  pass       BLOCK      BLOCK      BLOCK
+beam_narrow              regression  pass       pass       pass       pass
+no_vocab_prompt          regression  pass       pass       pass       pass
+repeated_digit_collapse  regression  BLOCK      pass       pass       pass
+zip_int_cast             regression  BLOCK      pass       pass       pass       fails the ZIP format check: a non-silent error
+vad_end_timeout_short    lookalike   BLOCK      BLOCK      BLOCK      BLOCK      cuts the slot-free closer
+vocab_prompt_extended    lookalike   pass       pass       pass       pass       an improvement or a no-op, as measured
+
+cost of a WER gate, by design (text layer, slot values untouched)
+discourse_filter         lookalike   pass       BLOCK      BLOCK      BLOCK      cost of a WER gate, by design
+numbers_as_words         lookalike   pass       pass       pass       pass       cost of a WER gate, by design
+
+stability: share of 20 utterance-level bootstrap resamples of the held-out split (seed 0) that give the same decision, base and candidate resampled together, thresholds fixed; a stability figure, not independent trials
+case                     policyear  wer        cer        entity
+no_resample              20/20      20/20      20/20      20/20
+vad_onset_clip           20/20      20/20      20/20      20/20
+lowpass_2500             15/20      20/20      20/20      20/20
+beam_narrow              18/20      20/20      16/20      20/20
+no_vocab_prompt          16/20      20/20      20/20      16/20
+repeated_digit_collapse  20/20      20/20      20/20      20/20
+zip_int_cast             20/20      20/20      20/20      12/20
+vad_end_timeout_short    20/20      20/20      20/20      20/20
+vocab_prompt_extended    20/20      20/20      19/20      20/20
+discourse_filter         20/20      20/20      20/20      15/20
+numbers_as_words         20/20      20/20      20/20      20/20
+
+why each decision:
+  no_resample policyear: blocked on slot:vin, slot:mbi, slot:policy_number, slot:zip, slot:dob, slot:deductible, slot:amount, slot:carrier, silent:total
+  no_resample wer: blocked on wer
+  no_resample cer: blocked on cer
+  no_resample entity: blocked on ew_wer, eer
+  vad_onset_clip policyear: blocked on slot:vin, slot:mbi, slot:policy_number, slot:dob, slot:deductible, slot:amount, slot:carrier, silent:total
+  vad_onset_clip wer: blocked on wer
+  vad_onset_clip cer: blocked on cer
+  vad_onset_clip entity: blocked on ew_wer, eer
+  lowpass_2500 policyear: no metric past its threshold
+  lowpass_2500 wer: blocked on wer
+  lowpass_2500 cer: blocked on cer
+  lowpass_2500 entity: blocked on ew_wer
+  beam_narrow: no metric past its threshold
+  no_vocab_prompt: no metric past its threshold
+  repeated_digit_collapse policyear: blocked on slot:policy_number
+  repeated_digit_collapse wer: no metric past its threshold
+  repeated_digit_collapse cer: no metric past its threshold
+  repeated_digit_collapse entity: no metric past its threshold
+  zip_int_cast policyear: blocked on slot:zip
+  zip_int_cast wer: no metric past its threshold
+  zip_int_cast cer: no metric past its threshold
+  zip_int_cast entity: no metric past its threshold
+  vad_end_timeout_short policyear: blocked on slot:policy_number, slot:dob, slot:deductible, slot:amount, slot:carrier
+  vad_end_timeout_short wer: blocked on wer
+  vad_end_timeout_short cer: blocked on cer
+  vad_end_timeout_short entity: blocked on ew_wer, eer
+  vocab_prompt_extended: no metric past its threshold
+  discourse_filter policyear: no metric past its threshold
+  discourse_filter wer: blocked on wer
+  discourse_filter cer: blocked on cer
+  discourse_filter entity: blocked on ew_wer
+  numbers_as_words: no metric past its threshold
+
+unchanged test reruns (held-out, at each gate's own threshold): policyear 0/5 blocked, 5/5 pass; wer 0/5 blocked, 5/5 pass; cer 0/5 blocked, 5/5 pass; entity 0/5 blocked, 5/5 pass
+edge counts (by-construction rows never count; a cell with no decision is undecided):
+  vs wer: edge 2 (2 regressions only PolicyEar blocks + 0 measured look-alikes only wer blocks); ties 6; regressions only wer blocks 1; measured look-alikes only PolicyEar blocks 0; undecided 0
+  vs cer: edge 2 (2 regressions only PolicyEar blocks + 0 measured look-alikes only cer blocks); ties 6; regressions only cer blocks 1; measured look-alikes only PolicyEar blocks 0; undecided 0
+  vs entity: edge 2 (2 regressions only PolicyEar blocks + 0 measured look-alikes only entity blocks); ties 6; regressions only entity blocks 1; measured look-alikes only PolicyEar blocks 0; undecided 0
+sketch criteria:
+  not met: impressive: PolicyEar blocks >= 6 of 7 regressions (PolicyEar blocks 4 of 7: no_resample, vad_onset_clip, repeated_digit_collapse, zip_int_cast)
+  met: impressive: PolicyEar blocks 0 of 5 unchanged reruns (PolicyEar passed all 5 unchanged reruns with a verdict)
+  met: impressive: normalised WER misses >= 3 of the 6 non-sanity regressions (normalised WER misses (passes) 4 of 6: beam_narrow, no_vocab_prompt, repeated_digit_collapse, zip_int_cast)
+  met: impressive: entity-weighted misses at least one regression PolicyEar blocks (regressions PolicyEar blocks and entity passes: repeated_digit_collapse, zip_int_cast)
+  not met: impressive: WER blocks vad_end_timeout_short and PolicyEar passes it (vad_end_timeout_short: wer blocks, PolicyEar blocks)
+  not met: impressive: on G.711, >= 20% of MBI, DOB, deductible and carrier errors are silent (base.en g711: 1 of 16 errors silent (6%; mbi 0/13, dob 1/3, deductible 0/0, carrier 0/0))
+  not met: embarrassing: entity-weighted ties on every regression and no measured look-alike splits the gates (entity ties PolicyEar on 4 of 7 regressions; measured look-alikes where a baseline and PolicyEar differ: none)
+  not met: embarrassing: some gate misses the no_resample sanity case (no_resample passed by: no gate)
+  not met: embarrassing: PolicyEar blocks an unchanged rerun at its own threshold (PolicyEar passed all 5 unchanged reruns with a verdict)
+  not met: embarrassing: base.en slot error rate on G.711 near zero (< 2%) (base.en g711: slot error rate 55/214 = 25.7%)
+
+elapsed: 3254.3 s, 4400 STT decodes
+wrote measure/bench.json: 11 gate rows, 4400 STT decodes in 3254.3 s

@@ -1,0 +1,76 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 286,
+   "text": "well"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 358,
+   "text": "the car's parked at home, ZIP code one nine six two oh"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 250,
+   "text": "um, insurance-wise I'm with"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 375,
+   "text": "Brinemoor Casualty"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 778,
+   "text": "and the deductible should be two thousand"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "is that enough to get a quote"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    40,
+    59
+   ],
+   "span_written": [
+    40,
+    45
+   ],
+   "type": "zip",
+   "value": "19620"
+  },
+  {
+   "span_spoken": [
+    88,
+    106
+   ],
+   "span_written": [
+    74,
+    92
+   ],
+   "type": "carrier",
+   "value": "Brinemoor Casualty"
+  },
+  {
+   "span_spoken": [
+    136,
+    148
+   ],
+   "span_written": [
+    122,
+    128
+   ],
+   "type": "deductible",
+   "value": "2000"
+  }
+ ],
+ "template_id": "quote_intake-04",
+ "text": "well the car's parked at home, ZIP code one nine six two oh um, insurance-wise I'm with Brinemoor Casualty and the deductible should be two thousand is that enough to get a quote",
+ "utt_id": "29d085c87bf5",
+ "written": "Well the car's parked at home, ZIP code 19620 um, insurance-wise I'm with Brinemoor Casualty and the deductible should be $2,000 is that enough to get a quote."
+}

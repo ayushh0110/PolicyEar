@@ -1,0 +1,91 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 341,
+   "text": "okay so"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 278,
+   "text": "Medicare number five R four"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 422,
+   "text": "one N J seven"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 312,
+   "text": "V W three three"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 305,
+   "text": "um, date of birth"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 358,
+   "text": "ten eleven nineteen thirty three"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 360,
+   "text": "and, uh, I live in"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 735,
+   "text": "ZIP code one five nine six zero"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "my daughter usually helps me with this stuff"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    24,
+    65
+   ],
+   "span_written": [
+    24,
+    35
+   ],
+   "type": "mbi",
+   "value": "5R41NJ7VW33"
+  },
+  {
+   "span_spoken": [
+    84,
+    116
+   ],
+   "span_written": [
+    54,
+    64
+   ],
+   "type": "dob",
+   "value": "1933-10-11"
+  },
+  {
+   "span_spoken": [
+    145,
+    167
+   ],
+   "span_written": [
+    93,
+    98
+   ],
+   "type": "zip",
+   "value": "15960"
+  }
+ ],
+ "template_id": "medicare_intake-04",
+ "text": "okay so Medicare number five R four one N J seven V W three three um, date of birth ten eleven nineteen thirty three and, uh, I live in ZIP code one five nine six zero my daughter usually helps me with this stuff",
+ "utt_id": "40941e8e313f",
+ "written": "Okay so Medicare number 5R41NJ7VW33 um, date of birth 10/11/1933 and, uh, I live in ZIP code 15960 my daughter usually helps me with this stuff."
+}

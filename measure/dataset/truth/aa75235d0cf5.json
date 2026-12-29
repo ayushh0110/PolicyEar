@@ -1,0 +1,69 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 413,
+   "text": "yeah, hi"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 274,
+   "text": "my policy number is E X X"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 432,
+   "text": "eight double six"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 328,
+   "text": "one nine six five"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 377,
+   "text": "and I want to, um, pay"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 838,
+   "text": "two thousand two hundred ninety one dollars and sixty nine cents"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "that's the full balance I think"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    29,
+    69
+   ],
+   "span_written": [
+    29,
+    39
+   ],
+   "type": "policy_number",
+   "value": "EXX8661965"
+  },
+  {
+   "span_spoken": [
+    93,
+    157
+   ],
+   "span_written": [
+    63,
+    72
+   ],
+   "type": "amount",
+   "value": "2291.69"
+  }
+ ],
+ "template_id": "billing_payment-01",
+ "text": "yeah, hi my policy number is E X X eight double six one nine six five and I want to, um, pay two thousand two hundred ninety one dollars and sixty nine cents that's the full balance I think",
+ "utt_id": "aa75235d0cf5",
+ "written": "Yeah, hi my policy number is EXX8661965 and I want to, um, pay $2,291.69 that's the full balance I think."
+}

@@ -1,0 +1,59 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 306,
+   "text": "alright"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 313,
+   "text": "I think a thousand dollars for the deductible"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 343,
+   "text": "and, uh, wait, that's the mailing address, the car's actually kept at my mom's, so the ZIP there is"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 703,
+   "text": "four three eight oh oh"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "she lives pretty close by"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    16,
+    34
+   ],
+   "span_written": [
+    16,
+    22
+   ],
+   "type": "deductible",
+   "value": "1000"
+  },
+  {
+   "span_spoken": [
+    154,
+    176
+   ],
+   "span_written": [
+    142,
+    147
+   ],
+   "type": "zip",
+   "value": "43800"
+  }
+ ],
+ "template_id": "quote_intake-09",
+ "text": "alright I think a thousand dollars for the deductible and, uh, wait, that's the mailing address, the car's actually kept at my mom's, so the ZIP there is four three eight oh oh she lives pretty close by",
+ "utt_id": "b8de49c0a192",
+ "written": "Alright I think $1,000 for the deductible and, uh, wait, that's the mailing address, the car's actually kept at my mom's, so the ZIP there is 43800 she lives pretty close by."
+}

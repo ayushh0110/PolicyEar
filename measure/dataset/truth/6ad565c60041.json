@@ -1,0 +1,76 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 270,
+   "text": "well"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 275,
+   "text": "the car's parked at home, ZIP code zero four five two three"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 303,
+   "text": "um, insurance-wise I'm with"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 385,
+   "text": "Corrin Bay Indemnity"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 795,
+   "text": "and the deductible should be seven hundred fifty"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "is that enough to get a quote"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    40,
+    64
+   ],
+   "span_written": [
+    40,
+    45
+   ],
+   "type": "zip",
+   "value": "04523"
+  },
+  {
+   "span_spoken": [
+    93,
+    113
+   ],
+   "span_written": [
+    74,
+    94
+   ],
+   "type": "carrier",
+   "value": "Corrin Bay Indemnity"
+  },
+  {
+   "span_spoken": [
+    143,
+    162
+   ],
+   "span_written": [
+    124,
+    128
+   ],
+   "type": "deductible",
+   "value": "750"
+  }
+ ],
+ "template_id": "quote_intake-04",
+ "text": "well the car's parked at home, ZIP code zero four five two three um, insurance-wise I'm with Corrin Bay Indemnity and the deductible should be seven hundred fifty is that enough to get a quote",
+ "utt_id": "6ad565c60041",
+ "written": "Well the car's parked at home, ZIP code 04523 um, insurance-wise I'm with Corrin Bay Indemnity and the deductible should be $750 is that enough to get a quote."
+}

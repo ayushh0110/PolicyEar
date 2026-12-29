@@ -1,0 +1,69 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 364,
+   "text": "sure, um"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 303,
+   "text": "I'm paying one thousand four hundred twelve dollars and fifty seven cents"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 261,
+   "text": "and, uh, my policy number is"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 402,
+   "text": "T as in tom V as in victor N as in nancy"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 362,
+   "text": "nine nine eight"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 747,
+   "text": "seven seven seven eight"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "and that's all I needed today"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    20,
+    82
+   ],
+   "span_written": [
+    20,
+    29
+   ],
+   "type": "amount",
+   "value": "1412.57"
+  },
+  {
+   "span_spoken": [
+    112,
+    192
+   ],
+   "span_written": [
+    59,
+    69
+   ],
+   "type": "policy_number",
+   "value": "TVN9987778"
+  }
+ ],
+ "template_id": "billing_payment-14",
+ "text": "sure, um I'm paying one thousand four hundred twelve dollars and fifty seven cents and, uh, my policy number is T as in tom V as in victor N as in nancy nine nine eight seven seven seven eight and that's all I needed today",
+ "utt_id": "d877444c3dda",
+ "written": "Sure, um I'm paying $1,412.57 and, uh, my policy number is TVN9987778 and that's all I needed today."
+}

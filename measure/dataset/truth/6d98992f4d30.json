@@ -1,0 +1,84 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 364,
+   "text": "yeah, hi"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 365,
+   "text": "my policy number, let me grab it"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 382,
+   "text": "V as in victor U as in uncle"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 425,
+   "text": "five seven eight seven"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 365,
+   "text": "seven three one nine"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 438,
+   "text": "and I'm adding, um, a car I just bought, the VIN is"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 395,
+   "text": "whiskey bravo alpha oh yankee juliet"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 282,
+   "text": "alpha hotel four golf sierra"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 863,
+   "text": "one five nine three double four"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "I picked it up yesterday"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    42,
+    114
+   ],
+   "span_written": [
+    42,
+    52
+   ],
+   "type": "policy_number",
+   "value": "VU57877319"
+  },
+  {
+   "span_spoken": [
+    167,
+    264
+   ],
+   "span_written": [
+    105,
+    122
+   ],
+   "type": "vin",
+   "value": "WBA0YJAH4GS159344"
+  }
+ ],
+ "template_id": "policy_change-01",
+ "text": "yeah, hi my policy number, let me grab it V as in victor U as in uncle five seven eight seven seven three one nine and I'm adding, um, a car I just bought, the VIN is whiskey bravo alpha oh yankee juliet alpha hotel four golf sierra one five nine three double four I picked it up yesterday",
+ "utt_id": "6d98992f4d30",
+ "written": "Yeah, hi my policy number, let me grab it VU57877319 and I'm adding, um, a car I just bought, the VIN is WBA0YJAH4GS159344 I picked it up yesterday."
+}

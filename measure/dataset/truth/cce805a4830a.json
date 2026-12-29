@@ -1,0 +1,79 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 256,
+   "text": "okay, so"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 252,
+   "text": "VIN is one H G C B"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 324,
+   "text": "B R V one six"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 348,
+   "text": "Z double seven one oh seven three"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 364,
+   "text": "and, uh, the policy I want it on"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 298,
+   "text": "that's S as in sam three five two"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 450,
+   "text": "eight one seven"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 852,
+   "text": "nine nine five"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "I think that's my auto policy, I have homeowners with you too"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    16,
+    75
+   ],
+   "span_written": [
+    16,
+    33
+   ],
+   "type": "vin",
+   "value": "1HGCBBRV16Z771073"
+  },
+  {
+   "span_spoken": [
+    116,
+    173
+   ],
+   "span_written": [
+    74,
+    84
+   ],
+   "type": "policy_number",
+   "value": "S352817995"
+  }
+ ],
+ "template_id": "policy_change-07",
+ "text": "okay, so VIN is one H G C B B R V one six Z double seven one oh seven three and, uh, the policy I want it on that's S as in sam three five two eight one seven nine nine five I think that's my auto policy, I have homeowners with you too",
+ "utt_id": "cce805a4830a",
+ "written": "Okay, so VIN is 1HGCBBRV16Z771073 and, uh, the policy I want it on that's S352817995 I think that's my auto policy, I have homeowners with you too."
+}

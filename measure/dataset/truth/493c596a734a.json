@@ -1,0 +1,81 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 301,
+   "text": "okay"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 283,
+   "text": "it's kept in ZIP code oh five eight nine five"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 289,
+   "text": "and, um, I was born"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 343,
+   "text": "the twenty fifth of November, forty two"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 258,
+   "text": "and currently, like, I'm insured with"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 778,
+   "text": "Tilbury Crest Assurance"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "thanks for checking for me"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    27,
+    50
+   ],
+   "span_written": [
+    27,
+    32
+   ],
+   "type": "zip",
+   "value": "05895"
+  },
+  {
+   "span_spoken": [
+    71,
+    110
+   ],
+   "span_written": [
+    53,
+    78
+   ],
+   "type": "dob",
+   "value": "1942-11-25"
+  },
+  {
+   "span_spoken": [
+    149,
+    172
+   ],
+   "span_written": [
+    117,
+    140
+   ],
+   "type": "carrier",
+   "value": "Tilbury Crest Assurance"
+  }
+ ],
+ "template_id": "quote_intake-14",
+ "text": "okay it's kept in ZIP code oh five eight nine five and, um, I was born the twenty fifth of November, forty two and currently, like, I'm insured with Tilbury Crest Assurance thanks for checking for me",
+ "utt_id": "493c596a734a",
+ "written": "Okay it's kept in ZIP code 05895 and, um, I was born the 25th of November, '42 and currently, like, I'm insured with Tilbury Crest Assurance thanks for checking for me."
+}

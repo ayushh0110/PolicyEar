@@ -1,0 +1,42 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 296,
+   "text": "yes"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 277,
+   "text": "the number on my red, white and blue card is one W as in william eight oh G as in george eight"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 797,
+   "text": "one Y as in yellow V as in victor oh five"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "is that the number you wanted"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    49,
+    140
+   ],
+   "span_written": [
+    49,
+    60
+   ],
+   "type": "mbi",
+   "value": "1W80G81YV05"
+  }
+ ],
+ "template_id": "medicare_intake-03",
+ "text": "yes the number on my red, white and blue card is one W as in william eight oh G as in george eight one Y as in yellow V as in victor oh five is that the number you wanted",
+ "utt_id": "567a7879ffb1",
+ "written": "Yes the number on my red, white and blue card is 1W80G81YV05 is that the number you wanted."
+}

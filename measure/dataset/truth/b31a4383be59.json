@@ -1,0 +1,74 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 308,
+   "text": "alright, um"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 328,
+   "text": "I'm looking at my declarations page, and"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 266,
+   "text": "it says L V"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 437,
+   "text": "eight two seven one"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 351,
+   "text": "five eight double seven"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 333,
+   "text": "and, uh, the new ZIP, we just moved, it's"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 823,
+   "text": "zero two nine five eight"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "do I need to send anything else"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    61,
+    108
+   ],
+   "span_written": [
+    61,
+    71
+   ],
+   "type": "policy_number",
+   "value": "LV82715877"
+  },
+  {
+   "span_spoken": [
+    151,
+    175
+   ],
+   "span_written": [
+    114,
+    119
+   ],
+   "type": "zip",
+   "value": "02958"
+  }
+ ],
+ "template_id": "policy_change-12",
+ "text": "alright, um I'm looking at my declarations page, and it says L V eight two seven one five eight double seven and, uh, the new ZIP, we just moved, it's zero two nine five eight do I need to send anything else",
+ "utt_id": "b31a4383be59",
+ "written": "Alright, um I'm looking at my declarations page, and it says LV82715877 and, uh, the new ZIP, we just moved, it's 02958 do I need to send anything else."
+}

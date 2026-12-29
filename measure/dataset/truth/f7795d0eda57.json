@@ -1,0 +1,76 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 342,
+   "text": "uh, sure"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 411,
+   "text": "these days I'm insured through Veloria Assurance"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 253,
+   "text": "my birthday is the twenty third of March, oh one"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 410,
+   "text": "and the deductible, um, I'd want to go with"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 836,
+   "text": "fifteen hundred dollars"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "great, thank you"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    40,
+    57
+   ],
+   "span_written": [
+    40,
+    57
+   ],
+   "type": "carrier",
+   "value": "Veloria Assurance"
+  },
+  {
+   "span_spoken": [
+    73,
+    106
+   ],
+   "span_written": [
+    73,
+    95
+   ],
+   "type": "dob",
+   "value": "2001-03-23"
+  },
+  {
+   "span_spoken": [
+    151,
+    174
+   ],
+   "span_written": [
+    140,
+    146
+   ],
+   "type": "deductible",
+   "value": "1500"
+  }
+ ],
+ "template_id": "quote_intake-08",
+ "text": "uh, sure these days I'm insured through Veloria Assurance my birthday is the twenty third of March, oh one and the deductible, um, I'd want to go with fifteen hundred dollars great, thank you",
+ "utt_id": "f7795d0eda57",
+ "written": "Uh, sure these days I'm insured through Veloria Assurance my birthday is the 23rd of March, '01 and the deductible, um, I'd want to go with $1,500 great, thank you."
+}

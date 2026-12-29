@@ -1,0 +1,69 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 370,
+   "text": "uh, sure"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 292,
+   "text": "the Medicare number should be eight D as in david J as in john"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 374,
+   "text": "eight R as in robert K as in king five"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 287,
+   "text": "W as in william P as in peter zero four"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 340,
+   "text": "and, you know, I'm in"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 868,
+   "text": "ZIP oh two eight two five"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "I just moved here in the spring"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    39,
+    150
+   ],
+   "span_written": [
+    39,
+    50
+   ],
+   "type": "mbi",
+   "value": "8DJ8RK5WP04"
+  },
+  {
+   "span_spoken": [
+    177,
+    198
+   ],
+   "span_written": [
+    77,
+    82
+   ],
+   "type": "zip",
+   "value": "02825"
+  }
+ ],
+ "template_id": "medicare_intake-07",
+ "text": "uh, sure the Medicare number should be eight D as in david J as in john eight R as in robert K as in king five W as in william P as in peter zero four and, you know, I'm in ZIP oh two eight two five I just moved here in the spring",
+ "utt_id": "9bfb3e20d82e",
+ "written": "Uh, sure the Medicare number should be 8DJ8RK5WP04 and, you know, I'm in ZIP 02825 I just moved here in the spring."
+}

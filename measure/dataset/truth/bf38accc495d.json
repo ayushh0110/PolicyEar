@@ -1,0 +1,69 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 400,
+   "text": "okay, so"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 395,
+   "text": "I owe three thousand three hundred sixty dollars and sixty seven cents"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 371,
+   "text": "and, um, my policy number, I have it right here"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 367,
+   "text": "A V"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 310,
+   "text": "six oh eight"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 792,
+   "text": "Z eight double six four"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "I'd like to pay it all now"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    15,
+    79
+   ],
+   "span_written": [
+    15,
+    24
+   ],
+   "type": "amount",
+   "value": "3360.67"
+  },
+  {
+   "span_spoken": [
+    128,
+    168
+   ],
+   "span_written": [
+    73,
+    83
+   ],
+   "type": "policy_number",
+   "value": "AV608Z8664"
+  }
+ ],
+ "template_id": "billing_payment-16",
+ "text": "okay, so I owe three thousand three hundred sixty dollars and sixty seven cents and, um, my policy number, I have it right here A V six oh eight Z eight double six four I'd like to pay it all now",
+ "utt_id": "bf38accc495d",
+ "written": "Okay, so I owe $3,360.67 and, um, my policy number, I have it right here AV608Z8664 I'd like to pay it all now."
+}

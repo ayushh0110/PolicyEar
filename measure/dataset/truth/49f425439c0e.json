@@ -1,0 +1,81 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 299,
+   "text": "well, let me see"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 348,
+   "text": "deductible would be one thousand five hundred"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 411,
+   "text": "and my, uh, date of birth"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 336,
+   "text": "it's twelve oh one two thousand"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 403,
+   "text": "and I'm with, um"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 834,
+   "text": "Brackenfield Assurance"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "right now, yeah, that's all of it"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    37,
+    62
+   ],
+   "span_written": [
+    37,
+    43
+   ],
+   "type": "deductible",
+   "value": "1500"
+  },
+  {
+   "span_spoken": [
+    94,
+    120
+   ],
+   "span_written": [
+    75,
+    85
+   ],
+   "type": "dob",
+   "value": "2000-12-01"
+  },
+  {
+   "span_spoken": [
+    138,
+    160
+   ],
+   "span_written": [
+    103,
+    125
+   ],
+   "type": "carrier",
+   "value": "Brackenfield Assurance"
+  }
+ ],
+ "template_id": "quote_intake-13",
+ "text": "well, let me see deductible would be one thousand five hundred and my, uh, date of birth it's twelve oh one two thousand and I'm with, um Brackenfield Assurance right now, yeah, that's all of it",
+ "utt_id": "49f425439c0e",
+ "written": "Well, let me see deductible would be $1,500 and my, uh, date of birth it's 12/01/2000 and I'm with, um Brackenfield Assurance right now, yeah, that's all of it."
+}

@@ -1,0 +1,69 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 396,
+   "text": "okay"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 347,
+   "text": "the policy number's K P M"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 420,
+   "text": "six eight three"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 416,
+   "text": "double five oh one"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 354,
+   "text": "and, like, the total due is"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 834,
+   "text": "one thousand seven hundred twenty six dollars and forty two cents"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "can I do that over the phone"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    25,
+    65
+   ],
+   "span_written": [
+    25,
+    35
+   ],
+   "type": "policy_number",
+   "value": "KPM6835501"
+  },
+  {
+   "span_spoken": [
+    94,
+    159
+   ],
+   "span_written": [
+    64,
+    73
+   ],
+   "type": "amount",
+   "value": "1726.42"
+  }
+ ],
+ "template_id": "billing_payment-13",
+ "text": "okay the policy number's K P M six eight three double five oh one and, like, the total due is one thousand seven hundred twenty six dollars and forty two cents can I do that over the phone",
+ "utt_id": "ce35d76cf708",
+ "written": "Okay the policy number's KPM6835501 and, like, the total due is $1,726.42 can I do that over the phone."
+}

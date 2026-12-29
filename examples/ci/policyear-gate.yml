@@ -1,0 +1,61 @@
+# PolicyEar as a pull-request gate on your own STT setup (an example; copy it to .github/workflows/ and adjust).
+#
+# Untested: this workflow has never run on GitHub Actions. What has run is the same sequence by hand: the
+# faster-whisper adapter in examples/adapter reproduces the reference base transcripts, and `policyear gate` exits 0
+# on an unchanged rerun and 1 on a planted slot bug. No STT other than Whisper has been through the adapter.
+#
+# What it assumes is already on the main branch, made once with the same adapter and committed or cached:
+#   ci/dataset/                 a PolicyEar dataset with its Kokoro renders (policyear generate, then
+#                               policyear render --backend reference --rates 1.0 --alternate-voices)
+#   ci/base/                    your base run on it:  policyear transcribe --backend external --config base ...
+# Nothing else: the gate is the paired sign-flip test at decision time, so it needs no reruns and no thresholds file.
+#
+# Each pull request then transcribes the held-out split with the candidate settings and gates it against the base.
+# `policyear gate` exits 0 on pass, 1 on a slot regression (the job fails) and 2 when it cannot decide (another
+# dataset, a missing clip, a slot type with too few values), which fails the job too: no verdict is never a pass.
+
+name: policyear-gate
+
+on:
+  pull_request:
+    paths: ["stt/**", "pipeline/**", "policyear/**"]
+
+jobs:
+  gate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install PolicyEar and your adapter's own dependencies
+        run: |
+          pip install ./policyear
+          pip install -r stt/requirements.txt
+
+      - name: Transcribe the held-out split with the candidate STT settings
+        env:
+          POLICYEAR_EXTERNAL_STT: stt.policyear_adapter:factory   # your module:factory (backends/external.py)
+          PYTHONPATH: .   # the repository root, so the installed policyear script can import stt.policyear_adapter
+        # The candidate is the pull request's own adapter code and settings, checked out above.
+        run: |
+          policyear transcribe --dataset ci/dataset --backend external --config base \
+            --channels g711_snr10,g711_loss2 --split heldout --workers 2 --out build/candidate
+
+      - name: Gate on slot values
+        shell: bash   # -eo pipefail, so the gate's exit code survives the tee
+        run: |
+          policyear gate --baseline-run ci/base --candidate-run build/candidate --metric policyear \
+            | tee build/gate-policyear.txt
+
+      - name: Keep the transcripts and the gate's output
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: policyear-gate
+          path: |
+            build/candidate/transcripts.jsonl
+            build/gate-*.txt

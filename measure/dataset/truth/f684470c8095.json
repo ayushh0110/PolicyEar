@@ -1,0 +1,69 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 433,
+   "text": "okay so"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 359,
+   "text": "I want to make a payment of three thousand six hundred six dollars and ninety one cents"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 280,
+   "text": "and, uh, the policy number, let me find it"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 353,
+   "text": "J as in john M as in mary S as in sam"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 371,
+   "text": "double seven zero"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 830,
+   "text": "four eight two four"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "can you send me a receipt by email"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    36,
+    95
+   ],
+   "span_written": [
+    36,
+    45
+   ],
+   "type": "amount",
+   "value": "3606.91"
+  },
+  {
+   "span_spoken": [
+    139,
+    214
+   ],
+   "span_written": [
+    89,
+    99
+   ],
+   "type": "policy_number",
+   "value": "JMS7704824"
+  }
+ ],
+ "template_id": "billing_payment-02",
+ "text": "okay so I want to make a payment of three thousand six hundred six dollars and ninety one cents and, uh, the policy number, let me find it J as in john M as in mary S as in sam double seven zero four eight two four can you send me a receipt by email",
+ "utt_id": "f684470c8095",
+ "written": "Okay so I want to make a payment of $3,606.91 and, uh, the policy number, let me find it JMS7704824 can you send me a receipt by email."
+}

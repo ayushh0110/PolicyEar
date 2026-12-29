@@ -1,0 +1,157 @@
+/home/user/df-work/runs/infer/policyear/.venv-reference/lib/python3.12/site-packages/torch/nn/modules/rnn.py:1012: UserWarning: dropout option adds dropout after all but last recurrent layer, so non-zero dropout expects num_layers greater than 1, but got dropout=0.2 and num_layers=1
+  super().__init__("LSTM", *args, **kwargs)
+/home/user/df-work/runs/infer/policyear/.venv-reference/lib/python3.12/site-packages/torch/nn/modules/rnn.py:1012: UserWarning: dropout option adds dropout after all but last recurrent layer, so non-zero dropout expects num_layers greater than 1, but got dropout=0.2 and num_layers=1
+  super().__init__("LSTM", *args, **kwargs)
+/home/user/df-work/runs/infer/policyear/.venv-reference/lib/python3.12/site-packages/torch/nn/modules/rnn.py:1012: UserWarning: dropout option adds dropout after all but last recurrent layer, so non-zero dropout expects num_layers greater than 1, but got dropout=0.2 and num_layers=1
+  super().__init__("LSTM", *args, **kwargs)
+/home/user/df-work/runs/infer/policyear/.venv-reference/lib/python3.12/site-packages/torch/nn/modules/rnn.py:1012: UserWarning: dropout option adds dropout after all but last recurrent layer, so non-zero dropout expects num_layers greater than 1, but got dropout=0.2 and num_layers=1
+  super().__init__("LSTM", *args, **kwargs)
+/home/user/df-work/runs/infer/policyear/.venv-reference/lib/python3.12/site-packages/torch/nn/utils/weight_norm.py:145: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+/home/user/df-work/runs/infer/policyear/.venv-reference/lib/python3.12/site-packages/torch/nn/utils/weight_norm.py:145: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+/home/user/df-work/runs/infer/policyear/.venv-reference/lib/python3.12/site-packages/torch/nn/utils/weight_norm.py:145: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+/home/user/df-work/runs/infer/policyear/.venv-reference/lib/python3.12/site-packages/torch/nn/utils/weight_norm.py:145: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+/home/user/df-work/runs/infer/policyear/.venv-reference/lib/python3.12/site-packages/spacy/util.py:971: UserWarning: [W095] Model 'en_core_web_sm' (3.7.1) was trained with spaCy v3.7.2 and may not be 100% compatible with the current version (3.8.21). If you see errors or degraded performance, download a newer compatible model or retrain your custom model with the current spaCy version. For more details and available updates, run: python -m spacy validate
+  warnings.warn(warn_msg)
+/home/user/df-work/runs/infer/policyear/.venv-reference/lib/python3.12/site-packages/spacy/util.py:971: UserWarning: [W095] Model 'en_core_web_sm' (3.7.1) was trained with spaCy v3.7.2 and may not be 100% compatible with the current version (3.8.21). If you see errors or degraded performance, download a newer compatible model or retrain your custom model with the current spaCy version. For more details and available updates, run: python -m spacy validate
+  warnings.warn(warn_msg)
+/home/user/df-work/runs/infer/policyear/.venv-reference/lib/python3.12/site-packages/spacy/util.py:971: UserWarning: [W095] Model 'en_core_web_sm' (3.7.1) was trained with spaCy v3.7.2 and may not be 100% compatible with the current version (3.8.21). If you see errors or degraded performance, download a newer compatible model or retrain your custom model with the current spaCy version. For more details and available updates, run: python -m spacy validate
+  warnings.warn(warn_msg)
+/home/user/df-work/runs/infer/policyear/.venv-reference/lib/python3.12/site-packages/spacy/util.py:971: UserWarning: [W095] Model 'en_core_web_sm' (3.7.1) was trained with spaCy v3.7.2 and may not be 100% compatible with the current version (3.8.21). If you see errors or degraded performance, download a newer compatible model or retrain your custom model with the current spaCy version. For more details and available updates, run: python -m spacy validate
+  warnings.warn(warn_msg)
+reference engines: Kokoro-82M TTS, faster-whisper STT
+entity-weighted WER at weight 3 inside entity spans
+PolicyEar bench: backend reference (STT base.en), 200 utterances (100 held-out), channels g711_snr10, g711_loss2, 5 calibration reruns on dev (seeds 1 to 5) and 5 test reruns on held-out (seeds 6 to 10)
+thresholds: sd-M, alpha 0.05, M policyear 9, wer 1, cer 1, entity 2
+slot types scored: vin, mbi, policy_number, zip, dob, deductible, amount, carrier
+renders: 200 clips at rate 1.0; af_heart 50 dev, 50 held-out; am_michael 50 dev, 50 held-out
+clips over 30 s (Whisper's window): 0 of 200 (over 28 s: 0; longest 24.4 s)
+every number below is on the held-out split
+
+silent errors (base, g711_snr10): 4/195 slot values wrong but format-valid (reference engines: Kokoro-82M TTS, faster-whisper STT)
+silent errors (base, g711_loss2): 1/195 slot values wrong but format-valid (reference engines: Kokoro-82M TTS, faster-whisper STT)
+ZIP prefix table (decides which wrong ZIPs are silent): typed from memory, unverified: not checked against the USPS prefix list; check it and record the file or URL here before any ZIP silent-error number is quoted
+digit groups joined (base, g711_snr10): zip 3/30 (2 right, by comma 1, hyphen 2); policy_number 28/34 (18 right, by comma 22, decimal 4, hyphen 5, repeat 3, space or sentence break 3); vin 7/24 (2 right, by comma 2, decimal 1, hyphen 4, repeat 1); mbi 10/18 (2 right, by comma 2, decimal 3, hyphen 3, repeat 3)
+digit groups joined (base, g711_loss2): zip 4/30 (3 right, by comma 1, decimal 2, hyphen 1); policy_number 26/34 (22 right, by comma 15, decimal 3, hyphen 2, repeat 4, space or sentence break 9); vin 7/24 (3 right, by decimal 1, hyphen 3, repeat 1, space or sentence break 4); mbi 12/18 (6 right, by comma 2, decimal 2, hyphen 5, repeat 4, space or sentence break 2)
+
+silent-error table (base run; reference engines: Kokoro-82M TTS, faster-whisper STT)
+channel      slot              n  correct  silent  detectable  missing
+g711_snr10   vin              24        5       0          12        7
+g711_snr10   mbi              18        3       1          13        1
+g711_snr10   policy_number    34       21       3          10        0
+g711_snr10   zip              30       26       0           4        0
+g711_snr10   dob              25       21       0           0        4
+g711_snr10   deductible       23       22       0           1        0
+g711_snr10   amount           19       19       0           0        0
+g711_snr10   carrier          22       19       0           0        3
+g711_loss2   vin              24       11       0          10        3
+g711_loss2   mbi              18        9       1           8        0
+g711_loss2   policy_number    34       25       0           8        1
+g711_loss2   zip              30       27       0           3        0
+g711_loss2   dob              25       24       0           0        1
+g711_loss2   deductible       23       23       0           0        0
+g711_loss2   amount           19       19       0           0        0
+g711_loss2   carrier          22       22       0           0        0
+
+silent-error sweep (held-out; models other than the bench's on the stated sample only)
+  base.en   clean16k    errors 37/195, silent 1/195; digit values joined 46/106 (32 right)
+  base.en   g711        errors 36/195, silent 1/195; digit values joined 49/106 (33 right)
+  base.en   g711_snr10  errors 59/195, silent 4/195; digit values joined 48/106 (24 right)
+  base.en   g711_loss2  errors 35/195, silent 1/195; digit values joined 49/106 (34 right)
+  tiny.en   g711        errors 45/195, silent 4/195; digit values joined 60/106 (41 right)
+  tiny.en   g711_snr10  errors 80/195, silent 10/195; digit values joined 57/106 (19 right)
+  small.en  g711        errors 19/195, silent 0/195; digit values joined 43/106 (37 right)
+  small.en  g711_snr10  errors 40/195, silent 7/195; digit values joined 43/106 (27 right)
+
+gate table (reference engines: Kokoro-82M TTS, faster-whisper STT)
+BLOCK = the gate blocks the change; pass = it lets it through; blind = PolicyEar cannot see any slot type (no verdict, never a pass); none = no verdict for another reason (the why line names it); n/a = the backend lacks what the case changes
+case                     kind        policyear  wer        cer        entity     note
+no_resample              regression  BLOCK      BLOCK      BLOCK      BLOCK      every gate should block it
+vad_onset_clip           regression  BLOCK      BLOCK      BLOCK      BLOCK
+lowpass_2500             regression  BLOCK      BLOCK      BLOCK      BLOCK
+beam_narrow              regression  BLOCK      pass       pass       pass
+no_vocab_prompt          regression  BLOCK      BLOCK      BLOCK      BLOCK
+repeated_digit_collapse  regression  BLOCK      pass       pass       BLOCK
+zip_int_cast             regression  BLOCK      pass       pass       BLOCK      fails the ZIP format check: a non-silent error
+vad_end_timeout_short    lookalike   BLOCK      BLOCK      BLOCK      BLOCK      look-alike by design; on g711_snr10 it cuts slot audio (93/100 held-out clips)
+vocab_prompt_extended    lookalike   pass       pass       pass       pass       an improvement or a no-op, as measured
+
+cost of a WER gate, by design (text layer, slot values untouched)
+discourse_filter         lookalike   pass       BLOCK      BLOCK      BLOCK      cost of a WER gate, by design
+numbers_as_words         lookalike   pass       pass       pass       pass       cost of a WER gate, by design
+
+stability: share of 20 utterance-level bootstrap resamples of the held-out split (seed 0) that give the same decision, base and candidate resampled together, thresholds fixed; a stability figure, not independent trials
+case                     policyear  wer        cer        entity
+no_resample              20/20      20/20      20/20      20/20
+vad_onset_clip           20/20      20/20      20/20      20/20
+lowpass_2500             19/20      20/20      20/20      20/20
+beam_narrow              20/20      17/20      15/20      17/20
+no_vocab_prompt          19/20      16/20      13/20      19/20
+repeated_digit_collapse  20/20      20/20      20/20      18/20
+zip_int_cast             20/20      20/20      20/20      20/20
+vad_end_timeout_short    20/20      20/20      20/20      20/20
+vocab_prompt_extended    19/20      20/20      20/20      20/20
+discourse_filter         20/20      20/20      20/20      20/20
+numbers_as_words         13/20      20/20      20/20      20/20
+
+why each decision:
+  no_resample policyear: blocked on slot:vin, slot:mbi, slot:policy_number, slot:zip, slot:dob, slot:deductible, slot:amount, slot:carrier, silent:total
+  no_resample wer: blocked on wer
+  no_resample cer: blocked on cer
+  no_resample entity: blocked on ew_wer, eer
+  vad_onset_clip policyear: blocked on slot:vin, slot:mbi, slot:policy_number, slot:zip, slot:dob, slot:deductible, slot:amount, slot:carrier
+  vad_onset_clip wer: blocked on wer
+  vad_onset_clip cer: blocked on cer
+  vad_onset_clip entity: blocked on ew_wer, eer
+  lowpass_2500 policyear: blocked on slot:mbi, slot:policy_number, silent:total
+  lowpass_2500 wer: blocked on wer
+  lowpass_2500 cer: blocked on cer
+  lowpass_2500 entity: blocked on ew_wer, eer
+  beam_narrow policyear: blocked on slot:mbi, slot:policy_number
+  beam_narrow wer: no metric past its threshold
+  beam_narrow cer: no metric past its threshold
+  beam_narrow entity: no metric past its threshold
+  no_vocab_prompt policyear: blocked on slot:mbi, slot:carrier
+  no_vocab_prompt wer: blocked on wer
+  no_vocab_prompt cer: blocked on cer
+  no_vocab_prompt entity: blocked on ew_wer, eer
+  repeated_digit_collapse policyear: blocked on slot:mbi, slot:policy_number, slot:zip, slot:dob
+  repeated_digit_collapse wer: no metric past its threshold
+  repeated_digit_collapse cer: no metric past its threshold
+  repeated_digit_collapse entity: blocked on ew_wer, eer
+  zip_int_cast policyear: blocked on slot:zip
+  zip_int_cast wer: no metric past its threshold
+  zip_int_cast cer: no metric past its threshold
+  zip_int_cast entity: blocked on eer
+  vad_end_timeout_short policyear: blocked on slot:mbi, slot:policy_number, slot:zip, slot:dob, slot:deductible, slot:amount, slot:carrier
+  vad_end_timeout_short wer: blocked on wer
+  vad_end_timeout_short cer: blocked on cer
+  vad_end_timeout_short entity: blocked on ew_wer, eer
+  vocab_prompt_extended: no metric past its threshold
+  discourse_filter policyear: no metric past its threshold
+  discourse_filter wer: blocked on wer
+  discourse_filter cer: blocked on cer
+  discourse_filter entity: blocked on ew_wer
+  numbers_as_words: no metric past its threshold
+
+unchanged test reruns (held-out, at each gate's own threshold): policyear 4/5 blocked, 1/5 pass; wer 0/5 blocked, 5/5 pass; cer 0/5 blocked, 5/5 pass; entity 0/5 blocked, 5/5 pass
+edge counts (by-construction rows never count; a cell with no decision is undecided):
+  vs wer: edge 3 (3 regressions only PolicyEar blocks + 0 measured look-alikes only wer blocks); ties 6 (5 both block, 1 both pass); regressions only wer blocks 0; measured look-alikes only PolicyEar blocks 0; undecided 0
+  vs cer: edge 3 (3 regressions only PolicyEar blocks + 0 measured look-alikes only cer blocks); ties 6 (5 both block, 1 both pass); regressions only cer blocks 0; measured look-alikes only PolicyEar blocks 0; undecided 0
+  vs entity: edge 1 (1 regressions only PolicyEar blocks + 0 measured look-alikes only entity blocks); ties 8 (7 both block, 1 both pass); regressions only entity blocks 0; measured look-alikes only PolicyEar blocks 0; undecided 0
+sketch criteria:
+  met: impressive: PolicyEar blocks >= 6 of 7 regressions (PolicyEar blocks 7 of 7: no_resample, vad_onset_clip, lowpass_2500, beam_narrow, no_vocab_prompt, repeated_digit_collapse, zip_int_cast)
+  not met: impressive: PolicyEar blocks 0 of 5 unchanged reruns (PolicyEar blocked 4 of 5 unchanged reruns)
+  met: impressive: normalised WER misses >= 3 of the 6 non-sanity regressions (normalised WER misses (passes) 3 of 6: beam_narrow, repeated_digit_collapse, zip_int_cast)
+  met: impressive: entity-weighted misses at least one regression PolicyEar blocks (regressions PolicyEar blocks and entity passes: beam_narrow)
+  not met: impressive: WER blocks vad_end_timeout_short and PolicyEar passes it (vad_end_timeout_short: wer blocks, PolicyEar blocks)
+  not met: impressive: on G.711, >= 20% of MBI, DOB, deductible and carrier errors are silent (base.en g711: 1 of 11 errors silent (9%; mbi 1/10, dob 0/1, deductible 0/0, carrier 0/0))
+  not met: embarrassing: entity-weighted ties on every regression and no measured look-alike splits the gates (entity ties PolicyEar on 6 of 7 regressions; measured look-alikes where a baseline and PolicyEar differ: none)
+  not met: embarrassing: some gate misses the no_resample sanity case (no_resample passed by: no gate)
+  met: embarrassing: PolicyEar blocks an unchanged rerun at its own threshold (PolicyEar blocked 4 of 5 unchanged reruns)
+  not met: embarrassing: base.en slot error rate on G.711 near zero (< 2%) (base.en g711: slot error rate 36/195 = 18.5%)
+
+elapsed: 2685.6 s, 4399 STT decodes

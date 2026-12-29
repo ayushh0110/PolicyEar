@@ -1,0 +1,69 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 349,
+   "text": "okay, so"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 290,
+   "text": "I owe two thousand one hundred eight dollars and thirty five cents"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 322,
+   "text": "and, um, my policy number, I have it right here"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 449,
+   "text": "H as in henry six six six"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 345,
+   "text": "eight eight four"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 839,
+   "text": "four one three"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "I'd like to pay it all now"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    15,
+    75
+   ],
+   "span_written": [
+    15,
+    24
+   ],
+   "type": "amount",
+   "value": "2108.35"
+  },
+  {
+   "span_spoken": [
+    124,
+    181
+   ],
+   "span_written": [
+    73,
+    83
+   ],
+   "type": "policy_number",
+   "value": "H666884413"
+  }
+ ],
+ "template_id": "billing_payment-16",
+ "text": "okay, so I owe two thousand one hundred eight dollars and thirty five cents and, um, my policy number, I have it right here H as in henry six six six eight eight four four one three I'd like to pay it all now",
+ "utt_id": "a46517355802",
+ "written": "Okay, so I owe $2,108.35 and, um, my policy number, I have it right here H666884413 I'd like to pay it all now."
+}

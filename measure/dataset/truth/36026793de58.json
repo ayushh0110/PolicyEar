@@ -1,0 +1,81 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 432,
+   "text": "okay"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 382,
+   "text": "it's kept in ZIP code zero two eight six two"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 308,
+   "text": "and, um, I was born"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 385,
+   "text": "the twenty first of November, fifty two"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 282,
+   "text": "and currently, like, I'm insured with"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 779,
+   "text": "Wrenfield Mutual"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "thanks for checking for me"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    27,
+    49
+   ],
+   "span_written": [
+    27,
+    32
+   ],
+   "type": "zip",
+   "value": "02862"
+  },
+  {
+   "span_spoken": [
+    70,
+    109
+   ],
+   "span_written": [
+    53,
+    78
+   ],
+   "type": "dob",
+   "value": "1952-11-21"
+  },
+  {
+   "span_spoken": [
+    148,
+    164
+   ],
+   "span_written": [
+    117,
+    133
+   ],
+   "type": "carrier",
+   "value": "Wrenfield Mutual"
+  }
+ ],
+ "template_id": "quote_intake-14",
+ "text": "okay it's kept in ZIP code zero two eight six two and, um, I was born the twenty first of November, fifty two and currently, like, I'm insured with Wrenfield Mutual thanks for checking for me",
+ "utt_id": "36026793de58",
+ "written": "Okay it's kept in ZIP code 02862 and, um, I was born the 21st of November, '52 and currently, like, I'm insured with Wrenfield Mutual thanks for checking for me."
+}

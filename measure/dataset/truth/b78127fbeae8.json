@@ -1,0 +1,64 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 384,
+   "text": "okay"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 333,
+   "text": "date of birth, February eleventh nineteen thirty four"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 430,
+   "text": "and, um, my Medicare ID, let me see"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 326,
+   "text": "five J as in john U as in uncle three R as in robert K as in king"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 789,
+   "text": "one W as in william U as in uncle two three"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "my husband's on a different plan, just so you know"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    20,
+    58
+   ],
+   "span_written": [
+    20,
+    37
+   ],
+   "type": "dob",
+   "value": "1934-02-11"
+  },
+  {
+   "span_spoken": [
+    95,
+    204
+   ],
+   "span_written": [
+    74,
+    85
+   ],
+   "type": "mbi",
+   "value": "5JU3RK1WU23"
+  }
+ ],
+ "template_id": "medicare_intake-12",
+ "text": "okay date of birth, February eleventh nineteen thirty four and, um, my Medicare ID, let me see five J as in john U as in uncle three R as in robert K as in king one W as in william U as in uncle two three my husband's on a different plan, just so you know",
+ "utt_id": "b78127fbeae8",
+ "written": "Okay date of birth, February 11, 1934 and, um, my Medicare ID, let me see 5JU3RK1WU23 my husband's on a different plan, just so you know."
+}

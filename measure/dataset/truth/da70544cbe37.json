@@ -1,0 +1,37 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 372,
+   "text": "alright"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 706,
+   "text": "I'll pay three thousand one hundred fifty seven dollars and forty nine cents"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "that's what the app said I owe"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    17,
+    84
+   ],
+   "span_written": [
+    17,
+    26
+   ],
+   "type": "amount",
+   "value": "3157.49"
+  }
+ ],
+ "template_id": "billing_payment-08",
+ "text": "alright I'll pay three thousand one hundred fifty seven dollars and forty nine cents that's what the app said I owe",
+ "utt_id": "da70544cbe37",
+ "written": "Alright I'll pay $3,157.49 that's what the app said I owe."
+}

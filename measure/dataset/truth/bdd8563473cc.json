@@ -1,0 +1,76 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 425,
+   "text": "well"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 425,
+   "text": "the car's parked at home, ZIP code oh oh six two oh"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 360,
+   "text": "um, insurance-wise I'm with"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 380,
+   "text": "Torvale Insurance"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 861,
+   "text": "and the deductible should be a thousand"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "is that enough to get a quote"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    40,
+    56
+   ],
+   "span_written": [
+    40,
+    45
+   ],
+   "type": "zip",
+   "value": "00620"
+  },
+  {
+   "span_spoken": [
+    85,
+    102
+   ],
+   "span_written": [
+    74,
+    91
+   ],
+   "type": "carrier",
+   "value": "Torvale Insurance"
+  },
+  {
+   "span_spoken": [
+    132,
+    142
+   ],
+   "span_written": [
+    121,
+    127
+   ],
+   "type": "deductible",
+   "value": "1000"
+  }
+ ],
+ "template_id": "quote_intake-04",
+ "text": "well the car's parked at home, ZIP code oh oh six two oh um, insurance-wise I'm with Torvale Insurance and the deductible should be a thousand is that enough to get a quote",
+ "utt_id": "bdd8563473cc",
+ "written": "Well the car's parked at home, ZIP code 00620 um, insurance-wise I'm with Torvale Insurance and the deductible should be $1,000 is that enough to get a quote."
+}

@@ -1,0 +1,69 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 294,
+   "text": "okay so"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 360,
+   "text": "the policy number is Z W"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 308,
+   "text": "double two seven zero"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 397,
+   "text": "zero five eight nine"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 257,
+   "text": "and, um, I moved, so the new ZIP code is"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 841,
+   "text": "oh eight six nine five"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "same city, just a different neighborhood"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    29,
+    75
+   ],
+   "span_written": [
+    29,
+    39
+   ],
+   "type": "policy_number",
+   "value": "ZW22700589"
+  },
+  {
+   "span_spoken": [
+    117,
+    139
+   ],
+   "span_written": [
+    81,
+    86
+   ],
+   "type": "zip",
+   "value": "08695"
+  }
+ ],
+ "template_id": "policy_change-02",
+ "text": "okay so the policy number is Z W double two seven zero zero five eight nine and, um, I moved, so the new ZIP code is oh eight six nine five same city, just a different neighborhood",
+ "utt_id": "7fd31d03e404",
+ "written": "Okay so the policy number is ZW22700589 and, um, I moved, so the new ZIP code is 08695 same city, just a different neighborhood."
+}

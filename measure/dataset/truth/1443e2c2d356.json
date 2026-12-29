@@ -1,0 +1,52 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 407,
+   "text": "sure"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 260,
+   "text": "it's on the bill here, um"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 311,
+   "text": "policy number C as in cat N as in nancy T as in tom"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 327,
+   "text": "eight eight seven"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 710,
+   "text": "one seven oh five"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "I got a past due notice and wanted to sort it out"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    45,
+    118
+   ],
+   "span_written": [
+    45,
+    55
+   ],
+   "type": "policy_number",
+   "value": "CNT8871705"
+  }
+ ],
+ "template_id": "billing_payment-05",
+ "text": "sure it's on the bill here, um policy number C as in cat N as in nancy T as in tom eight eight seven one seven oh five I got a past due notice and wanted to sort it out",
+ "utt_id": "1443e2c2d356",
+ "written": "Sure it's on the bill here, um policy number CNT8871705 I got a past due notice and wanted to sort it out."
+}

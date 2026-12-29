@@ -1,0 +1,59 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 321,
+   "text": "okay, um, let me think"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 390,
+   "text": "I'd say a deductible of a thousand dollars"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 252,
+   "text": "and like, who I have now is"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 745,
+   "text": "Northmoor Assurance"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "they just raised my rate so I'm shopping around"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    47,
+    65
+   ],
+   "span_written": [
+    47,
+    53
+   ],
+   "type": "deductible",
+   "value": "1000"
+  },
+  {
+   "span_spoken": [
+    94,
+    113
+   ],
+   "span_written": [
+    82,
+    101
+   ],
+   "type": "carrier",
+   "value": "Northmoor Assurance"
+  }
+ ],
+ "template_id": "quote_intake-05",
+ "text": "okay, um, let me think I'd say a deductible of a thousand dollars and like, who I have now is Northmoor Assurance they just raised my rate so I'm shopping around",
+ "utt_id": "cf93e1022873",
+ "written": "Okay, um, let me think I'd say a deductible of $1,000 and like, who I have now is Northmoor Assurance they just raised my rate so I'm shopping around."
+}

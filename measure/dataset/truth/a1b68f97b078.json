@@ -1,0 +1,91 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 257,
+   "text": "yes, um"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 358,
+   "text": "I live in ZIP code seven five four seven eight"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 338,
+   "text": "and my, uh, date of birth is"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 379,
+   "text": "ten thirteen nineteen forty two"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 314,
+   "text": "and, well, the Medicare number, I have it written down, it's"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 353,
+   "text": "three quebec five six"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 445,
+   "text": "juliet four nine"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 827,
+   "text": "romeo golf four eight"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "okay, what happens next"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    27,
+    54
+   ],
+   "span_written": [
+    27,
+    32
+   ],
+   "type": "zip",
+   "value": "75478"
+  },
+  {
+   "span_spoken": [
+    84,
+    115
+   ],
+   "span_written": [
+    62,
+    72
+   ],
+   "type": "dob",
+   "value": "1942-10-13"
+  },
+  {
+   "span_spoken": [
+    177,
+    237
+   ],
+   "span_written": [
+    134,
+    147
+   ],
+   "type": "mbi",
+   "value": "3Q56J49RG48"
+  }
+ ],
+ "template_id": "medicare_intake-10",
+ "text": "yes, um I live in ZIP code seven five four seven eight and my, uh, date of birth is ten thirteen nineteen forty two and, well, the Medicare number, I have it written down, it's three quebec five six juliet four nine romeo golf four eight okay, what happens next",
+ "utt_id": "a1b68f97b078",
+ "written": "Yes, um I live in ZIP code 75478 and my, uh, date of birth is 10/13/1942 and, well, the Medicare number, I have it written down, it's 3Q56-J49-RG48 okay, what happens next."
+}

@@ -1,0 +1,96 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 354,
+   "text": "yeah so"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 270,
+   "text": "I've been with Torvale Insurance"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 271,
+   "text": "for, like, years, and"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 410,
+   "text": "the deductible is one thousand five hundred dollars"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 420,
+   "text": "and, uh, hang on, the VIN, I've got it on my phone, it's"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 376,
+   "text": "J T D R"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 262,
+   "text": "three N A H"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 390,
+   "text": "five six R nine"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 727,
+   "text": "eight eight nine nine four"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "sorry, that took a minute"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    23,
+    40
+   ],
+   "span_written": [
+    23,
+    40
+   ],
+   "type": "carrier",
+   "value": "Torvale Insurance"
+  },
+  {
+   "span_spoken": [
+    81,
+    114
+   ],
+   "span_written": [
+    81,
+    87
+   ],
+   "type": "deductible",
+   "value": "1500"
+  },
+  {
+   "span_spoken": [
+    172,
+    234
+   ],
+   "span_written": [
+    145,
+    162
+   ],
+   "type": "vin",
+   "value": "JTDR3NAH56R988994"
+  }
+ ],
+ "template_id": "quote_intake-06",
+ "text": "yeah so I've been with Torvale Insurance for, like, years, and the deductible is one thousand five hundred dollars and, uh, hang on, the VIN, I've got it on my phone, it's J T D R three N A H five six R nine eight eight nine nine four sorry, that took a minute",
+ "utt_id": "21fce3256864",
+ "written": "Yeah so I've been with Torvale Insurance for, like, years, and the deductible is $1,500 and, uh, hang on, the VIN, I've got it on my phone, it's JTDR3NAH56R988994 sorry, that took a minute."
+}

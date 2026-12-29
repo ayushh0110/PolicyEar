@@ -1,0 +1,2242 @@
+{
+ "source": {
+  "written_by": "template-writer session (separate from builder; did not read extractor or normaliser code)",
+  "date": "2026-12-25",
+  "notes": "First wording of the caller-turn bank, 16 templates per flow (quote intake, policy change, Medicare intake, billing payment). Written from the spec's Dataset design and Package layout sections, the template schema in templates.py, the structural requirements in test_dataset.py and test_isolation.py, ledger rows L14 and L38, and the SLOT_TYPES names in slots.py. normalize.py, extract.py, validators.py, catalogue.py, test_extract.py and test_normalize.py were not opened. Wording aims at ordinary US insurance callers; it was not tuned to be easy or hard to parse. Slot segments carry at most a short plain lead-in before the placeholder; hesitations, fillers and discourse words sit in opener and filler segments. Closers hold no numerals and no digit words, and the only 'one' in a closer is 'have a good one'. Each slot type appears at most once per template, and the asked list follows the order of the slot segments. The flow-specific slots (carrier and deductible in quote intake, mbi in Medicare intake, amount in billing payment) appear in most of their flow's templates, so the n = 200 per-type minimums are reachable. Context keys: state for quote and Medicare intake, state and carrier for policy change and billing payment."
+ },
+ "templates": [
+  {
+   "id": "quote_intake-01",
+   "flow": "quote_intake",
+   "asked": [
+    "vin",
+    "carrier",
+    "deductible"
+   ],
+   "context_keys": [
+    "state"
+   ],
+   "segments": [
+    {
+     "kind": "opener",
+     "text": "okay so"
+    },
+    {
+     "kind": "slot",
+     "text": "the VIN is {vin}"
+    },
+    {
+     "kind": "filler",
+     "text": "um, and right now"
+    },
+    {
+     "kind": "slot",
+     "text": "I'm with {carrier}"
+    },
+    {
+     "kind": "slot",
+     "text": "and I'd want the deductible at {deductible}"
+    },
+    {
+     "kind": "closer",
+     "text": "that's what I have now, so whatever's cheaper"
+    }
+   ]
+  },
+  {
+   "id": "quote_intake-02",
+   "flow": "quote_intake",
+   "asked": [
+    "carrier",
+    "deductible"
+   ],
+   "context_keys": [
+    "state"
+   ],
+   "segments": [
+    {
+     "kind": "opener",
+     "text": "yeah, um"
+    },
+    {
+     "kind": "slot",
+     "text": "currently it's {carrier}"
+    },
+    {
+     "kind": "filler",
+     "text": "and for the deductible, I guess"
+    },
+    {
+     "kind": "slot",
+     "text": "{deductible}"
+    },
+    {
+     "kind": "closer",
+     "text": "thanks so much, have a good one"
+    }
+   ]
+  },
+  {
+   "id": "quote_intake-03",
+   "flow": "quote_intake",
+   "asked": [
+    "dob",
+    "carrier",
+    "deductible"
+   ],
+   "context_keys": [
+    "state"
+   ],
+   "segments": [
+    {
+     "kind": "opener",
+     "text": "sure"
+    },
+    {
+     "kind": "slot",
+     "text": "my date of birth is {dob}"
+    },
+    {
+     "kind": "filler",
+     "text": "uh, my current insurance is"
+    },
+    {
+     "kind": "slot",
+     "text": "{carrier}"
+    },
+    {
+     "kind": "filler",
+     "text": "and, I mean, I'd keep the deductible the same, so"
+    },
+    {
+     "kind": "slot",
+     "text": "{deductible}"
+    },
+    {
+     "kind": "closer",
+     "text": "if you can beat my rate that'd be great"
+    }
+   ]
+  },
+  {
+   "id": "quote_intake-04",
+   "flow": "quote_intake",
+   "asked": [
+    "zip",
+    "carrier",
+    "deductible"
+   ],
+   "context_keys": [
+    "state"
+   ],
+   "segments": [
+    {
+     "kind": "opener",
+     "text": "well"
+    },
+    {
+     "kind": "slot",
+     "text": "the car's parked at home, ZIP code {zip}"
+    },
+    {
+     "kind": "filler",
+     "text": "um, insurance-wise I'm with"
+    },
+    {
+     "kind": "slot",
+     "text": "{carrier}"
+    },
+    {
+     "kind": "slot",
+     "text": "and the deductible should be {deductible}"
+    },
+    {
+     "kind": "closer",
+     "text": "is that enough to get a quote"
+    }
+   ]
+  },
+  {
+   "id": "quote_intake-05",
+   "flow": "quote_intake",
+   "asked": [
+    "deductible",
+    "carrier"
+   ],
+   "context_keys": [
+    "state"
+   ],
+   "segments": [
+    {
+     "kind": "opener",
+     "text": "okay, um, let me think"
+    },
+    {
+     "kind": "slot",
+     "text": "I'd say a deductible of {deductible}"
+    },
+    {
+     "kind": "filler",
+     "text": "and like, who I have now is"
+    },
+    {
+     "kind": "slot",
+     "text": "{carrier}"
+    },
+    {
+     "kind": "closer",
+     "text": "they just raised my rate so I'm shopping around"
+    }
+   ]
+  },
+  {
+   "id": "quote_intake-06",
+   "flow": "quote_intake",
+   "asked": [
+    "carrier",
+    "deductible",
+    "vin"
+   ],
+   "context_keys": [
+    "state"
+   ],
+   "segments": [
+    {
+     "kind": "opener",
+     "text": "yeah so"
+    },
+    {
+     "kind": "slot",
+     "text": "I've been with {carrier}"
+    },
+    {
+     "kind": "filler",
+     "text": "for, like, years, and"
+    },
+    {
+     "kind": "slot",
+     "text": "the deductible is {deductible}"
+    },
+    {
+     "kind": "filler",
+     "text": "and, uh, hang on, the VIN, I've got it on my phone, it's"
+    },
+    {
+     "kind": "slot",
+     "text": "{vin}"
+    },
+    {
+     "kind": "closer",
+     "text": "sorry, that took a minute"
+    }
+   ]
+  },
+  {
+   "id": "quote_intake-07",
+   "flow": "quote_intake",
+   "asked": [
+    "vin",
+    "zip",
+    "carrier"
+   ],
+   "context_keys": [
+    "state"
+   ],
+   "segments": [
+    {
+     "kind": "opener",
+     "text": "hi, yeah"
+    },
+    {
+     "kind": "slot",
+     "text": "the VIN should be {vin}"
+    },
+    {
+     "kind": "filler",
+     "text": "and, um, it stays overnight at my place, so the ZIP is"
+    },
+    {
+     "kind": "slot",
+     "text": "{zip}"
+    },
+    {
+     "kind": "slot",
+     "text": "and I currently have {carrier}"
+    },
+    {
+     "kind": "closer",
+     "text": "okay, what else do you need"
+    }
+   ]
+  },
+  {
+   "id": "quote_intake-08",
+   "flow": "quote_intake",
+   "asked": [
+    "carrier",
+    "dob",
+    "deductible"
+   ],
+   "context_keys": [
+    "state"
+   ],
+   "segments": [
+    {
+     "kind": "opener",
+     "text": "uh, sure"
+    },
+    {
+     "kind": "slot",
+     "text": "these days I'm insured through {carrier}"
+    },
+    {
+     "kind": "slot",
+     "text": "my birthday is {dob}"
+    },
+    {
+     "kind": "filler",
+     "text": "and the deductible, um, I'd want to go with"
+    },
+    {
+     "kind": "slot",
+     "text": "{deductible}"
+    },
+    {
+     "kind": "closer",
+     "text": "great, thank you"
+    }
+   ]
+  },
+  {
+   "id": "quote_intake-09",
+   "flow": "quote_intake",
+   "asked": [
+    "deductible",
+    "zip"
+   ],
+   "context_keys": [
+    "state"
+   ],
+   "segments": [
+    {
+     "kind": "opener",
+     "text": "alright"
+    },
+    {
+     "kind": "slot",
+     "text": "I think {deductible} for the deductible"
+    },
+    {
+     "kind": "filler",
+     "text": "and, uh, wait, that's the mailing address, the car's actually kept at my mom's, so the ZIP there is"
+    },
+    {
+     "kind": "slot",
+     "text": "{zip}"
+    },
+    {
+     "kind": "closer",
+     "text": "she lives pretty close by"
+    }
+   ]
+  },
+  {
+   "id": "quote_intake-10",
+   "flow": "quote_intake",
+   "asked": [
+    "carrier",
+    "zip",
+    "deductible"
+   ],
+   "context_keys": [
+    "state"
+   ],
+   "segments": [
+    {
+     "kind": "opener",
+     "text": "okay so, um"
+    },
+    {
+     "kind": "slot",
+     "text": "my current carrier is {carrier}"
+    },
+    {
+     "kind": "filler",
+     "text": "and, you know, the car's garaged at"
+    },
+    {
+     "kind": "slot",
+     "text": "ZIP {zip}"
+    },
+    {
+     "kind": "slot",
+     "text": "deductible, let's do {deductible}"
+    },
+    {
+     "kind": "closer",
+     "text": "and that's about it"
+    }
+   ]
+  },
+  {
+   "id": "quote_intake-11",
+   "flow": "quote_intake",
+   "asked": [
+    "vin",
+    "deductible"
+   ],
+   "context_keys": [
+    "state"
+   ],
+   "segments": [
+    {
+     "kind": "opener",
+     "text": "yep"
+    },
+    {
+     "kind": "slot",
+     "text": "the vehicle identification number is {vin}"
+    },
+    {
+     "kind": "filler",
+     "text": "um, and I'd like"
+    },
+    {
+     "kind": "slot",
+     "text": "the deductible at {deductible}"
+    },
+    {
+     "kind": "closer",
+     "text": "if it doesn't make the premium crazy"
+    }
+   ]
+  },
+  {
+   "id": "quote_intake-12",
+   "flow": "quote_intake",
+   "asked": [
+    "carrier"
+   ],
+   "context_keys": [
+    "state"
+   ],
+   "segments": [
+    {
+     "kind": "opener",
+     "text": "oh, um, yeah"
+    },
+    {
+     "kind": "slot",
+     "text": "I have {carrier}"
+    },
+    {
+     "kind": "closer",
+     "text": "but honestly I'm not happy with them"
+    }
+   ]
+  },
+  {
+   "id": "quote_intake-13",
+   "flow": "quote_intake",
+   "asked": [
+    "deductible",
+    "dob",
+    "carrier"
+   ],
+   "context_keys": [
+    "state"
+   ],
+   "segments": [
+    {
+     "kind": "opener",
+     "text": "well, let me see"
+    },
+    {
+     "kind": "slot",
+     "text": "deductible would be {deductible}"
+    },
+    {
+     "kind": "filler",
+     "text": "and my, uh, date of birth"
+    },
+    {
+     "kind": "slot",
+     "text": "it's {dob}"
+    },
+    {
+     "kind": "filler",
+     "text": "and I'm with, um"
+    },
+    {
+     "kind": "slot",
+     "text": "{carrier}"
+    },
+    {
+     "kind": "closer",
+     "text": "right now, yeah, that's all of it"
+    }
+   ]
+  },
+  {
+   "id": "quote_intake-14",
+   "flow": "quote_intake",
+   "asked": [
+    "zip",
+    "dob",
+    "carrier"
+   ],
+   "context_keys": [
+    "state"
+   ],
+   "segments": [
+    {
+     "kind": "opener",
+     "text": "okay"
+    },
+    {
+     "kind": "slot",
+     "text": "it's kept in ZIP code {zip}"
+    },
+    {
+     "kind": "filler",
+     "text": "and, um, I was born"
+    },
+    {
+     "kind": "slot",
+     "text": "{dob}"
+    },
+    {
+     "kind": "filler",
+     "text": "and currently, like, I'm insured with"
+    },
+    {
+     "kind": "slot",
+     "text": "{carrier}"
+    },
+    {
+     "kind": "closer",
+     "text": "thanks for checking for me"
+    }
+   ]
+  },
+  {
+   "id": "quote_intake-15",
+   "flow": "quote_intake",
+   "asked": [
+    "vin",
+    "dob",
+    "deductible"
+   ],
+   "context_keys": [
+    "state"
+   ],
+   "segments": [
+    {
+     "kind": "opener",
+     "text": "um, okay"
+    },
+    {
+     "kind": "filler",
+     "text": "the VIN, it's on the windshield, hold on"
+    },
+    {
+     "kind": "slot",
+     "text": "{vin}"
+    },
+    {
+     "kind": "filler",
+     "text": "and, uh, my date of birth"
+    },
+    {
+     "kind": "slot",
+     "text": "is {dob}"
+    },
+    {
+     "kind": "slot",
+     "text": "and a deductible of {deductible} is fine"
+    },
+    {
+     "kind": "closer",
+     "text": "I just want the basics"
+    }
+   ]
+  },
+  {
+   "id": "quote_intake-16",
+   "flow": "quote_intake",
+   "asked": [
+    "carrier",
+    "vin"
+   ],
+   "context_keys": [
+    "state"
+   ],
+   "segments": [
+    {
+     "kind": "opener",
+     "text": "yeah"
+    },
+    {
+     "kind": "slot",
+     "text": "my insurance now is through {carrier}"
+    },
+    {
+     "kind": "filler",
+     "text": "and, well, the car I need covered, the VIN is"
+    },
+    {
+     "kind": "slot",
+     "text": "{vin}"
+    },
+    {
+     "kind": "closer",
+     "text": "it's a used car I'm buying this weekend"
+    }
+   ]
+  },
+  {
+   "id": "policy_change-01",
+   "flow": "policy_change",
+   "asked": [
+    "policy_number",
+    "vin"
+   ],
+   "context_keys": [
+    "state",
+    "carrier"
+   ],
+   "segments": [
+    {
+     "kind": "opener",
+     "text": "yeah, hi"
+    },
+    {
+     "kind": "filler",
+     "text": "my policy number, let me grab it"
+    },
+    {
+     "kind": "slot",
+     "text": "{policy_number}"
+    },
+    {
+     "kind": "filler",
+     "text": "and I'm adding, um, a car I just bought, the VIN is"
+    },
+    {
+     "kind": "slot",
+     "text": "{vin}"
+    },
+    {
+     "kind": "closer",
+     "text": "I picked it up yesterday"
+    }
+   ]
+  },
+  {
+   "id": "policy_change-02",
+   "flow": "policy_change",
+   "asked": [
+    "policy_number",
+    "zip"
+   ],
+   "context_keys": [
+    "state",
+    "carrier"
+   ],
+   "segments": [
+    {
+     "kind": "opener",
+     "text": "okay so"
+    },
+    {
+     "kind": "slot",
+     "text": "the policy number is {policy_number}"
+    },
+    {
+     "kind": "filler",
+     "text": "and, um, I moved, so the new ZIP code is"
+    },
+    {
+     "kind": "slot",
+     "text": "{zip}"
+    },
+    {
+     "kind": "closer",
+     "text": "same city, just a different neighborhood"
+    }
+   ]
+  },
+  {
+   "id": "policy_change-03",
+   "flow": "policy_change",
+   "asked": [
+    "vin"
+   ],
+   "context_keys": [
+    "state",
+    "carrier"
+   ],
+   "segments": [
+    {
+     "kind": "opener",
+     "text": "sure, um"
+    },
+    {
+     "kind": "slot",
+     "text": "the VIN on the new truck is {vin}"
+    },
+    {
+     "kind": "closer",
+     "text": "and I'm trading in the old car, so take that off please"
+    }
+   ]
+  },
+  {
+   "id": "policy_change-04",
+   "flow": "policy_change",
+   "asked": [
+    "policy_number",
+    "vin",
+    "zip"
+   ],
+   "context_keys": [
+    "state",
+    "carrier"
+   ],
+   "segments": [
+    {
+     "kind": "opener",
+     "text": "well"
+    },
+    {
+     "kind": "slot",
+     "text": "my policy is {policy_number}"
+    },
+    {
+     "kind": "filler",
+     "text": "and I'm swapping vehicles, so the, uh, new VIN"
+    },
+    {
+     "kind": "slot",
+     "text": "it's {vin}"
+    },
+    {
+     "kind": "filler",
+     "text": "and, you know, it'll be parked at my new place, ZIP"
+    },
+    {
+     "kind": "slot",
+     "text": "{zip}"
+    },
+    {
+     "kind": "closer",
+     "text": "can you make that start today"
+    }
+   ]
+  },
+  {
+   "id": "policy_change-05",
+   "flow": "policy_change",
+   "asked": [
+    "zip",
+    "vin"
+   ],
+   "context_keys": [
+    "state",
+    "carrier"
+   ],
+   "segments": [
+    {
+     "kind": "opener",
+     "text": "yeah, um"
+    },
+    {
+     "kind": "slot",
+     "text": "I moved to {zip}"
+    },
+    {
+     "kind": "filler",
+     "text": "and, uh, it's for the, like, the Honda, the VIN is"
+    },
+    {
+     "kind": "slot",
+     "text": "{vin}"
+    },
+    {
+     "kind": "closer",
+     "text": "the other car stays where it is"
+    }
+   ]
+  },
+  {
+   "id": "policy_change-06",
+   "flow": "policy_change",
+   "asked": [
+    "policy_number"
+   ],
+   "context_keys": [
+    "state",
+    "carrier"
+   ],
+   "segments": [
+    {
+     "kind": "opener",
+     "text": "hi, okay"
+    },
+    {
+     "kind": "filler",
+     "text": "hang on, it's on my card here, um"
+    },
+    {
+     "kind": "slot",
+     "text": "it should be {policy_number}"
+    },
+    {
+     "kind": "closer",
+     "text": "I'm calling because I need to make a change"
+    }
+   ]
+  },
+  {
+   "id": "policy_change-07",
+   "flow": "policy_change",
+   "asked": [
+    "vin",
+    "policy_number"
+   ],
+   "context_keys": [
+    "state",
+    "carrier"
+   ],
+   "segments": [
+    {
+     "kind": "opener",
+     "text": "okay, so"
+    },
+    {
+     "kind": "slot",
+     "text": "VIN is {vin}"
+    },
+    {
+     "kind": "filler",
+     "text": "and, uh, the policy I want it on"
+    },
+    {
+     "kind": "slot",
+     "text": "that's {policy_number}"
+    },
+    {
+     "kind": "closer",
+     "text": "I think that's my auto policy, I have homeowners with you too"
+    }
+   ]
+  },
+  {
+   "id": "policy_change-08",
+   "flow": "policy_change",
+   "asked": [
+    "policy_number",
+    "zip",
+    "vin"
+   ],
+   "context_keys": [
+    "state",
+    "carrier"
+   ],
+   "segments": [
+    {
+     "kind": "opener",
+     "text": "um, yeah"
+    },
+    {
+     "kind": "slot",
+     "text": "policy number {policy_number}"
+    },
+    {
+     "kind": "filler",
+     "text": "and, I mean, we moved last month, so"
+    },
+    {
+     "kind": "slot",
+     "text": "the garaging ZIP is now {zip}"
+    },
+    {
+     "kind": "filler",
+     "text": "and the car we're adding, uh, the VIN is"
+    },
+    {
+     "kind": "slot",
+     "text": "{vin}"
+    },
+    {
+     "kind": "closer",
+     "text": "sorry, I know that's a lot"
+    }
+   ]
+  },
+  {
+   "id": "policy_change-09",
+   "flow": "policy_change",
+   "asked": [
+    "zip"
+   ],
+   "context_keys": [
+    "state",
+    "carrier"
+   ],
+   "segments": [
+    {
+     "kind": "opener",
+     "text": "well, um"
+    },
+    {
+     "kind": "slot",
+     "text": "the new ZIP is {zip}"
+    },
+    {
+     "kind": "closer",
+     "text": "I just updated my address and wanted the car updated too"
+    }
+   ]
+  },
+  {
+   "id": "policy_change-10",
+   "flow": "policy_change",
+   "asked": [
+    "policy_number",
+    "vin"
+   ],
+   "context_keys": [
+    "state",
+    "carrier"
+   ],
+   "segments": [
+    {
+     "kind": "opener",
+     "text": "yeah so"
+    },
+    {
+     "kind": "slot",
+     "text": "my policy number's {policy_number}"
+    },
+    {
+     "kind": "filler",
+     "text": "and, like, I'm replacing my car, the VIN, let me read it off the paperwork"
+    },
+    {
+     "kind": "slot",
+     "text": "{vin}"
+    },
+    {
+     "kind": "closer",
+     "text": "did I read that right"
+    }
+   ]
+  },
+  {
+   "id": "policy_change-11",
+   "flow": "policy_change",
+   "asked": [
+    "vin",
+    "zip"
+   ],
+   "context_keys": [
+    "state",
+    "carrier"
+   ],
+   "segments": [
+    {
+     "kind": "opener",
+     "text": "okay"
+    },
+    {
+     "kind": "slot",
+     "text": "the VIN, it's {vin}"
+    },
+    {
+     "kind": "filler",
+     "text": "and, um, it's going to be kept at my work now, which is"
+    },
+    {
+     "kind": "slot",
+     "text": "ZIP code {zip}"
+    },
+    {
+     "kind": "closer",
+     "text": "I park in the garage there overnight"
+    }
+   ]
+  },
+  {
+   "id": "policy_change-12",
+   "flow": "policy_change",
+   "asked": [
+    "policy_number",
+    "zip"
+   ],
+   "context_keys": [
+    "state",
+    "carrier"
+   ],
+   "segments": [
+    {
+     "kind": "opener",
+     "text": "alright, um"
+    },
+    {
+     "kind": "filler",
+     "text": "I'm looking at my declarations page, and"
+    },
+    {
+     "kind": "slot",
+     "text": "it says {policy_number}"
+    },
+    {
+     "kind": "filler",
+     "text": "and, uh, the new ZIP, we just moved, it's"
+    },
+    {
+     "kind": "slot",
+     "text": "{zip}"
+    },
+    {
+     "kind": "closer",
+     "text": "do I need to send anything else"
+    }
+   ]
+  },
+  {
+   "id": "policy_change-13",
+   "flow": "policy_change",
+   "asked": [
+    "vin",
+    "zip",
+    "policy_number"
+   ],
+   "context_keys": [
+    "state",
+    "carrier"
+   ],
+   "segments": [
+    {
+     "kind": "opener",
+     "text": "sure"
+    },
+    {
+     "kind": "slot",
+     "text": "the vehicle I'm adding has VIN {vin}"
+    },
+    {
+     "kind": "filler",
+     "text": "and, um, like, it'll be at"
+    },
+    {
+     "kind": "slot",
+     "text": "{zip}"
+    },
+    {
+     "kind": "filler",
+     "text": "and you probably need my policy number, so, uh"
+    },
+    {
+     "kind": "slot",
+     "text": "{policy_number}"
+    },
+    {
+     "kind": "closer",
+     "text": "thanks for your help with this"
+    }
+   ]
+  },
+  {
+   "id": "policy_change-14",
+   "flow": "policy_change",
+   "asked": [
+    "policy_number",
+    "vin"
+   ],
+   "context_keys": [
+    "state",
+    "carrier"
+   ],
+   "segments": [
+    {
+     "kind": "opener",
+     "text": "yeah, um, okay"
+    },
+    {
+     "kind": "slot",
+     "text": "my policy number is {policy_number}"
+    },
+    {
+     "kind": "filler",
+     "text": "and the new car, the VIN should be"
+    },
+    {
+     "kind": "slot",
+     "text": "{vin}"
+    },
+    {
+     "kind": "closer",
+     "text": "let me know when it's added"
+    }
+   ]
+  },
+  {
+   "id": "policy_change-15",
+   "flow": "policy_change",
+   "asked": [
+    "policy_number",
+    "vin",
+    "zip"
+   ],
+   "context_keys": [
+    "state",
+    "carrier"
+   ],
+   "segments": [
+    {
+     "kind": "opener",
+     "text": "okay, um, hi"
+    },
+    {
+     "kind": "slot",
+     "text": "policy number is {policy_number}"
+    },
+    {
+     "kind": "filler",
+     "text": "and I sold my old car and got a new one, uh, the VIN"
+    },
+    {
+     "kind": "slot",
+     "text": "it's {vin}"
+    },
+    {
+     "kind": "filler",
+     "text": "and, like, it's parked at"
+    },
+    {
+     "kind": "slot",
+     "text": "ZIP {zip}"
+    },
+    {
+     "kind": "closer",
+     "text": "same as before, nothing changed there"
+    }
+   ]
+  },
+  {
+   "id": "policy_change-16",
+   "flow": "policy_change",
+   "asked": [
+    "vin",
+    "policy_number"
+   ],
+   "context_keys": [
+    "state",
+    "carrier"
+   ],
+   "segments": [
+    {
+     "kind": "opener",
+     "text": "well, yeah"
+    },
+    {
+     "kind": "slot",
+     "text": "the VIN of the car I'm adding is {vin}"
+    },
+    {
+     "kind": "filler",
+     "text": "um, and my policy, let me look, it's"
+    },
+    {
+     "kind": "slot",
+     "text": "{policy_number}"
+    },
+    {
+     "kind": "closer",
+     "text": "my son's going to be driving it"
+    }
+   ]
+  },
+  {
+   "id": "medicare_intake-01",
+   "flow": "medicare_intake",
+   "asked": [
+    "mbi",
+    "dob"
+   ],
+   "context_keys": [
+    "state"
+   ],
+   "segments": [
+    {
+     "kind": "opener",
+     "text": "okay, um"
+    },
+    {
+     "kind": "filler",
+     "text": "let me get my card out, okay, my Medicare number is"
+    },
+    {
+     "kind": "slot",
+     "text": "{mbi}"
+    },
+    {
+     "kind": "filler",
+     "text": "and, uh, my birthday is"
+    },
+    {
+     "kind": "slot",
+     "text": "{dob}"
+    },
+    {
+     "kind": "closer",
+     "text": "is there anything else you need from me"
+    }
+   ]
+  },
+  {
+   "id": "medicare_intake-02",
+   "flow": "medicare_intake",
+   "asked": [
+    "dob",
+    "mbi"
+   ],
+   "context_keys": [
+    "state"
+   ],
+   "segments": [
+    {
+     "kind": "opener",
+     "text": "well"
+    },
+    {
+     "kind": "slot",
+     "text": "I was born {dob}"
+    },
+    {
+     "kind": "filler",
+     "text": "and the, um, the Medicare number, hold on, I need my glasses"
+    },
+    {
+     "kind": "slot",
+     "text": "it's {mbi}"
+    },
+    {
+     "kind": "closer",
+     "text": "I hope I read that right"
+    }
+   ]
+  },
+  {
+   "id": "medicare_intake-03",
+   "flow": "medicare_intake",
+   "asked": [
+    "mbi"
+   ],
+   "context_keys": [
+    "state"
+   ],
+   "segments": [
+    {
+     "kind": "opener",
+     "text": "yes"
+    },
+    {
+     "kind": "slot",
+     "text": "the number on my red, white and blue card is {mbi}"
+    },
+    {
+     "kind": "closer",
+     "text": "is that the number you wanted"
+    }
+   ]
+  },
+  {
+   "id": "medicare_intake-04",
+   "flow": "medicare_intake",
+   "asked": [
+    "mbi",
+    "dob",
+    "zip"
+   ],
+   "context_keys": [
+    "state"
+   ],
+   "segments": [
+    {
+     "kind": "opener",
+     "text": "okay so"
+    },
+    {
+     "kind": "slot",
+     "text": "Medicare number {mbi}"
+    },
+    {
+     "kind": "filler",
+     "text": "um, date of birth"
+    },
+    {
+     "kind": "slot",
+     "text": "{dob}"
+    },
+    {
+     "kind": "filler",
+     "text": "and, uh, I live in"
+    },
+    {
+     "kind": "slot",
+     "text": "ZIP code {zip}"
+    },
+    {
+     "kind": "closer",
+     "text": "my daughter usually helps me with this stuff"
+    }
+   ]
+  },
+  {
+   "id": "medicare_intake-05",
+   "flow": "medicare_intake",
+   "asked": [
+    "zip",
+    "mbi"
+   ],
+   "context_keys": [
+    "state"
+   ],
+   "segments": [
+    {
+     "kind": "opener",
+     "text": "yeah, um"
+    },
+    {
+     "kind": "slot",
+     "text": "my ZIP is {zip}"
+    },
+    {
+     "kind": "filler",
+     "text": "and, like, the Medicare ID, it's kind of long, it's"
+    },
+    {
+     "kind": "slot",
+     "text": "{mbi}"
+    },
+    {
+     "kind": "closer",
+     "text": "thank you, dear"
+    }
+   ]
+  },
+  {
+   "id": "medicare_intake-06",
+   "flow": "medicare_intake",
+   "asked": [
+    "dob",
+    "zip",
+    "mbi"
+   ],
+   "context_keys": [
+    "state"
+   ],
+   "segments": [
+    {
+     "kind": "opener",
+     "text": "alright"
+    },
+    {
+     "kind": "slot",
+     "text": "my date of birth is {dob}"
+    },
+    {
+     "kind": "filler",
+     "text": "and I'm at, um"
+    },
+    {
+     "kind": "slot",
+     "text": "{zip}"
+    },
+    {
+     "kind": "filler",
+     "text": "and you wanted the Medicare number too, right, okay, it's"
+    },
+    {
+     "kind": "slot",
+     "text": "{mbi}"
+    },
+    {
+     "kind": "closer",
+     "text": "that's everything on the card"
+    }
+   ]
+  },
+  {
+   "id": "medicare_intake-07",
+   "flow": "medicare_intake",
+   "asked": [
+    "mbi",
+    "zip"
+   ],
+   "context_keys": [
+    "state"
+   ],
+   "segments": [
+    {
+     "kind": "opener",
+     "text": "uh, sure"
+    },
+    {
+     "kind": "slot",
+     "text": "the Medicare number should be {mbi}"
+    },
+    {
+     "kind": "filler",
+     "text": "and, you know, I'm in"
+    },
+    {
+     "kind": "slot",
+     "text": "ZIP {zip}"
+    },
+    {
+     "kind": "closer",
+     "text": "I just moved here in the spring"
+    }
+   ]
+  },
+  {
+   "id": "medicare_intake-08",
+   "flow": "medicare_intake",
+   "asked": [
+    "dob"
+   ],
+   "context_keys": [
+    "state"
+   ],
+   "segments": [
+    {
+     "kind": "opener",
+     "text": "well, um"
+    },
+    {
+     "kind": "slot",
+     "text": "my birthday's {dob}"
+    },
+    {
+     "kind": "closer",
+     "text": "I am new to Medicare, so bear with me"
+    }
+   ]
+  },
+  {
+   "id": "medicare_intake-09",
+   "flow": "medicare_intake",
+   "asked": [
+    "mbi",
+    "dob"
+   ],
+   "context_keys": [
+    "state"
+   ],
+   "segments": [
+    {
+     "kind": "opener",
+     "text": "okay, hang on"
+    },
+    {
+     "kind": "slot",
+     "text": "the number on the card is {mbi}"
+    },
+    {
+     "kind": "filler",
+     "text": "and, um, I was born on"
+    },
+    {
+     "kind": "slot",
+     "text": "{dob}"
+    },
+    {
+     "kind": "closer",
+     "text": "that should do it"
+    }
+   ]
+  },
+  {
+   "id": "medicare_intake-10",
+   "flow": "medicare_intake",
+   "asked": [
+    "zip",
+    "dob",
+    "mbi"
+   ],
+   "context_keys": [
+    "state"
+   ],
+   "segments": [
+    {
+     "kind": "opener",
+     "text": "yes, um"
+    },
+    {
+     "kind": "slot",
+     "text": "I live in ZIP code {zip}"
+    },
+    {
+     "kind": "filler",
+     "text": "and my, uh, date of birth is"
+    },
+    {
+     "kind": "slot",
+     "text": "{dob}"
+    },
+    {
+     "kind": "filler",
+     "text": "and, well, the Medicare number, I have it written down, it's"
+    },
+    {
+     "kind": "slot",
+     "text": "{mbi}"
+    },
+    {
+     "kind": "closer",
+     "text": "okay, what happens next"
+    }
+   ]
+  },
+  {
+   "id": "medicare_intake-11",
+   "flow": "medicare_intake",
+   "asked": [
+    "mbi",
+    "zip",
+    "dob"
+   ],
+   "context_keys": [
+    "state"
+   ],
+   "segments": [
+    {
+     "kind": "opener",
+     "text": "yeah so"
+    },
+    {
+     "kind": "slot",
+     "text": "it's {mbi}"
+    },
+    {
+     "kind": "filler",
+     "text": "um, and the ZIP"
+    },
+    {
+     "kind": "slot",
+     "text": "that's {zip}"
+    },
+    {
+     "kind": "filler",
+     "text": "and, like, my birthday, it's"
+    },
+    {
+     "kind": "slot",
+     "text": "{dob}"
+    },
+    {
+     "kind": "closer",
+     "text": "thanks for being patient with me"
+    }
+   ]
+  },
+  {
+   "id": "medicare_intake-12",
+   "flow": "medicare_intake",
+   "asked": [
+    "dob",
+    "mbi"
+   ],
+   "context_keys": [
+    "state"
+   ],
+   "segments": [
+    {
+     "kind": "opener",
+     "text": "okay"
+    },
+    {
+     "kind": "slot",
+     "text": "date of birth, {dob}"
+    },
+    {
+     "kind": "filler",
+     "text": "and, um, my Medicare ID, let me see"
+    },
+    {
+     "kind": "slot",
+     "text": "{mbi}"
+    },
+    {
+     "kind": "closer",
+     "text": "my husband's on a different plan, just so you know"
+    }
+   ]
+  },
+  {
+   "id": "medicare_intake-13",
+   "flow": "medicare_intake",
+   "asked": [
+    "mbi"
+   ],
+   "context_keys": [
+    "state"
+   ],
+   "segments": [
+    {
+     "kind": "opener",
+     "text": "alright, um"
+    },
+    {
+     "kind": "filler",
+     "text": "I have the card right here, so"
+    },
+    {
+     "kind": "slot",
+     "text": "it says {mbi}"
+    },
+    {
+     "kind": "closer",
+     "text": "I'm looking at it right now"
+    }
+   ]
+  },
+  {
+   "id": "medicare_intake-14",
+   "flow": "medicare_intake",
+   "asked": [
+    "mbi",
+    "dob",
+    "zip"
+   ],
+   "context_keys": [
+    "state"
+   ],
+   "segments": [
+    {
+     "kind": "opener",
+     "text": "uh, okay"
+    },
+    {
+     "kind": "slot",
+     "text": "my Medicare number is {mbi}"
+    },
+    {
+     "kind": "filler",
+     "text": "and I was, um, born"
+    },
+    {
+     "kind": "slot",
+     "text": "{dob}"
+    },
+    {
+     "kind": "filler",
+     "text": "and the ZIP code, uh, it's"
+    },
+    {
+     "kind": "slot",
+     "text": "{zip}"
+    },
+    {
+     "kind": "closer",
+     "text": "can you transfer me to the agent now"
+    }
+   ]
+  },
+  {
+   "id": "medicare_intake-15",
+   "flow": "medicare_intake",
+   "asked": [
+    "dob",
+    "mbi",
+    "zip"
+   ],
+   "context_keys": [
+    "state"
+   ],
+   "segments": [
+    {
+     "kind": "opener",
+     "text": "okay, yes"
+    },
+    {
+     "kind": "slot",
+     "text": "I was born {dob}"
+    },
+    {
+     "kind": "filler",
+     "text": "and, um, my Medicare number, the card's in my purse, here it is"
+    },
+    {
+     "kind": "slot",
+     "text": "{mbi}"
+    },
+    {
+     "kind": "filler",
+     "text": "and, uh, the ZIP"
+    },
+    {
+     "kind": "slot",
+     "text": "should be {zip}"
+    },
+    {
+     "kind": "closer",
+     "text": "I'm calling about the plans in my area"
+    }
+   ]
+  },
+  {
+   "id": "medicare_intake-16",
+   "flow": "medicare_intake",
+   "asked": [
+    "mbi",
+    "dob"
+   ],
+   "context_keys": [
+    "state"
+   ],
+   "segments": [
+    {
+     "kind": "opener",
+     "text": "um, alright"
+    },
+    {
+     "kind": "slot",
+     "text": "the Medicare number is {mbi}"
+    },
+    {
+     "kind": "filler",
+     "text": "and, well, my birthday"
+    },
+    {
+     "kind": "slot",
+     "text": "that's {dob}"
+    },
+    {
+     "kind": "closer",
+     "text": "thank you for your patience"
+    }
+   ]
+  },
+  {
+   "id": "billing_payment-01",
+   "flow": "billing_payment",
+   "asked": [
+    "policy_number",
+    "amount"
+   ],
+   "context_keys": [
+    "state",
+    "carrier"
+   ],
+   "segments": [
+    {
+     "kind": "opener",
+     "text": "yeah, hi"
+    },
+    {
+     "kind": "slot",
+     "text": "my policy number is {policy_number}"
+    },
+    {
+     "kind": "filler",
+     "text": "and I want to, um, pay"
+    },
+    {
+     "kind": "slot",
+     "text": "{amount}"
+    },
+    {
+     "kind": "closer",
+     "text": "that's the full balance I think"
+    }
+   ]
+  },
+  {
+   "id": "billing_payment-02",
+   "flow": "billing_payment",
+   "asked": [
+    "amount",
+    "policy_number"
+   ],
+   "context_keys": [
+    "state",
+    "carrier"
+   ],
+   "segments": [
+    {
+     "kind": "opener",
+     "text": "okay so"
+    },
+    {
+     "kind": "slot",
+     "text": "I want to make a payment of {amount}"
+    },
+    {
+     "kind": "filler",
+     "text": "and, uh, the policy number, let me find it"
+    },
+    {
+     "kind": "slot",
+     "text": "{policy_number}"
+    },
+    {
+     "kind": "closer",
+     "text": "can you send me a receipt by email"
+    }
+   ]
+  },
+  {
+   "id": "billing_payment-03",
+   "flow": "billing_payment",
+   "asked": [
+    "amount"
+   ],
+   "context_keys": [
+    "state",
+    "carrier"
+   ],
+   "segments": [
+    {
+     "kind": "opener",
+     "text": "um, yeah"
+    },
+    {
+     "kind": "slot",
+     "text": "I can pay {amount} today"
+    },
+    {
+     "kind": "closer",
+     "text": "and then the rest next week if that's okay"
+    }
+   ]
+  },
+  {
+   "id": "billing_payment-04",
+   "flow": "billing_payment",
+   "asked": [
+    "policy_number",
+    "amount"
+   ],
+   "context_keys": [
+    "state",
+    "carrier"
+   ],
+   "segments": [
+    {
+     "kind": "opener",
+     "text": "well"
+    },
+    {
+     "kind": "slot",
+     "text": "the policy is {policy_number}"
+    },
+    {
+     "kind": "filler",
+     "text": "and, um, the bill says I owe"
+    },
+    {
+     "kind": "slot",
+     "text": "{amount}"
+    },
+    {
+     "kind": "closer",
+     "text": "so I'd like to take care of that"
+    }
+   ]
+  },
+  {
+   "id": "billing_payment-05",
+   "flow": "billing_payment",
+   "asked": [
+    "policy_number"
+   ],
+   "context_keys": [
+    "state",
+    "carrier"
+   ],
+   "segments": [
+    {
+     "kind": "opener",
+     "text": "sure"
+    },
+    {
+     "kind": "filler",
+     "text": "it's on the bill here, um"
+    },
+    {
+     "kind": "slot",
+     "text": "policy number {policy_number}"
+    },
+    {
+     "kind": "closer",
+     "text": "I got a past due notice and wanted to sort it out"
+    }
+   ]
+  },
+  {
+   "id": "billing_payment-06",
+   "flow": "billing_payment",
+   "asked": [
+    "amount",
+    "policy_number"
+   ],
+   "context_keys": [
+    "state",
+    "carrier"
+   ],
+   "segments": [
+    {
+     "kind": "opener",
+     "text": "yeah so"
+    },
+    {
+     "kind": "slot",
+     "text": "I want to put {amount} on it"
+    },
+    {
+     "kind": "filler",
+     "text": "and, like, that's for policy"
+    },
+    {
+     "kind": "slot",
+     "text": "{policy_number}"
+    },
+    {
+     "kind": "closer",
+     "text": "same card as last time please"
+    }
+   ]
+  },
+  {
+   "id": "billing_payment-07",
+   "flow": "billing_payment",
+   "asked": [
+    "policy_number",
+    "amount"
+   ],
+   "context_keys": [
+    "state",
+    "carrier"
+   ],
+   "segments": [
+    {
+     "kind": "opener",
+     "text": "okay, um"
+    },
+    {
+     "kind": "slot",
+     "text": "it should be {policy_number}"
+    },
+    {
+     "kind": "filler",
+     "text": "and, I mean, I'd like to pay"
+    },
+    {
+     "kind": "slot",
+     "text": "the amount of {amount}"
+    },
+    {
+     "kind": "closer",
+     "text": "and please don't cancel anything, I'm paying now"
+    }
+   ]
+  },
+  {
+   "id": "billing_payment-08",
+   "flow": "billing_payment",
+   "asked": [
+    "amount"
+   ],
+   "context_keys": [
+    "state",
+    "carrier"
+   ],
+   "segments": [
+    {
+     "kind": "opener",
+     "text": "alright"
+    },
+    {
+     "kind": "slot",
+     "text": "I'll pay {amount}"
+    },
+    {
+     "kind": "closer",
+     "text": "that's what the app said I owe"
+    }
+   ]
+  },
+  {
+   "id": "billing_payment-09",
+   "flow": "billing_payment",
+   "asked": [
+    "policy_number",
+    "amount"
+   ],
+   "context_keys": [
+    "state",
+    "carrier"
+   ],
+   "segments": [
+    {
+     "kind": "opener",
+     "text": "hi, yeah"
+    },
+    {
+     "kind": "filler",
+     "text": "hold on, let me pull up the email, okay, the policy number is"
+    },
+    {
+     "kind": "slot",
+     "text": "{policy_number}"
+    },
+    {
+     "kind": "filler",
+     "text": "and, uh, I want to pay"
+    },
+    {
+     "kind": "slot",
+     "text": "{amount}"
+    },
+    {
+     "kind": "closer",
+     "text": "thank you so much"
+    }
+   ]
+  },
+  {
+   "id": "billing_payment-10",
+   "flow": "billing_payment",
+   "asked": [
+    "amount",
+    "policy_number"
+   ],
+   "context_keys": [
+    "state",
+    "carrier"
+   ],
+   "segments": [
+    {
+     "kind": "opener",
+     "text": "uh, okay"
+    },
+    {
+     "kind": "slot",
+     "text": "the payment is {amount}"
+    },
+    {
+     "kind": "filler",
+     "text": "and, you know, the policy"
+    },
+    {
+     "kind": "slot",
+     "text": "it's {policy_number}"
+    },
+    {
+     "kind": "closer",
+     "text": "I think autopay failed last month"
+    }
+   ]
+  },
+  {
+   "id": "billing_payment-11",
+   "flow": "billing_payment",
+   "asked": [
+    "policy_number",
+    "amount"
+   ],
+   "context_keys": [
+    "state",
+    "carrier"
+   ],
+   "segments": [
+    {
+     "kind": "opener",
+     "text": "yeah, um, okay"
+    },
+    {
+     "kind": "slot",
+     "text": "policy {policy_number}"
+    },
+    {
+     "kind": "filler",
+     "text": "and, um, I'd like to pay, uh"
+    },
+    {
+     "kind": "slot",
+     "text": "{amount}"
+    },
+    {
+     "kind": "closer",
+     "text": "whatever the minimum due is, I think that's it"
+    }
+   ]
+  },
+  {
+   "id": "billing_payment-12",
+   "flow": "billing_payment",
+   "asked": [
+    "amount"
+   ],
+   "context_keys": [
+    "state",
+    "carrier"
+   ],
+   "segments": [
+    {
+     "kind": "opener",
+     "text": "well, um"
+    },
+    {
+     "kind": "slot",
+     "text": "I'm only looking to pay {amount}"
+    },
+    {
+     "kind": "closer",
+     "text": "I don't want my coverage to lapse"
+    }
+   ]
+  },
+  {
+   "id": "billing_payment-13",
+   "flow": "billing_payment",
+   "asked": [
+    "policy_number",
+    "amount"
+   ],
+   "context_keys": [
+    "state",
+    "carrier"
+   ],
+   "segments": [
+    {
+     "kind": "opener",
+     "text": "okay"
+    },
+    {
+     "kind": "slot",
+     "text": "the policy number's {policy_number}"
+    },
+    {
+     "kind": "filler",
+     "text": "and, like, the total due is"
+    },
+    {
+     "kind": "slot",
+     "text": "{amount}"
+    },
+    {
+     "kind": "closer",
+     "text": "can I do that over the phone"
+    }
+   ]
+  },
+  {
+   "id": "billing_payment-14",
+   "flow": "billing_payment",
+   "asked": [
+    "amount",
+    "policy_number"
+   ],
+   "context_keys": [
+    "state",
+    "carrier"
+   ],
+   "segments": [
+    {
+     "kind": "opener",
+     "text": "sure, um"
+    },
+    {
+     "kind": "slot",
+     "text": "I'm paying {amount}"
+    },
+    {
+     "kind": "filler",
+     "text": "and, uh, my policy number is"
+    },
+    {
+     "kind": "slot",
+     "text": "{policy_number}"
+    },
+    {
+     "kind": "closer",
+     "text": "and that's all I needed today"
+    }
+   ]
+  },
+  {
+   "id": "billing_payment-15",
+   "flow": "billing_payment",
+   "asked": [
+    "policy_number",
+    "amount"
+   ],
+   "context_keys": [
+    "state",
+    "carrier"
+   ],
+   "segments": [
+    {
+     "kind": "opener",
+     "text": "yeah, hi, um"
+    },
+    {
+     "kind": "slot",
+     "text": "it's {policy_number}"
+    },
+    {
+     "kind": "filler",
+     "text": "and, uh, I'd like to pay"
+    },
+    {
+     "kind": "slot",
+     "text": "{amount}"
+    },
+    {
+     "kind": "closer",
+     "text": "and can you tell me when the next bill is due"
+    }
+   ]
+  },
+  {
+   "id": "billing_payment-16",
+   "flow": "billing_payment",
+   "asked": [
+    "amount",
+    "policy_number"
+   ],
+   "context_keys": [
+    "state",
+    "carrier"
+   ],
+   "segments": [
+    {
+     "kind": "opener",
+     "text": "okay, so"
+    },
+    {
+     "kind": "slot",
+     "text": "I owe {amount}"
+    },
+    {
+     "kind": "filler",
+     "text": "and, um, my policy number, I have it right here"
+    },
+    {
+     "kind": "slot",
+     "text": "{policy_number}"
+    },
+    {
+     "kind": "closer",
+     "text": "I'd like to pay it all now"
+    }
+   ]
+  }
+ ]
+}

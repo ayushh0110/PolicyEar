@@ -1,0 +1,3643 @@
+{
+ "backend": "reference",
+ "channels": [
+  "g711_snr10",
+  "g711_loss2"
+ ],
+ "clip_seconds": {
+  "clips": 200,
+  "max": 24.374,
+  "over_28": 0,
+  "over_30": 0
+ },
+ "criteria": [
+  {
+   "name": "impressive: PolicyEar blocks >= 6 of 7 regressions",
+   "status": "not met",
+   "why": "PolicyEar blocks 5 of 7: no_resample, vad_onset_clip, lowpass_2500, repeated_digit_collapse, zip_int_cast"
+  },
+  {
+   "name": "impressive: PolicyEar blocks 0 of 5 unchanged reruns",
+   "status": "met",
+   "why": "PolicyEar passed all 5 unchanged reruns with a verdict"
+  },
+  {
+   "name": "impressive: normalised WER misses >= 3 of the 6 non-sanity regressions",
+   "status": "met",
+   "why": "normalised WER misses (passes) 3 of 6: beam_narrow, no_vocab_prompt, zip_int_cast"
+  },
+  {
+   "name": "impressive: entity-weighted misses at least one regression PolicyEar blocks",
+   "status": "not met",
+   "why": "regressions PolicyEar blocks and entity passes: none"
+  },
+  {
+   "name": "impressive: WER blocks vad_end_timeout_short and PolicyEar passes it",
+   "status": "not met",
+   "why": "vad_end_timeout_short: wer blocks, PolicyEar blocks"
+  },
+  {
+   "name": "impressive: on G.711, >= 20% of MBI, DOB, deductible and carrier errors are silent",
+   "status": "not met",
+   "why": "base.en g711: 0 of 14 errors silent (0%; mbi 0/13, dob 0/1, deductible 0/0, carrier 0/0)"
+  },
+  {
+   "name": "embarrassing: entity-weighted ties on every regression and no measured look-alike splits the gates",
+   "status": "not met",
+   "why": "entity ties PolicyEar on 6 of 7 regressions; measured look-alikes where a baseline and PolicyEar differ: none"
+  },
+  {
+   "name": "embarrassing: some gate misses the no_resample sanity case",
+   "status": "not met",
+   "why": "no_resample passed by: no gate"
+  },
+  {
+   "name": "embarrassing: PolicyEar blocks an unchanged rerun at its own threshold",
+   "status": "not met",
+   "why": "PolicyEar passed all 5 unchanged reruns with a verdict"
+  },
+  {
+   "name": "embarrassing: base.en slot error rate on G.711 near zero (< 2%)",
+   "status": "not met",
+   "why": "base.en g711: slot error rate 53/214 = 24.8%"
+  }
+ ],
+ "edge": {
+  "cer": {
+   "baseline_only_regressions": 0,
+   "edge": 2,
+   "lookalikes_only_baseline": 0,
+   "lookalikes_only_policyear": 0,
+   "regressions_only_policyear": 2,
+   "ties": 7,
+   "ties_block": 4,
+   "ties_pass": 3,
+   "undecided": 0
+  },
+  "entity": {
+   "baseline_only_regressions": 1,
+   "edge": 0,
+   "lookalikes_only_baseline": 0,
+   "lookalikes_only_policyear": 0,
+   "regressions_only_policyear": 0,
+   "ties": 8,
+   "ties_block": 6,
+   "ties_pass": 2,
+   "undecided": 0
+  },
+  "wer": {
+   "baseline_only_regressions": 0,
+   "edge": 1,
+   "lookalikes_only_baseline": 0,
+   "lookalikes_only_policyear": 0,
+   "regressions_only_policyear": 1,
+   "ties": 8,
+   "ties_block": 5,
+   "ties_pass": 3,
+   "undecided": 0
+  }
+ },
+ "entity_weight": 3.0,
+ "error_causes": {
+  "base": {
+   "dev": {
+    "g711_loss2": {
+     "all": {
+      "collapsed_double": 12,
+      "errors": 48,
+      "extractor": 9,
+      "silent": 1,
+      "silent_extractor": 0,
+      "values": 204
+     },
+     "by_type": {
+      "amount": {
+       "collapsed_double": 0,
+       "errors": 0,
+       "extractor": 0,
+       "silent": 0,
+       "silent_extractor": 0,
+       "values": 23
+      },
+      "carrier": {
+       "collapsed_double": 0,
+       "errors": 0,
+       "extractor": 0,
+       "silent": 0,
+       "silent_extractor": 0,
+       "values": 18
+      },
+      "deductible": {
+       "collapsed_double": 0,
+       "errors": 2,
+       "extractor": 2,
+       "silent": 0,
+       "silent_extractor": 0,
+       "values": 26
+      },
+      "dob": {
+       "collapsed_double": 0,
+       "errors": 1,
+       "extractor": 0,
+       "silent": 0,
+       "silent_extractor": 0,
+       "values": 21
+      },
+      "mbi": {
+       "collapsed_double": 2,
+       "errors": 8,
+       "extractor": 3,
+       "silent": 0,
+       "silent_extractor": 0,
+       "values": 19
+      },
+      "policy_number": {
+       "collapsed_double": 2,
+       "errors": 10,
+       "extractor": 1,
+       "silent": 1,
+       "silent_extractor": 0,
+       "values": 35
+      },
+      "vin": {
+       "collapsed_double": 5,
+       "errors": 18,
+       "extractor": 1,
+       "silent": 0,
+       "silent_extractor": 0,
+       "values": 29
+      },
+      "zip": {
+       "collapsed_double": 3,
+       "errors": 9,
+       "extractor": 2,
+       "silent": 0,
+       "silent_extractor": 0,
+       "values": 33
+      }
+     }
+    },
+    "g711_snr10": {
+     "all": {
+      "collapsed_double": 7,
+      "errors": 74,
+      "extractor": 11,
+      "silent": 10,
+      "silent_extractor": 0,
+      "values": 204
+     },
+     "by_type": {
+      "amount": {
+       "collapsed_double": 0,
+       "errors": 2,
+       "extractor": 0,
+       "silent": 2,
+       "silent_extractor": 0,
+       "values": 23
+      },
+      "carrier": {
+       "collapsed_double": 0,
+       "errors": 0,
+       "extractor": 0,
+       "silent": 0,
+       "silent_extractor": 0,
+       "values": 18
+      },
+      "deductible": {
+       "collapsed_double": 0,
+       "errors": 2,
+       "extractor": 2,
+       "silent": 0,
+       "silent_extractor": 0,
+       "values": 26
+      },
+      "dob": {
+       "collapsed_double": 0,
+       "errors": 1,
+       "extractor": 0,
+       "silent": 0,
+       "silent_extractor": 0,
+       "values": 21
+      },
+      "mbi": {
+       "collapsed_double": 2,
+       "errors": 13,
+       "extractor": 1,
+       "silent": 0,
+       "silent_extractor": 0,
+       "values": 19
+      },
+      "policy_number": {
+       "collapsed_double": 2,
+       "errors": 18,
+       "extractor": 0,
+       "silent": 5,
+       "silent_extractor": 0,
+       "values": 35
+      },
+      "vin": {
+       "collapsed_double": 1,
+       "errors": 27,
+       "extractor": 2,
+       "silent": 2,
+       "silent_extractor": 0,
+       "values": 29
+      },
+      "zip": {
+       "collapsed_double": 2,
+       "errors": 11,
+       "extractor": 6,
+       "silent": 1,
+       "silent_extractor": 0,
+       "values": 33
+      }
+     }
+    }
+   },
+   "heldout": {
+    "g711_loss2": {
+     "all": {
+      "collapsed_double": 14,
+      "errors": 49,
+      "extractor": 7,
+      "silent": 1,
+      "silent_extractor": 0,
+      "values": 214
+     },
+     "by_type": {
+      "amount": {
+       "collapsed_double": 0,
+       "errors": 0,
+       "extractor": 0,
+       "silent": 0,
+       "silent_extractor": 0,
+       "values": 20
+      },
+      "carrier": {
+       "collapsed_double": 0,
+       "errors": 0,
+       "extractor": 0,
+       "silent": 0,
+       "silent_extractor": 0,
+       "values": 30
+      },
+      "deductible": {
+       "collapsed_double": 0,
+       "errors": 0,
+       "extractor": 0,
+       "silent": 0,
+       "silent_extractor": 0,
+       "values": 19
+      },
+      "dob": {
+       "collapsed_double": 0,
+       "errors": 2,
+       "extractor": 1,
+       "silent": 0,
+       "silent_extractor": 0,
+       "values": 30
+      },
+      "mbi": {
+       "collapsed_double": 1,
+       "errors": 11,
+       "extractor": 5,
+       "silent": 0,
+       "silent_extractor": 0,
+       "values": 23
+      },
+      "policy_number": {
+       "collapsed_double": 5,
+       "errors": 15,
+       "extractor": 0,
+       "silent": 0,
+       "silent_extractor": 0,
+       "values": 33
+      },
+      "vin": {
+       "collapsed_double": 5,
+       "errors": 16,
+       "extractor": 1,
+       "silent": 1,
+       "silent_extractor": 0,
+       "values": 29
+      },
+      "zip": {
+       "collapsed_double": 3,
+       "errors": 5,
+       "extractor": 0,
+       "silent": 0,
+       "silent_extractor": 0,
+       "values": 30
+      }
+     }
+    },
+    "g711_snr10": {
+     "all": {
+      "collapsed_double": 7,
+      "errors": 80,
+      "extractor": 6,
+      "silent": 3,
+      "silent_extractor": 0,
+      "values": 214
+     },
+     "by_type": {
+      "amount": {
+       "collapsed_double": 0,
+       "errors": 0,
+       "extractor": 0,
+       "silent": 0,
+       "silent_extractor": 0,
+       "values": 20
+      },
+      "carrier": {
+       "collapsed_double": 0,
+       "errors": 4,
+       "extractor": 0,
+       "silent": 1,
+       "silent_extractor": 0,
+       "values": 30
+      },
+      "deductible": {
+       "collapsed_double": 0,
+       "errors": 0,
+       "extractor": 0,
+       "silent": 0,
+       "silent_extractor": 0,
+       "values": 19
+      },
+      "dob": {
+       "collapsed_double": 0,
+       "errors": 4,
+       "extractor": 3,
+       "silent": 0,
+       "silent_extractor": 0,
+       "values": 30
+      },
+      "mbi": {
+       "collapsed_double": 0,
+       "errors": 18,
+       "extractor": 2,
+       "silent": 2,
+       "silent_extractor": 0,
+       "values": 23
+      },
+      "policy_number": {
+       "collapsed_double": 5,
+       "errors": 20,
+       "extractor": 0,
+       "silent": 0,
+       "silent_extractor": 0,
+       "values": 33
+      },
+      "vin": {
+       "collapsed_double": 0,
+       "errors": 26,
+       "extractor": 0,
+       "silent": 0,
+       "silent_extractor": 0,
+       "values": 29
+      },
+      "zip": {
+       "collapsed_double": 2,
+       "errors": 8,
+       "extractor": 1,
+       "silent": 0,
+       "silent_extractor": 0,
+       "values": 30
+      }
+     }
+    }
+   }
+  },
+  "sweep-base.en": {
+   "heldout": {
+    "clean16k": {
+     "all": {
+      "collapsed_double": 14,
+      "errors": 55,
+      "extractor": 6,
+      "silent": 1,
+      "silent_extractor": 0,
+      "values": 214
+     },
+     "by_type": {
+      "amount": {
+       "collapsed_double": 0,
+       "errors": 0,
+       "extractor": 0,
+       "silent": 0,
+       "silent_extractor": 0,
+       "values": 20
+      },
+      "carrier": {
+       "collapsed_double": 0,
+       "errors": 2,
+       "extractor": 0,
+       "silent": 0,
+       "silent_extractor": 0,
+       "values": 30
+      },
+      "deductible": {
+       "collapsed_double": 0,
+       "errors": 0,
+       "extractor": 0,
+       "silent": 0,
+       "silent_extractor": 0,
+       "values": 19
+      },
+      "dob": {
+       "collapsed_double": 0,
+       "errors": 2,
+       "extractor": 1,
+       "silent": 0,
+       "silent_extractor": 0,
+       "values": 30
+      },
+      "mbi": {
+       "collapsed_double": 1,
+       "errors": 12,
+       "extractor": 4,
+       "silent": 0,
+       "silent_extractor": 0,
+       "values": 23
+      },
+      "policy_number": {
+       "collapsed_double": 7,
+       "errors": 17,
+       "extractor": 0,
+       "silent": 0,
+       "silent_extractor": 0,
+       "values": 33
+      },
+      "vin": {
+       "collapsed_double": 3,
+       "errors": 17,
+       "extractor": 1,
+       "silent": 1,
+       "silent_extractor": 0,
+       "values": 29
+      },
+      "zip": {
+       "collapsed_double": 3,
+       "errors": 5,
+       "extractor": 0,
+       "silent": 0,
+       "silent_extractor": 0,
+       "values": 30
+      }
+     }
+    },
+    "g711": {
+     "all": {
+      "collapsed_double": 16,
+      "errors": 53,
+      "extractor": 7,
+      "silent": 1,
+      "silent_extractor": 0,
+      "values": 214
+     },
+     "by_type": {
+      "amount": {
+       "collapsed_double": 0,
+       "errors": 0,
+       "extractor": 0,
+       "silent": 0,
+       "silent_extractor": 0,
+       "values": 20
+      },
+      "carrier": {
+       "collapsed_double": 0,
+       "errors": 0,
+       "extractor": 0,
+       "silent": 0,
+       "silent_extractor": 0,
+       "values": 30
+      },
+      "deductible": {
+       "collapsed_double": 0,
+       "errors": 0,
+       "extractor": 0,
+       "silent": 0,
+       "silent_extractor": 0,
+       "values": 19
+      },
+      "dob": {
+       "collapsed_double": 0,
+       "errors": 1,
+       "extractor": 0,
+       "silent": 0,
+       "silent_extractor": 0,
+       "values": 30
+      },
+      "mbi": {
+       "collapsed_double": 1,
+       "errors": 13,
+       "extractor": 5,
+       "silent": 0,
+       "silent_extractor": 0,
+       "values": 23
+      },
+      "policy_number": {
+       "collapsed_double": 7,
+       "errors": 18,
+       "extractor": 1,
+       "silent": 0,
+       "silent_extractor": 0,
+       "values": 33
+      },
+      "vin": {
+       "collapsed_double": 5,
+       "errors": 16,
+       "extractor": 1,
+       "silent": 1,
+       "silent_extractor": 0,
+       "values": 29
+      },
+      "zip": {
+       "collapsed_double": 3,
+       "errors": 5,
+       "extractor": 0,
+       "silent": 0,
+       "silent_extractor": 0,
+       "values": 30
+      }
+     }
+    }
+   }
+  }
+ },
+ "format_joined": {
+  "g711_loss2": {
+   "mbi": {
+    "joined": 9,
+    "joined_correct": 7,
+    "kinds": {
+     "comma": 1,
+     "hyphen": 6,
+     "space": 2
+    },
+    "n": 23
+   },
+   "policy_number": {
+    "joined": 29,
+    "joined_correct": 16,
+    "kinds": {
+     "comma": 22,
+     "decimal": 1,
+     "hyphen": 5,
+     "repeat": 3,
+     "space": 2
+    },
+    "n": 33
+   },
+   "vin": {
+    "joined": 10,
+    "joined_correct": 6,
+    "kinds": {
+     "comma": 5,
+     "decimal": 1,
+     "hyphen": 8,
+     "space": 1
+    },
+    "n": 29
+   },
+   "zip": {
+    "joined": 5,
+    "joined_correct": 2,
+    "kinds": {
+     "hyphen": 5,
+     "repeat": 1
+    },
+    "n": 30
+   }
+  },
+  "g711_snr10": {
+   "mbi": {
+    "joined": 8,
+    "joined_correct": 2,
+    "kinds": {
+     "comma": 2,
+     "decimal": 1,
+     "hyphen": 5,
+     "space": 1
+    },
+    "n": 23
+   },
+   "policy_number": {
+    "joined": 25,
+    "joined_correct": 10,
+    "kinds": {
+     "comma": 17,
+     "decimal": 1,
+     "hyphen": 8,
+     "repeat": 1,
+     "space": 3
+    },
+    "n": 33
+   },
+   "vin": {
+    "joined": 7,
+    "joined_correct": 2,
+    "kinds": {
+     "comma": 2,
+     "hyphen": 6,
+     "repeat": 1
+    },
+    "n": 29
+   },
+   "zip": {
+    "joined": 7,
+    "joined_correct": 5,
+    "kinds": {
+     "hyphen": 6,
+     "repeat": 1,
+     "space": 1
+    },
+    "n": 30
+   }
+  }
+ },
+ "gate_table": [
+  {
+   "block": {
+    "cer": true,
+    "entity": true,
+    "policyear": true,
+    "wer": true
+   },
+   "case": "no_resample",
+   "cells": {},
+   "construction": "measured",
+   "deltas": {
+    "cer": {
+     "cer": 0.85564
+    },
+    "entity": {
+     "eer": 0.458333,
+     "ew_wer": 0.876526
+    },
+    "policyear": {
+     "silent:total": 0.049065,
+     "slot:amount": 0.95,
+     "slot:carrier": 0.65,
+     "slot:deductible": 0.605263,
+     "slot:dob": 0.616667,
+     "slot:mbi": 0.369565,
+     "slot:policy_number": 0.409091,
+     "slot:vin": 0.275862,
+     "slot:zip": 0.566667
+    },
+    "wer": {
+     "wer": 1.082319
+    }
+   },
+   "k": {
+    "cer": 1,
+    "entity": 2,
+    "policyear": 9,
+    "wer": 1
+   },
+   "kind": "regression",
+   "layer": "audio",
+   "note": "every gate should block it",
+   "p_values": {
+    "cer": {
+     "cer": 7.88861e-31
+    },
+    "entity": {
+     "eer": 2.52435e-29,
+     "ew_wer": 7.88861e-31
+    },
+    "policyear": {
+     "silent:total": 0.00018692,
+     "slot:amount": 1.90735e-06,
+     "slot:carrier": 2.98023e-08,
+     "slot:deductible": 6.10352e-05,
+     "slot:dob": 2.98023e-08,
+     "slot:mbi": 0.000244141,
+     "slot:policy_number": 1.90735e-06,
+     "slot:vin": 0.00012207,
+     "slot:zip": 1.5527e-05
+    },
+    "wer": {
+     "wer": 2.36658e-30
+    }
+   },
+   "stability": {
+    "cer": 1.0,
+    "entity": 1.0,
+    "policyear": 1.0,
+    "wer": 1.0
+   },
+   "thresholds": {
+    "cer": {
+     "cer": 0.200346
+    },
+    "entity": {
+     "eer": 0.119253,
+     "ew_wer": 0.220715
+    },
+    "policyear": {
+     "silent:total": 0.03972,
+     "slot:amount": 0.65,
+     "slot:carrier": 0.383333,
+     "slot:deductible": 0.447368,
+     "slot:dob": 0.35,
+     "slot:mbi": 0.326087,
+     "slot:policy_number": 0.287879,
+     "slot:vin": 0.241379,
+     "slot:zip": 0.4
+    },
+    "wer": {
+     "wer": 0.24121
+    }
+   },
+   "why": {
+    "cer": "blocked on cer at alpha / 1",
+    "entity": "blocked on ew_wer, eer at alpha / 2",
+    "policyear": "blocked on slot:vin, slot:mbi, slot:policy_number, slot:zip, slot:dob, slot:deductible, slot:amount, slot:carrier, silent:total at alpha / 9",
+    "wer": "blocked on wer at alpha / 1"
+   }
+  },
+  {
+   "block": {
+    "cer": true,
+    "entity": true,
+    "policyear": true,
+    "wer": true
+   },
+   "case": "vad_onset_clip",
+   "cells": {},
+   "construction": "measured",
+   "deltas": {
+    "cer": {
+     "cer": 0.233486
+    },
+    "entity": {
+     "eer": 0.215517,
+     "ew_wer": 0.265378
+    },
+    "policyear": {
+     "silent:total": 0.056075,
+     "slot:amount": 0.6,
+     "slot:carrier": 0.35,
+     "slot:deductible": 0.210526,
+     "slot:dob": 0.4,
+     "slot:mbi": 0.369565,
+     "slot:policy_number": 0.469697,
+     "slot:vin": 0.275862,
+     "slot:zip": 0.2
+    },
+    "wer": {
+     "wer": 0.279412
+    }
+   },
+   "k": {
+    "cer": 1,
+    "entity": 2,
+    "policyear": 8,
+    "wer": 1
+   },
+   "kind": "regression",
+   "layer": "audio",
+   "note": "",
+   "p_values": {
+    "cer": {
+     "cer": 1.21248e-26
+    },
+    "entity": {
+     "eer": 3.38813e-21,
+     "ew_wer": 3.6862e-23
+    },
+    "policyear": {
+     "silent:total": 9.72748e-05,
+     "slot:amount": 1.52588e-05,
+     "slot:carrier": 6.10352e-05,
+     "slot:deductible": 0.03125,
+     "slot:dob": 1.43051e-05,
+     "slot:mbi": 0.000244141,
+     "slot:policy_number": 9.53674e-07,
+     "slot:vin": 0.00012207,
+     "slot:zip": 0.00195312
+    },
+    "wer": {
+     "wer": 9.11636e-21
+    }
+   },
+   "stability": {
+    "cer": 1.0,
+    "entity": 1.0,
+    "policyear": 1.0,
+    "wer": 1.0
+   },
+   "thresholds": {
+    "cer": {
+     "cer": 0.061246
+    },
+    "entity": {
+     "eer": 0.060345,
+     "ew_wer": 0.0718
+    },
+    "policyear": {
+     "silent:total": 0.042056,
+     "slot:amount": 0.45,
+     "slot:carrier": 0.283333,
+     "slot:deductible": null,
+     "slot:dob": 0.266667,
+     "slot:mbi": 0.326087,
+     "slot:policy_number": 0.287879,
+     "slot:vin": 0.241379,
+     "slot:zip": 0.2
+    },
+    "wer": {
+     "wer": 0.072177
+    }
+   },
+   "why": {
+    "cer": "blocked on cer at alpha / 1",
+    "entity": "blocked on ew_wer, eer at alpha / 2",
+    "policyear": "blocked on slot:vin, slot:mbi, slot:policy_number, slot:zip, slot:dob, slot:amount, slot:carrier, silent:total at alpha / 8; untestable at K 8: slot:deductible",
+    "wer": "blocked on wer at alpha / 1"
+   }
+  },
+  {
+   "block": {
+    "cer": true,
+    "entity": true,
+    "policyear": true,
+    "wer": true
+   },
+   "case": "lowpass_2500",
+   "cells": {},
+   "construction": "measured",
+   "deltas": {
+    "cer": {
+     "cer": 0.022206
+    },
+    "entity": {
+     "eer": 0.021552,
+     "ew_wer": 0.040366
+    },
+    "policyear": {
+     "silent:total": 0.011682,
+     "slot:amount": 0.025,
+     "slot:carrier": 0.033333,
+     "slot:deductible": 0.026316,
+     "slot:dob": -0.033333,
+     "slot:mbi": 0.065217,
+     "slot:policy_number": 0.090909,
+     "slot:vin": 0.137931,
+     "slot:zip": -0.033333
+    },
+    "wer": {
+     "wer": 0.037694
+    }
+   },
+   "k": {
+    "cer": 1,
+    "entity": 2,
+    "policyear": 4,
+    "wer": 1
+   },
+   "kind": "regression",
+   "layer": "audio",
+   "note": "",
+   "p_values": {
+    "cer": {
+     "cer": 2.03656e-09
+    },
+    "entity": {
+     "eer": 0.0175508,
+     "ew_wer": 4.77024e-07
+    },
+    "policyear": {
+     "silent:total": 0.0625,
+     "slot:amount": 0.5,
+     "slot:carrier": 0.25,
+     "slot:deductible": 0.5,
+     "slot:dob": 1.0,
+     "slot:mbi": 0.1875,
+     "slot:policy_number": 0.106567,
+     "slot:vin": 0.0078125,
+     "slot:zip": 1.0
+    },
+    "wer": {
+     "wer": 3.28091e-06
+    }
+   },
+   "stability": {
+    "cer": 1.0,
+    "entity": 1.0,
+    "policyear": 0.9,
+    "wer": 1.0
+   },
+   "thresholds": {
+    "cer": {
+     "cer": 0.007477
+    },
+    "entity": {
+     "eer": 0.021552,
+     "ew_wer": 0.017978
+    },
+    "policyear": {
+     "silent:total": 0.016355,
+     "slot:amount": null,
+     "slot:carrier": null,
+     "slot:deductible": null,
+     "slot:dob": 0.133333,
+     "slot:mbi": null,
+     "slot:policy_number": 0.151515,
+     "slot:vin": 0.137931,
+     "slot:zip": null
+    },
+    "wer": {
+     "wer": 0.015382
+    }
+   },
+   "why": {
+    "cer": "blocked on cer at alpha / 1",
+    "entity": "blocked on ew_wer, eer at alpha / 2",
+    "policyear": "blocked on slot:vin at alpha / 4; untestable at K 4: slot:mbi, slot:zip, slot:deductible, slot:amount, slot:carrier",
+    "wer": "blocked on wer at alpha / 1"
+   }
+  },
+  {
+   "block": {
+    "cer": false,
+    "entity": false,
+    "policyear": false,
+    "wer": false
+   },
+   "case": "beam_narrow",
+   "cells": {},
+   "construction": "measured",
+   "deltas": {
+    "cer": {
+     "cer": 0.004133
+    },
+    "entity": {
+     "eer": 0.011494,
+     "ew_wer": 0.001809
+    },
+    "policyear": {
+     "silent:total": 0.009346,
+     "slot:amount": 0.05,
+     "slot:carrier": 0.016667,
+     "slot:deductible": 0.0,
+     "slot:dob": -0.033333,
+     "slot:mbi": 0.065217,
+     "slot:policy_number": 0.090909,
+     "slot:vin": 0.0,
+     "slot:zip": -0.033333
+    },
+    "wer": {
+     "wer": 0.000676
+    }
+   },
+   "k": {
+    "cer": 1,
+    "entity": 2,
+    "policyear": 1,
+    "wer": 1
+   },
+   "kind": "regression",
+   "layer": "decoder",
+   "note": "",
+   "p_values": {
+    "cer": {
+     "cer": 0.0776028
+    },
+    "entity": {
+     "eer": 0.122471,
+     "ew_wer": 0.391688
+    },
+    "policyear": {
+     "silent:total": 0.0625,
+     "slot:amount": 0.25,
+     "slot:carrier": 0.5,
+     "slot:deductible": 1.0,
+     "slot:dob": 1.0,
+     "slot:mbi": 0.125,
+     "slot:policy_number": 0.0913086,
+     "slot:vin": 1.0,
+     "slot:zip": 1.0
+    },
+    "wer": {
+     "wer": 0.46851
+    }
+   },
+   "stability": {
+    "cer": 0.5,
+    "entity": 0.5,
+    "policyear": 0.6,
+    "wer": 0.95
+   },
+   "thresholds": {
+    "cer": {
+     "cer": 0.004809
+    },
+    "entity": {
+     "eer": 0.020115,
+     "ew_wer": 0.011759
+    },
+    "policyear": {
+     "silent:total": null,
+     "slot:amount": null,
+     "slot:carrier": null,
+     "slot:deductible": null,
+     "slot:dob": null,
+     "slot:mbi": null,
+     "slot:policy_number": 0.121212,
+     "slot:vin": null,
+     "slot:zip": null
+    },
+    "wer": {
+     "wer": 0.01048
+    }
+   },
+   "why": {
+    "cer": "no metric significant at alpha / K, K 1",
+    "entity": "no metric significant at alpha / K, K 2",
+    "policyear": "no metric significant at alpha / K, K 1; untestable at K 1: slot:vin, slot:mbi, slot:zip, slot:dob, slot:deductible, slot:amount, slot:carrier, silent:total",
+    "wer": "no metric significant at alpha / K, K 1"
+   }
+  },
+  {
+   "block": {
+    "cer": false,
+    "entity": true,
+    "policyear": false,
+    "wer": false
+   },
+   "case": "no_vocab_prompt",
+   "cells": {},
+   "construction": "measured",
+   "deltas": {
+    "cer": {
+     "cer": -0.002405
+    },
+    "entity": {
+     "eer": 0.027299,
+     "ew_wer": 0.001131
+    },
+    "policyear": {
+     "silent:total": 0.002336,
+     "slot:amount": 0.025,
+     "slot:carrier": 0.1,
+     "slot:deductible": 0.0,
+     "slot:dob": -0.066667,
+     "slot:mbi": 0.021739,
+     "slot:policy_number": -0.075758,
+     "slot:vin": 0.034483,
+     "slot:zip": -0.083333
+    },
+    "wer": {
+     "wer": -0.010311
+    }
+   },
+   "k": {
+    "cer": 1,
+    "entity": 2,
+    "policyear": 3,
+    "wer": 1
+   },
+   "kind": "regression",
+   "layer": "decoder",
+   "note": "",
+   "p_values": {
+    "cer": {
+     "cer": 1.0
+    },
+    "entity": {
+     "eer": 0.0108769,
+     "ew_wer": 0.474825
+    },
+    "policyear": {
+     "silent:total": 0.5,
+     "slot:amount": 0.5,
+     "slot:carrier": 0.078125,
+     "slot:deductible": 1.0,
+     "slot:dob": 1.0,
+     "slot:mbi": 0.5,
+     "slot:policy_number": 1.0,
+     "slot:vin": 0.34375,
+     "slot:zip": 1.0
+    },
+    "wer": {
+     "wer": 1.0
+    }
+   },
+   "stability": {
+    "cer": 0.9,
+    "entity": 0.7,
+    "policyear": 0.75,
+    "wer": 0.95
+   },
+   "thresholds": {
+    "cer": {
+     "cer": 0.009018
+    },
+    "entity": {
+     "eer": 0.024425,
+     "ew_wer": 0.019674
+    },
+    "policyear": {
+     "silent:total": null,
+     "slot:amount": null,
+     "slot:carrier": 0.133333,
+     "slot:deductible": null,
+     "slot:dob": null,
+     "slot:mbi": null,
+     "slot:policy_number": 0.106061,
+     "slot:vin": 0.103448,
+     "slot:zip": null
+    },
+    "wer": {
+     "wer": 0.021805
+    }
+   },
+   "why": {
+    "cer": "no metric significant at alpha / K, K 1",
+    "entity": "blocked on eer at alpha / 2",
+    "policyear": "no metric significant at alpha / K, K 3; untestable at K 3: slot:mbi, slot:zip, slot:dob, slot:deductible, slot:amount, silent:total",
+    "wer": "no metric significant at alpha / K, K 1"
+   }
+  },
+  {
+   "block": {
+    "cer": false,
+    "entity": true,
+    "policyear": true,
+    "wer": true
+   },
+   "case": "repeated_digit_collapse",
+   "cells": {},
+   "construction": "measured",
+   "deltas": {
+    "cer": {
+     "cer": 0.000526
+    },
+    "entity": {
+     "eer": 0.012931,
+     "ew_wer": 0.009724
+    },
+    "policyear": {
+     "silent:total": -0.002336,
+     "slot:amount": 0.0,
+     "slot:carrier": 0.0,
+     "slot:deductible": 0.0,
+     "slot:dob": 0.033333,
+     "slot:mbi": 0.086957,
+     "slot:policy_number": 0.333333,
+     "slot:vin": 0.12069,
+     "slot:zip": 0.1
+    },
+    "wer": {
+     "wer": 0.00355
+    }
+   },
+   "k": {
+    "cer": 1,
+    "entity": 2,
+    "policyear": 2,
+    "wer": 1
+   },
+   "kind": "regression",
+   "layer": "text",
+   "note": "",
+   "p_values": {
+    "cer": {
+     "cer": 0.304831
+    },
+    "entity": {
+     "eer": 0.0078125,
+     "ew_wer": 4.76837e-06
+    },
+    "policyear": {
+     "silent:total": 1.0,
+     "slot:amount": 1.0,
+     "slot:carrier": 1.0,
+     "slot:deductible": 1.0,
+     "slot:dob": 0.25,
+     "slot:mbi": 0.125,
+     "slot:policy_number": 3.05176e-05,
+     "slot:vin": 0.0078125,
+     "slot:zip": 0.03125
+    },
+    "wer": {
+     "wer": 0.00180435
+    }
+   },
+   "stability": {
+    "cer": 0.9,
+    "entity": 1.0,
+    "policyear": 1.0,
+    "wer": 0.9
+   },
+   "thresholds": {
+    "cer": {
+     "cer": 0.001578
+    },
+    "entity": {
+     "eer": 0.012931,
+     "ew_wer": 0.005201
+    },
+    "policyear": {
+     "silent:total": null,
+     "slot:amount": null,
+     "slot:carrier": null,
+     "slot:deductible": null,
+     "slot:dob": null,
+     "slot:mbi": null,
+     "slot:policy_number": 0.212121,
+     "slot:vin": 0.12069,
+     "slot:zip": null
+    },
+    "wer": {
+     "wer": 0.002197
+    }
+   },
+   "why": {
+    "cer": "no metric significant at alpha / K, K 1",
+    "entity": "blocked on ew_wer, eer at alpha / 2",
+    "policyear": "blocked on slot:vin, slot:policy_number at alpha / 2; untestable at K 2: slot:mbi, slot:zip, slot:dob, slot:deductible, slot:amount, slot:carrier, silent:total",
+    "wer": "blocked on wer at alpha / 1"
+   }
+  },
+  {
+   "block": {
+    "cer": false,
+    "entity": true,
+    "policyear": true,
+    "wer": false
+   },
+   "case": "zip_int_cast",
+   "cells": {},
+   "construction": "measured",
+   "deltas": {
+    "cer": {
+     "cer": -0.000751
+    },
+    "entity": {
+     "eer": 0.04023,
+     "ew_wer": 0.008254
+    },
+    "policyear": {
+     "silent:total": 0.0,
+     "slot:amount": 0.0,
+     "slot:carrier": 0.0,
+     "slot:deductible": 0.0,
+     "slot:dob": 0.033333,
+     "slot:mbi": 0.0,
+     "slot:policy_number": 0.0,
+     "slot:vin": 0.0,
+     "slot:zip": 0.466667
+    },
+    "wer": {
+     "wer": -0.001859
+    }
+   },
+   "k": {
+    "cer": 1,
+    "entity": 2,
+    "policyear": 1,
+    "wer": 1
+   },
+   "kind": "regression",
+   "layer": "text",
+   "note": "fails the ZIP format check: a non-silent error",
+   "p_values": {
+    "cer": {
+     "cer": 1.0
+    },
+    "entity": {
+     "eer": 0.000321388,
+     "ew_wer": 0.00375366
+    },
+    "policyear": {
+     "silent:total": 1.0,
+     "slot:amount": 1.0,
+     "slot:carrier": 1.0,
+     "slot:deductible": 1.0,
+     "slot:dob": 0.5,
+     "slot:mbi": 1.0,
+     "slot:policy_number": 1.0,
+     "slot:vin": 1.0,
+     "slot:zip": 7.62939e-06
+    },
+    "wer": {
+     "wer": 1.0
+    }
+   },
+   "stability": {
+    "cer": 1.0,
+    "entity": 1.0,
+    "policyear": 1.0,
+    "wer": 1.0
+   },
+   "thresholds": {
+    "cer": {
+     "cer": null
+    },
+    "entity": {
+     "eer": 0.025862,
+     "ew_wer": 0.006671
+    },
+    "policyear": {
+     "silent:total": null,
+     "slot:amount": null,
+     "slot:carrier": null,
+     "slot:deductible": null,
+     "slot:dob": null,
+     "slot:mbi": null,
+     "slot:policy_number": null,
+     "slot:vin": null,
+     "slot:zip": 0.233333
+    },
+    "wer": {
+     "wer": null
+    }
+   },
+   "why": {
+    "cer": "no metric significant at alpha / K, K 1; untestable at K 1: cer",
+    "entity": "blocked on ew_wer, eer at alpha / 2",
+    "policyear": "blocked on slot:zip at alpha / 1; untestable at K 1: slot:vin, slot:mbi, slot:policy_number, slot:dob, slot:deductible, slot:amount, slot:carrier, silent:total",
+    "wer": "no metric significant at alpha / K, K 1; untestable at K 1: wer"
+   }
+  },
+  {
+   "block": {
+    "cer": true,
+    "entity": true,
+    "policyear": true,
+    "wer": true
+   },
+   "case": "vad_end_timeout_short",
+   "cells": {},
+   "construction": "measured",
+   "deltas": {
+    "cer": {
+     "cer": 0.385248
+    },
+    "entity": {
+     "eer": 0.20546,
+     "ew_wer": 0.284261
+    },
+    "policyear": {
+     "silent:total": -0.002336,
+     "slot:amount": 0.45,
+     "slot:carrier": 0.366667,
+     "slot:deductible": 0.5,
+     "slot:dob": 0.366667,
+     "slot:mbi": 0.130435,
+     "slot:policy_number": 0.227273,
+     "slot:vin": 0.12069,
+     "slot:zip": 0.183333
+    },
+    "wer": {
+     "wer": 0.310345
+    }
+   },
+   "k": {
+    "cer": 1,
+    "entity": 2,
+    "policyear": 6,
+    "wer": 1
+   },
+   "kind": "lookalike",
+   "layer": "audio",
+   "note": "look-alike by design; on g711_snr10 it cuts slot audio (93/100 held-out clips)",
+   "p_values": {
+    "cer": {
+     "cer": 7.43107e-28
+    },
+    "entity": {
+     "eer": 2.99892e-18,
+     "ew_wer": 3.07688e-24
+    },
+    "policyear": {
+     "silent:total": 1.0,
+     "slot:amount": 3.8147e-06,
+     "slot:carrier": 2.38419e-07,
+     "slot:deductible": 3.8147e-06,
+     "slot:dob": 2.38419e-07,
+     "slot:mbi": 0.015625,
+     "slot:policy_number": 6.10352e-05,
+     "slot:vin": 0.03125,
+     "slot:zip": 0.000488281
+    },
+    "wer": {
+     "wer": 1.54907e-21
+    }
+   },
+   "stability": {
+    "cer": 1.0,
+    "entity": 1.0,
+    "policyear": 1.0,
+    "wer": 1.0
+   },
+   "thresholds": {
+    "cer": {
+     "cer": 0.070226
+    },
+    "entity": {
+     "eer": 0.061782,
+     "ew_wer": 0.065129
+    },
+    "policyear": {
+     "silent:total": null,
+     "slot:amount": 0.3,
+     "slot:carrier": 0.233333,
+     "slot:deductible": 0.342105,
+     "slot:dob": 0.233333,
+     "slot:mbi": null,
+     "slot:policy_number": 0.166667,
+     "slot:vin": null,
+     "slot:zip": 0.15
+    },
+    "wer": {
+     "wer": 0.062204
+    }
+   },
+   "why": {
+    "cer": "blocked on cer at alpha / 1",
+    "entity": "blocked on ew_wer, eer at alpha / 2",
+    "policyear": "blocked on slot:policy_number, slot:zip, slot:dob, slot:deductible, slot:amount, slot:carrier at alpha / 6; untestable at K 6: slot:vin, slot:mbi, silent:total",
+    "wer": "blocked on wer at alpha / 1"
+   }
+  },
+  {
+   "block": {
+    "cer": false,
+    "entity": false,
+    "policyear": false,
+    "wer": false
+   },
+   "case": "vocab_prompt_extended",
+   "cells": {},
+   "construction": "measured",
+   "deltas": {
+    "cer": {
+     "cer": -0.002142
+    },
+    "entity": {
+     "eer": -0.033046,
+     "ew_wer": -0.004862
+    },
+    "policyear": {
+     "silent:total": 0.002336,
+     "slot:amount": 0.025,
+     "slot:carrier": -0.05,
+     "slot:deductible": 0.0,
+     "slot:dob": -0.05,
+     "slot:mbi": 0.021739,
+     "slot:policy_number": 0.015152,
+     "slot:vin": 0.017241,
+     "slot:zip": 0.0
+    },
+    "wer": {
+     "wer": -0.00169
+    }
+   },
+   "k": {
+    "cer": 1,
+    "entity": 2,
+    "policyear": 1,
+    "wer": 1
+   },
+   "kind": "lookalike",
+   "layer": "decoder",
+   "note": "an improvement or a no-op, as measured",
+   "p_values": {
+    "cer": {
+     "cer": 1.0
+    },
+    "entity": {
+     "eer": 1.0,
+     "ew_wer": 1.0
+    },
+    "policyear": {
+     "silent:total": 0.5,
+     "slot:amount": 0.5,
+     "slot:carrier": 1.0,
+     "slot:deductible": 1.0,
+     "slot:dob": 1.0,
+     "slot:mbi": 0.5,
+     "slot:policy_number": 0.5,
+     "slot:vin": 0.5,
+     "slot:zip": 1.0
+    },
+    "wer": {
+     "wer": 1.0
+    }
+   },
+   "stability": {
+    "cer": 0.95,
+    "entity": 0.95,
+    "policyear": 1.0,
+    "wer": 0.95
+   },
+   "thresholds": {
+    "cer": {
+     "cer": 0.004471
+    },
+    "entity": {
+     "eer": 0.027299,
+     "ew_wer": 0.011872
+    },
+    "policyear": {
+     "silent:total": null,
+     "slot:amount": null,
+     "slot:carrier": null,
+     "slot:deductible": null,
+     "slot:dob": null,
+     "slot:mbi": null,
+     "slot:policy_number": null,
+     "slot:vin": null,
+     "slot:zip": 0.1
+    },
+    "wer": {
+     "wer": 0.009804
+    }
+   },
+   "why": {
+    "cer": "no metric significant at alpha / K, K 1",
+    "entity": "no metric significant at alpha / K, K 2",
+    "policyear": "no metric significant at alpha / K, K 1; untestable at K 1: slot:vin, slot:mbi, slot:policy_number, slot:dob, slot:deductible, slot:amount, slot:carrier, silent:total",
+    "wer": "no metric significant at alpha / K, K 1"
+   }
+  },
+  {
+   "block": {
+    "cer": true,
+    "entity": true,
+    "policyear": false,
+    "wer": true
+   },
+   "case": "discourse_filter",
+   "cells": {},
+   "construction": "by_construction",
+   "deltas": {
+    "cer": {
+     "cer": 0.031374
+    },
+    "entity": {
+     "eer": 0.0,
+     "ew_wer": 0.020353
+    },
+    "policyear": {
+     "silent:total": 0.0,
+     "slot:amount": 0.0,
+     "slot:carrier": 0.0,
+     "slot:deductible": 0.0,
+     "slot:dob": 0.0,
+     "slot:mbi": 0.0,
+     "slot:policy_number": 0.0,
+     "slot:vin": 0.0,
+     "slot:zip": 0.0
+    },
+    "wer": {
+     "wer": 0.029919
+    }
+   },
+   "k": {
+    "cer": 1,
+    "entity": 1,
+    "policyear": 1,
+    "wer": 1
+   },
+   "kind": "lookalike",
+   "layer": "text",
+   "note": "cost of a WER gate, by design",
+   "p_values": {
+    "cer": {
+     "cer": 8.47033e-21
+    },
+    "entity": {
+     "eer": 1.0,
+     "ew_wer": 1.69407e-21
+    },
+    "policyear": {
+     "silent:total": 1.0,
+     "slot:amount": 1.0,
+     "slot:carrier": 1.0,
+     "slot:deductible": 1.0,
+     "slot:dob": 1.0,
+     "slot:mbi": 1.0,
+     "slot:policy_number": 1.0,
+     "slot:vin": 1.0,
+     "slot:zip": 1.0
+    },
+    "wer": {
+     "wer": 1.69407e-21
+    }
+   },
+   "stability": {
+    "cer": 1.0,
+    "entity": 1.0,
+    "policyear": 1.0,
+    "wer": 1.0
+   },
+   "thresholds": {
+    "cer": {
+     "cer": 0.006801
+    },
+    "entity": {
+     "eer": null,
+     "ew_wer": 0.004523
+    },
+    "policyear": {
+     "silent:total": null,
+     "slot:amount": null,
+     "slot:carrier": null,
+     "slot:deductible": null,
+     "slot:dob": null,
+     "slot:mbi": null,
+     "slot:policy_number": null,
+     "slot:vin": null,
+     "slot:zip": null
+    },
+    "wer": {
+     "wer": 0.006592
+    }
+   },
+   "why": {
+    "cer": "blocked on cer at alpha / 1",
+    "entity": "blocked on ew_wer at alpha / 1; untestable at K 1: eer",
+    "policyear": "no metric significant at alpha / K, K 1; untestable at K 1: slot:vin, slot:mbi, slot:policy_number, slot:zip, slot:dob, slot:deductible, slot:amount, slot:carrier, silent:total",
+    "wer": "blocked on wer at alpha / 1"
+   }
+  },
+  {
+   "block": {
+    "cer": false,
+    "entity": false,
+    "policyear": false,
+    "wer": false
+   },
+   "case": "numbers_as_words",
+   "cells": {},
+   "construction": "by_construction",
+   "deltas": {
+    "cer": {
+     "cer": -0.008529
+    },
+    "entity": {
+     "eer": -0.007184,
+     "ew_wer": -0.036409
+    },
+    "policyear": {
+     "silent:total": 0.0,
+     "slot:amount": 0.0,
+     "slot:carrier": 0.0,
+     "slot:deductible": 0.0,
+     "slot:dob": 0.0,
+     "slot:mbi": 0.0,
+     "slot:policy_number": 0.0,
+     "slot:vin": 0.0,
+     "slot:zip": 0.0
+    },
+    "wer": {
+     "wer": -0.034821
+    }
+   },
+   "k": {
+    "cer": 1,
+    "entity": 2,
+    "policyear": 1,
+    "wer": 1
+   },
+   "kind": "lookalike",
+   "layer": "text",
+   "note": "cost of a WER gate, by design",
+   "p_values": {
+    "cer": {
+     "cer": 1.0
+    },
+    "entity": {
+     "eer": 1.0,
+     "ew_wer": 1.0
+    },
+    "policyear": {
+     "silent:total": 1.0,
+     "slot:amount": 1.0,
+     "slot:carrier": 1.0,
+     "slot:deductible": 1.0,
+     "slot:dob": 1.0,
+     "slot:mbi": 1.0,
+     "slot:policy_number": 1.0,
+     "slot:vin": 1.0,
+     "slot:zip": 1.0
+    },
+    "wer": {
+     "wer": 1.0
+    }
+   },
+   "stability": {
+    "cer": 1.0,
+    "entity": 1.0,
+    "policyear": 1.0,
+    "wer": 1.0
+   },
+   "thresholds": {
+    "cer": {
+     "cer": 0.004246
+    },
+    "entity": {
+     "eer": 0.012931,
+     "ew_wer": 0.01583
+    },
+    "policyear": {
+     "silent:total": null,
+     "slot:amount": null,
+     "slot:carrier": null,
+     "slot:deductible": null,
+     "slot:dob": null,
+     "slot:mbi": null,
+     "slot:policy_number": null,
+     "slot:vin": null,
+     "slot:zip": null
+    },
+    "wer": {
+     "wer": 0.015213
+    }
+   },
+   "why": {
+    "cer": "no metric significant at alpha / K, K 1",
+    "entity": "no metric significant at alpha / K, K 2",
+    "policyear": "no metric significant at alpha / K, K 1; untestable at K 1: slot:vin, slot:mbi, slot:policy_number, slot:zip, slot:dob, slot:deductible, slot:amount, slot:carrier, silent:total",
+    "wer": "no metric significant at alpha / K, K 1"
+   }
+  }
+ ],
+ "label": "reference engines: Kokoro-82M TTS, faster-whisper STT",
+ "out": "measure",
+ "provenance": {
+  "decoded_by": {
+   "commit": "c82994f",
+   "src_dirty": null,
+   "src_sha256": null
+  },
+  "scored_by": {
+   "commit": "43197c5",
+   "src_dirty": false,
+   "src_sha256": "2d025b4b178e02139ec97f9574f52c855b56010efa9821392fb4074d480546e9"
+  }
+ },
+ "render": {
+  "clips": 200,
+  "per_voice": {
+   "af_heart": {
+    "dev": 50,
+    "heldout": 50
+   },
+   "am_michael": {
+    "dev": 50,
+    "heldout": 50
+   }
+  },
+  "rates": [
+   1.0
+  ]
+ },
+ "representative": true,
+ "rerun_blocks": {
+  "cer": 1,
+  "entity": 0,
+  "policyear": 0,
+  "wer": 1
+ },
+ "rerun_seeds": {
+  "calibration": [],
+  "test": [
+   6,
+   7,
+   8,
+   9,
+   10
+  ]
+ },
+ "rerun_verdicts": {
+  "cer": {
+   "no_verdict": 0,
+   "pass": 4,
+   "regression": 1
+  },
+  "entity": {
+   "no_verdict": 0,
+   "pass": 5,
+   "regression": 0
+  },
+  "policyear": {
+   "no_verdict": 0,
+   "pass": 5,
+   "regression": 0
+  },
+  "wer": {
+   "no_verdict": 0,
+   "pass": 4,
+   "regression": 1
+  }
+ },
+ "reruns": 5,
+ "sealed": false,
+ "silent_errors": {
+  "base": {
+   "g711_loss2": {
+    "amount": {
+     "correct": 20,
+     "detectable": 0,
+     "errors": 0,
+     "missing": 0,
+     "n": 20,
+     "silent": 0
+    },
+    "carrier": {
+     "correct": 30,
+     "detectable": 0,
+     "errors": 0,
+     "missing": 0,
+     "n": 30,
+     "silent": 0
+    },
+    "deductible": {
+     "correct": 19,
+     "detectable": 0,
+     "errors": 0,
+     "missing": 0,
+     "n": 19,
+     "silent": 0
+    },
+    "dob": {
+     "correct": 28,
+     "detectable": 0,
+     "errors": 2,
+     "missing": 2,
+     "n": 30,
+     "silent": 0
+    },
+    "mbi": {
+     "correct": 12,
+     "detectable": 8,
+     "errors": 11,
+     "missing": 3,
+     "n": 23,
+     "silent": 0
+    },
+    "policy_number": {
+     "correct": 18,
+     "detectable": 15,
+     "errors": 15,
+     "missing": 0,
+     "n": 33,
+     "silent": 0
+    },
+    "vin": {
+     "correct": 13,
+     "detectable": 9,
+     "errors": 16,
+     "missing": 6,
+     "n": 29,
+     "silent": 1
+    },
+    "zip": {
+     "correct": 25,
+     "detectable": 5,
+     "errors": 5,
+     "missing": 0,
+     "n": 30,
+     "silent": 0
+    }
+   },
+   "g711_snr10": {
+    "amount": {
+     "correct": 20,
+     "detectable": 0,
+     "errors": 0,
+     "missing": 0,
+     "n": 20,
+     "silent": 0
+    },
+    "carrier": {
+     "correct": 26,
+     "detectable": 0,
+     "errors": 4,
+     "missing": 3,
+     "n": 30,
+     "silent": 1
+    },
+    "deductible": {
+     "correct": 19,
+     "detectable": 0,
+     "errors": 0,
+     "missing": 0,
+     "n": 19,
+     "silent": 0
+    },
+    "dob": {
+     "correct": 26,
+     "detectable": 0,
+     "errors": 4,
+     "missing": 4,
+     "n": 30,
+     "silent": 0
+    },
+    "mbi": {
+     "correct": 5,
+     "detectable": 14,
+     "errors": 18,
+     "missing": 2,
+     "n": 23,
+     "silent": 2
+    },
+    "policy_number": {
+     "correct": 13,
+     "detectable": 18,
+     "errors": 20,
+     "missing": 2,
+     "n": 33,
+     "silent": 0
+    },
+    "vin": {
+     "correct": 3,
+     "detectable": 14,
+     "errors": 26,
+     "missing": 12,
+     "n": 29,
+     "silent": 0
+    },
+    "zip": {
+     "correct": 22,
+     "detectable": 6,
+     "errors": 8,
+     "missing": 2,
+     "n": 30,
+     "silent": 0
+    }
+   }
+  }
+ },
+ "slot_errors": {
+  "base": {
+   "amount": {
+    "errors": 0,
+    "n": 40
+   },
+   "carrier": {
+    "errors": 4,
+    "n": 60
+   },
+   "deductible": {
+    "errors": 0,
+    "n": 38
+   },
+   "dob": {
+    "errors": 6,
+    "n": 60
+   },
+   "mbi": {
+    "errors": 29,
+    "n": 46
+   },
+   "policy_number": {
+    "errors": 35,
+    "n": 66
+   },
+   "vin": {
+    "errors": 42,
+    "n": 58
+   },
+   "zip": {
+    "errors": 13,
+    "n": 60
+   }
+  },
+  "cases": {
+   "beam_narrow": {
+    "base": {
+     "amount": 0,
+     "carrier": 4,
+     "deductible": 0,
+     "dob": 6,
+     "mbi": 29,
+     "policy_number": 35,
+     "vin": 42,
+     "zip": 13
+    },
+    "candidate": {
+     "amount": 2,
+     "carrier": 5,
+     "deductible": 0,
+     "dob": 4,
+     "mbi": 32,
+     "policy_number": 41,
+     "vin": 42,
+     "zip": 11
+    },
+    "channels": [
+     "g711_snr10",
+     "g711_loss2"
+    ],
+    "n": {
+     "amount": 40,
+     "carrier": 60,
+     "deductible": 38,
+     "dob": 60,
+     "mbi": 46,
+     "policy_number": 66,
+     "vin": 58,
+     "zip": 60
+    }
+   },
+   "discourse_filter": {
+    "base": {
+     "amount": 0,
+     "carrier": 4,
+     "deductible": 0,
+     "dob": 6,
+     "mbi": 29,
+     "policy_number": 35,
+     "vin": 42,
+     "zip": 13
+    },
+    "candidate": {
+     "amount": 0,
+     "carrier": 4,
+     "deductible": 0,
+     "dob": 6,
+     "mbi": 29,
+     "policy_number": 35,
+     "vin": 42,
+     "zip": 13
+    },
+    "channels": [
+     "g711_snr10",
+     "g711_loss2"
+    ],
+    "n": {
+     "amount": 40,
+     "carrier": 60,
+     "deductible": 38,
+     "dob": 60,
+     "mbi": 46,
+     "policy_number": 66,
+     "vin": 58,
+     "zip": 60
+    }
+   },
+   "lowpass_2500": {
+    "base": {
+     "amount": 0,
+     "carrier": 4,
+     "deductible": 0,
+     "dob": 6,
+     "mbi": 29,
+     "policy_number": 35,
+     "vin": 42,
+     "zip": 13
+    },
+    "candidate": {
+     "amount": 1,
+     "carrier": 6,
+     "deductible": 1,
+     "dob": 4,
+     "mbi": 32,
+     "policy_number": 41,
+     "vin": 50,
+     "zip": 11
+    },
+    "channels": [
+     "g711_snr10",
+     "g711_loss2"
+    ],
+    "n": {
+     "amount": 40,
+     "carrier": 60,
+     "deductible": 38,
+     "dob": 60,
+     "mbi": 46,
+     "policy_number": 66,
+     "vin": 58,
+     "zip": 60
+    }
+   },
+   "no_resample": {
+    "base": {
+     "amount": 0,
+     "carrier": 4,
+     "deductible": 0,
+     "dob": 6,
+     "mbi": 29,
+     "policy_number": 35,
+     "vin": 42,
+     "zip": 13
+    },
+    "candidate": {
+     "amount": 38,
+     "carrier": 43,
+     "deductible": 23,
+     "dob": 43,
+     "mbi": 46,
+     "policy_number": 62,
+     "vin": 58,
+     "zip": 47
+    },
+    "channels": [
+     "g711_snr10",
+     "g711_loss2"
+    ],
+    "n": {
+     "amount": 40,
+     "carrier": 60,
+     "deductible": 38,
+     "dob": 60,
+     "mbi": 46,
+     "policy_number": 66,
+     "vin": 58,
+     "zip": 60
+    }
+   },
+   "no_vocab_prompt": {
+    "base": {
+     "amount": 0,
+     "carrier": 4,
+     "deductible": 0,
+     "dob": 6,
+     "mbi": 29,
+     "policy_number": 35,
+     "vin": 42,
+     "zip": 13
+    },
+    "candidate": {
+     "amount": 1,
+     "carrier": 10,
+     "deductible": 0,
+     "dob": 2,
+     "mbi": 30,
+     "policy_number": 30,
+     "vin": 44,
+     "zip": 8
+    },
+    "channels": [
+     "g711_snr10",
+     "g711_loss2"
+    ],
+    "n": {
+     "amount": 40,
+     "carrier": 60,
+     "deductible": 38,
+     "dob": 60,
+     "mbi": 46,
+     "policy_number": 66,
+     "vin": 58,
+     "zip": 60
+    }
+   },
+   "numbers_as_words": {
+    "base": {
+     "amount": 0,
+     "carrier": 4,
+     "deductible": 0,
+     "dob": 6,
+     "mbi": 29,
+     "policy_number": 35,
+     "vin": 42,
+     "zip": 13
+    },
+    "candidate": {
+     "amount": 0,
+     "carrier": 4,
+     "deductible": 0,
+     "dob": 6,
+     "mbi": 29,
+     "policy_number": 35,
+     "vin": 42,
+     "zip": 13
+    },
+    "channels": [
+     "g711_snr10",
+     "g711_loss2"
+    ],
+    "n": {
+     "amount": 40,
+     "carrier": 60,
+     "deductible": 38,
+     "dob": 60,
+     "mbi": 46,
+     "policy_number": 66,
+     "vin": 58,
+     "zip": 60
+    }
+   },
+   "repeated_digit_collapse": {
+    "base": {
+     "amount": 0,
+     "carrier": 4,
+     "deductible": 0,
+     "dob": 6,
+     "mbi": 29,
+     "policy_number": 35,
+     "vin": 42,
+     "zip": 13
+    },
+    "candidate": {
+     "amount": 0,
+     "carrier": 4,
+     "deductible": 0,
+     "dob": 8,
+     "mbi": 33,
+     "policy_number": 57,
+     "vin": 49,
+     "zip": 19
+    },
+    "channels": [
+     "g711_snr10",
+     "g711_loss2"
+    ],
+    "n": {
+     "amount": 40,
+     "carrier": 60,
+     "deductible": 38,
+     "dob": 60,
+     "mbi": 46,
+     "policy_number": 66,
+     "vin": 58,
+     "zip": 60
+    }
+   },
+   "vad_end_timeout_short": {
+    "base": {
+     "amount": 0,
+     "carrier": 4,
+     "deductible": 0,
+     "dob": 6,
+     "mbi": 29,
+     "policy_number": 35,
+     "vin": 42,
+     "zip": 13
+    },
+    "candidate": {
+     "amount": 18,
+     "carrier": 26,
+     "deductible": 19,
+     "dob": 28,
+     "mbi": 35,
+     "policy_number": 50,
+     "vin": 49,
+     "zip": 24
+    },
+    "channels": [
+     "g711_snr10",
+     "g711_loss2"
+    ],
+    "n": {
+     "amount": 40,
+     "carrier": 60,
+     "deductible": 38,
+     "dob": 60,
+     "mbi": 46,
+     "policy_number": 66,
+     "vin": 58,
+     "zip": 60
+    }
+   },
+   "vad_onset_clip": {
+    "base": {
+     "amount": 0,
+     "carrier": 4,
+     "deductible": 0,
+     "dob": 6,
+     "mbi": 29,
+     "policy_number": 35,
+     "vin": 42,
+     "zip": 13
+    },
+    "candidate": {
+     "amount": 24,
+     "carrier": 25,
+     "deductible": 8,
+     "dob": 30,
+     "mbi": 46,
+     "policy_number": 66,
+     "vin": 58,
+     "zip": 25
+    },
+    "channels": [
+     "g711_snr10",
+     "g711_loss2"
+    ],
+    "n": {
+     "amount": 40,
+     "carrier": 60,
+     "deductible": 38,
+     "dob": 60,
+     "mbi": 46,
+     "policy_number": 66,
+     "vin": 58,
+     "zip": 60
+    }
+   },
+   "vocab_prompt_extended": {
+    "base": {
+     "amount": 0,
+     "carrier": 4,
+     "deductible": 0,
+     "dob": 6,
+     "mbi": 29,
+     "policy_number": 35,
+     "vin": 42,
+     "zip": 13
+    },
+    "candidate": {
+     "amount": 1,
+     "carrier": 1,
+     "deductible": 0,
+     "dob": 3,
+     "mbi": 30,
+     "policy_number": 36,
+     "vin": 43,
+     "zip": 13
+    },
+    "channels": [
+     "g711_snr10",
+     "g711_loss2"
+    ],
+    "n": {
+     "amount": 40,
+     "carrier": 60,
+     "deductible": 38,
+     "dob": 60,
+     "mbi": 46,
+     "policy_number": 66,
+     "vin": 58,
+     "zip": 60
+    }
+   },
+   "zip_int_cast": {
+    "base": {
+     "amount": 0,
+     "carrier": 4,
+     "deductible": 0,
+     "dob": 6,
+     "mbi": 29,
+     "policy_number": 35,
+     "vin": 42,
+     "zip": 13
+    },
+    "candidate": {
+     "amount": 0,
+     "carrier": 4,
+     "deductible": 0,
+     "dob": 8,
+     "mbi": 29,
+     "policy_number": 35,
+     "vin": 42,
+     "zip": 41
+    },
+    "channels": [
+     "g711_snr10",
+     "g711_loss2"
+    ],
+    "n": {
+     "amount": 40,
+     "carrier": 60,
+     "deductible": 38,
+     "dob": 60,
+     "mbi": 46,
+     "policy_number": 66,
+     "vin": 58,
+     "zip": 60
+    }
+   }
+  },
+  "test_reruns": {
+   "test-10": 129,
+   "test-6": 123,
+   "test-7": 125,
+   "test-8": 129,
+   "test-9": 125
+  }
+ },
+ "slot_types_scored": [
+  "vin",
+  "mbi",
+  "policy_number",
+  "zip",
+  "dob",
+  "deductible",
+  "amount",
+  "carrier"
+ ],
+ "stt_model": "base.en",
+ "sweep": {
+  "base.en": {
+   "clean16k": {
+    "amount": {
+     "correct": 20,
+     "detectable": 0,
+     "errors": 0,
+     "missing": 0,
+     "n": 20,
+     "silent": 0
+    },
+    "carrier": {
+     "correct": 28,
+     "detectable": 0,
+     "errors": 2,
+     "missing": 2,
+     "n": 30,
+     "silent": 0
+    },
+    "deductible": {
+     "correct": 19,
+     "detectable": 0,
+     "errors": 0,
+     "missing": 0,
+     "n": 19,
+     "silent": 0
+    },
+    "dob": {
+     "correct": 28,
+     "detectable": 0,
+     "errors": 2,
+     "missing": 2,
+     "n": 30,
+     "silent": 0
+    },
+    "mbi": {
+     "correct": 11,
+     "detectable": 9,
+     "errors": 12,
+     "missing": 3,
+     "n": 23,
+     "silent": 0
+    },
+    "policy_number": {
+     "correct": 16,
+     "detectable": 17,
+     "errors": 17,
+     "missing": 0,
+     "n": 33,
+     "silent": 0
+    },
+    "vin": {
+     "correct": 12,
+     "detectable": 9,
+     "errors": 17,
+     "missing": 7,
+     "n": 29,
+     "silent": 1
+    },
+    "zip": {
+     "correct": 25,
+     "detectable": 5,
+     "errors": 5,
+     "missing": 0,
+     "n": 30,
+     "silent": 0
+    }
+   },
+   "g711": {
+    "amount": {
+     "correct": 20,
+     "detectable": 0,
+     "errors": 0,
+     "missing": 0,
+     "n": 20,
+     "silent": 0
+    },
+    "carrier": {
+     "correct": 30,
+     "detectable": 0,
+     "errors": 0,
+     "missing": 0,
+     "n": 30,
+     "silent": 0
+    },
+    "deductible": {
+     "correct": 19,
+     "detectable": 0,
+     "errors": 0,
+     "missing": 0,
+     "n": 19,
+     "silent": 0
+    },
+    "dob": {
+     "correct": 29,
+     "detectable": 0,
+     "errors": 1,
+     "missing": 1,
+     "n": 30,
+     "silent": 0
+    },
+    "mbi": {
+     "correct": 10,
+     "detectable": 10,
+     "errors": 13,
+     "missing": 3,
+     "n": 23,
+     "silent": 0
+    },
+    "policy_number": {
+     "correct": 15,
+     "detectable": 18,
+     "errors": 18,
+     "missing": 0,
+     "n": 33,
+     "silent": 0
+    },
+    "vin": {
+     "correct": 13,
+     "detectable": 10,
+     "errors": 16,
+     "missing": 5,
+     "n": 29,
+     "silent": 1
+    },
+    "zip": {
+     "correct": 25,
+     "detectable": 5,
+     "errors": 5,
+     "missing": 0,
+     "n": 30,
+     "silent": 0
+    }
+   },
+   "g711_loss2": {
+    "amount": {
+     "correct": 20,
+     "detectable": 0,
+     "errors": 0,
+     "missing": 0,
+     "n": 20,
+     "silent": 0
+    },
+    "carrier": {
+     "correct": 30,
+     "detectable": 0,
+     "errors": 0,
+     "missing": 0,
+     "n": 30,
+     "silent": 0
+    },
+    "deductible": {
+     "correct": 19,
+     "detectable": 0,
+     "errors": 0,
+     "missing": 0,
+     "n": 19,
+     "silent": 0
+    },
+    "dob": {
+     "correct": 28,
+     "detectable": 0,
+     "errors": 2,
+     "missing": 2,
+     "n": 30,
+     "silent": 0
+    },
+    "mbi": {
+     "correct": 12,
+     "detectable": 8,
+     "errors": 11,
+     "missing": 3,
+     "n": 23,
+     "silent": 0
+    },
+    "policy_number": {
+     "correct": 18,
+     "detectable": 15,
+     "errors": 15,
+     "missing": 0,
+     "n": 33,
+     "silent": 0
+    },
+    "vin": {
+     "correct": 13,
+     "detectable": 9,
+     "errors": 16,
+     "missing": 6,
+     "n": 29,
+     "silent": 1
+    },
+    "zip": {
+     "correct": 25,
+     "detectable": 5,
+     "errors": 5,
+     "missing": 0,
+     "n": 30,
+     "silent": 0
+    }
+   },
+   "g711_snr10": {
+    "amount": {
+     "correct": 20,
+     "detectable": 0,
+     "errors": 0,
+     "missing": 0,
+     "n": 20,
+     "silent": 0
+    },
+    "carrier": {
+     "correct": 26,
+     "detectable": 0,
+     "errors": 4,
+     "missing": 3,
+     "n": 30,
+     "silent": 1
+    },
+    "deductible": {
+     "correct": 19,
+     "detectable": 0,
+     "errors": 0,
+     "missing": 0,
+     "n": 19,
+     "silent": 0
+    },
+    "dob": {
+     "correct": 26,
+     "detectable": 0,
+     "errors": 4,
+     "missing": 4,
+     "n": 30,
+     "silent": 0
+    },
+    "mbi": {
+     "correct": 5,
+     "detectable": 14,
+     "errors": 18,
+     "missing": 2,
+     "n": 23,
+     "silent": 2
+    },
+    "policy_number": {
+     "correct": 13,
+     "detectable": 18,
+     "errors": 20,
+     "missing": 2,
+     "n": 33,
+     "silent": 0
+    },
+    "vin": {
+     "correct": 3,
+     "detectable": 14,
+     "errors": 26,
+     "missing": 12,
+     "n": 29,
+     "silent": 0
+    },
+    "zip": {
+     "correct": 22,
+     "detectable": 6,
+     "errors": 8,
+     "missing": 2,
+     "n": 30,
+     "silent": 0
+    }
+   }
+  },
+  "small.en": {
+   "g711": {
+    "amount": {
+     "correct": 19,
+     "detectable": 0,
+     "errors": 1,
+     "missing": 1,
+     "n": 20,
+     "silent": 0
+    },
+    "carrier": {
+     "correct": 28,
+     "detectable": 0,
+     "errors": 2,
+     "missing": 1,
+     "n": 30,
+     "silent": 1
+    },
+    "deductible": {
+     "correct": 19,
+     "detectable": 0,
+     "errors": 0,
+     "missing": 0,
+     "n": 19,
+     "silent": 0
+    },
+    "dob": {
+     "correct": 29,
+     "detectable": 0,
+     "errors": 1,
+     "missing": 1,
+     "n": 30,
+     "silent": 0
+    },
+    "mbi": {
+     "correct": 14,
+     "detectable": 7,
+     "errors": 9,
+     "missing": 2,
+     "n": 23,
+     "silent": 0
+    },
+    "policy_number": {
+     "correct": 28,
+     "detectable": 3,
+     "errors": 5,
+     "missing": 2,
+     "n": 33,
+     "silent": 0
+    },
+    "vin": {
+     "correct": 21,
+     "detectable": 2,
+     "errors": 8,
+     "missing": 5,
+     "n": 29,
+     "silent": 1
+    },
+    "zip": {
+     "correct": 30,
+     "detectable": 0,
+     "errors": 0,
+     "missing": 0,
+     "n": 30,
+     "silent": 0
+    }
+   },
+   "g711_snr10": {
+    "amount": {
+     "correct": 20,
+     "detectable": 0,
+     "errors": 0,
+     "missing": 0,
+     "n": 20,
+     "silent": 0
+    },
+    "carrier": {
+     "correct": 28,
+     "detectable": 0,
+     "errors": 2,
+     "missing": 0,
+     "n": 30,
+     "silent": 2
+    },
+    "deductible": {
+     "correct": 19,
+     "detectable": 0,
+     "errors": 0,
+     "missing": 0,
+     "n": 19,
+     "silent": 0
+    },
+    "dob": {
+     "correct": 28,
+     "detectable": 0,
+     "errors": 2,
+     "missing": 2,
+     "n": 30,
+     "silent": 0
+    },
+    "mbi": {
+     "correct": 9,
+     "detectable": 10,
+     "errors": 14,
+     "missing": 4,
+     "n": 23,
+     "silent": 0
+    },
+    "policy_number": {
+     "correct": 20,
+     "detectable": 10,
+     "errors": 13,
+     "missing": 1,
+     "n": 33,
+     "silent": 2
+    },
+    "vin": {
+     "correct": 8,
+     "detectable": 15,
+     "errors": 21,
+     "missing": 6,
+     "n": 29,
+     "silent": 0
+    },
+    "zip": {
+     "correct": 29,
+     "detectable": 1,
+     "errors": 1,
+     "missing": 0,
+     "n": 30,
+     "silent": 0
+    }
+   }
+  },
+  "tiny.en": {
+   "g711": {
+    "amount": {
+     "correct": 19,
+     "detectable": 0,
+     "errors": 1,
+     "missing": 0,
+     "n": 20,
+     "silent": 1
+    },
+    "carrier": {
+     "correct": 25,
+     "detectable": 0,
+     "errors": 5,
+     "missing": 3,
+     "n": 30,
+     "silent": 2
+    },
+    "deductible": {
+     "correct": 18,
+     "detectable": 1,
+     "errors": 1,
+     "missing": 0,
+     "n": 19,
+     "silent": 0
+    },
+    "dob": {
+     "correct": 28,
+     "detectable": 0,
+     "errors": 2,
+     "missing": 2,
+     "n": 30,
+     "silent": 0
+    },
+    "mbi": {
+     "correct": 11,
+     "detectable": 9,
+     "errors": 12,
+     "missing": 3,
+     "n": 23,
+     "silent": 0
+    },
+    "policy_number": {
+     "correct": 21,
+     "detectable": 11,
+     "errors": 12,
+     "missing": 1,
+     "n": 33,
+     "silent": 0
+    },
+    "vin": {
+     "correct": 11,
+     "detectable": 10,
+     "errors": 18,
+     "missing": 6,
+     "n": 29,
+     "silent": 2
+    },
+    "zip": {
+     "correct": 25,
+     "detectable": 3,
+     "errors": 5,
+     "missing": 1,
+     "n": 30,
+     "silent": 1
+    }
+   },
+   "g711_snr10": {
+    "amount": {
+     "correct": 19,
+     "detectable": 0,
+     "errors": 1,
+     "missing": 1,
+     "n": 20,
+     "silent": 0
+    },
+    "carrier": {
+     "correct": 20,
+     "detectable": 0,
+     "errors": 10,
+     "missing": 6,
+     "n": 30,
+     "silent": 4
+    },
+    "deductible": {
+     "correct": 19,
+     "detectable": 0,
+     "errors": 0,
+     "missing": 0,
+     "n": 19,
+     "silent": 0
+    },
+    "dob": {
+     "correct": 29,
+     "detectable": 0,
+     "errors": 1,
+     "missing": 1,
+     "n": 30,
+     "silent": 0
+    },
+    "mbi": {
+     "correct": 1,
+     "detectable": 16,
+     "errors": 22,
+     "missing": 5,
+     "n": 23,
+     "silent": 1
+    },
+    "policy_number": {
+     "correct": 11,
+     "detectable": 18,
+     "errors": 22,
+     "missing": 2,
+     "n": 33,
+     "silent": 2
+    },
+    "vin": {
+     "correct": 0,
+     "detectable": 19,
+     "errors": 29,
+     "missing": 9,
+     "n": 29,
+     "silent": 1
+    },
+    "zip": {
+     "correct": 19,
+     "detectable": 10,
+     "errors": 11,
+     "missing": 0,
+     "n": 30,
+     "silent": 1
+    }
+   }
+  }
+ },
+ "sweep_joined": {
+  "base.en": {
+   "clean16k": {
+    "mbi": {
+     "joined": 9,
+     "joined_correct": 6,
+     "kinds": {
+      "comma": 1,
+      "hyphen": 6,
+      "space": 2
+     },
+     "n": 23
+    },
+    "policy_number": {
+     "joined": 31,
+     "joined_correct": 15,
+     "kinds": {
+      "comma": 21,
+      "decimal": 2,
+      "hyphen": 9,
+      "repeat": 4,
+      "space": 4
+     },
+     "n": 33
+    },
+    "vin": {
+     "joined": 9,
+     "joined_correct": 6,
+     "kinds": {
+      "comma": 5,
+      "decimal": 1,
+      "hyphen": 7
+     },
+     "n": 29
+    },
+    "zip": {
+     "joined": 5,
+     "joined_correct": 2,
+     "kinds": {
+      "hyphen": 4,
+      "repeat": 1
+     },
+     "n": 30
+    }
+   },
+   "g711": {
+    "mbi": {
+     "joined": 9,
+     "joined_correct": 6,
+     "kinds": {
+      "comma": 1,
+      "decimal": 2,
+      "hyphen": 5,
+      "space": 1
+     },
+     "n": 23
+    },
+    "policy_number": {
+     "joined": 30,
+     "joined_correct": 14,
+     "kinds": {
+      "comma": 21,
+      "decimal": 1,
+      "hyphen": 6,
+      "repeat": 3,
+      "space": 4
+     },
+     "n": 33
+    },
+    "vin": {
+     "joined": 9,
+     "joined_correct": 7,
+     "kinds": {
+      "comma": 5,
+      "decimal": 1,
+      "hyphen": 8,
+      "repeat": 1,
+      "space": 1
+     },
+     "n": 29
+    },
+    "zip": {
+     "joined": 5,
+     "joined_correct": 2,
+     "kinds": {
+      "decimal": 1,
+      "hyphen": 4,
+      "repeat": 1
+     },
+     "n": 30
+    }
+   },
+   "g711_loss2": {
+    "mbi": {
+     "joined": 9,
+     "joined_correct": 7,
+     "kinds": {
+      "comma": 1,
+      "hyphen": 6,
+      "space": 2
+     },
+     "n": 23
+    },
+    "policy_number": {
+     "joined": 29,
+     "joined_correct": 16,
+     "kinds": {
+      "comma": 22,
+      "decimal": 1,
+      "hyphen": 5,
+      "repeat": 3,
+      "space": 2
+     },
+     "n": 33
+    },
+    "vin": {
+     "joined": 10,
+     "joined_correct": 6,
+     "kinds": {
+      "comma": 5,
+      "decimal": 1,
+      "hyphen": 8,
+      "space": 1
+     },
+     "n": 29
+    },
+    "zip": {
+     "joined": 5,
+     "joined_correct": 2,
+     "kinds": {
+      "hyphen": 5,
+      "repeat": 1
+     },
+     "n": 30
+    }
+   },
+   "g711_snr10": {
+    "mbi": {
+     "joined": 8,
+     "joined_correct": 2,
+     "kinds": {
+      "comma": 2,
+      "decimal": 1,
+      "hyphen": 5,
+      "space": 1
+     },
+     "n": 23
+    },
+    "policy_number": {
+     "joined": 25,
+     "joined_correct": 10,
+     "kinds": {
+      "comma": 17,
+      "decimal": 1,
+      "hyphen": 8,
+      "repeat": 1,
+      "space": 3
+     },
+     "n": 33
+    },
+    "vin": {
+     "joined": 7,
+     "joined_correct": 2,
+     "kinds": {
+      "comma": 2,
+      "hyphen": 6,
+      "repeat": 1
+     },
+     "n": 29
+    },
+    "zip": {
+     "joined": 7,
+     "joined_correct": 5,
+     "kinds": {
+      "hyphen": 6,
+      "repeat": 1,
+      "space": 1
+     },
+     "n": 30
+    }
+   }
+  },
+  "small.en": {
+   "g711": {
+    "mbi": {
+     "joined": 9,
+     "joined_correct": 6,
+     "kinds": {
+      "hyphen": 8,
+      "space": 1
+     },
+     "n": 23
+    },
+    "policy_number": {
+     "joined": 24,
+     "joined_correct": 22,
+     "kinds": {
+      "comma": 10,
+      "hyphen": 11,
+      "space": 4
+     },
+     "n": 33
+    },
+    "vin": {
+     "joined": 8,
+     "joined_correct": 8,
+     "kinds": {
+      "comma": 3,
+      "hyphen": 4,
+      "repeat": 1,
+      "space": 2
+     },
+     "n": 29
+    },
+    "zip": {
+     "joined": 4,
+     "joined_correct": 4,
+     "kinds": {
+      "hyphen": 2,
+      "repeat": 2,
+      "space": 1
+     },
+     "n": 30
+    }
+   },
+   "g711_snr10": {
+    "mbi": {
+     "joined": 3,
+     "joined_correct": 1,
+     "kinds": {
+      "hyphen": 3
+     },
+     "n": 23
+    },
+    "policy_number": {
+     "joined": 26,
+     "joined_correct": 16,
+     "kinds": {
+      "comma": 9,
+      "decimal": 1,
+      "hyphen": 14,
+      "repeat": 1,
+      "space": 4
+     },
+     "n": 33
+    },
+    "vin": {
+     "joined": 7,
+     "joined_correct": 4,
+     "kinds": {
+      "comma": 3,
+      "decimal": 1,
+      "hyphen": 4
+     },
+     "n": 29
+    },
+    "zip": {
+     "joined": 4,
+     "joined_correct": 4,
+     "kinds": {
+      "hyphen": 3,
+      "repeat": 1
+     },
+     "n": 30
+    }
+   }
+  },
+  "tiny.en": {
+   "g711": {
+    "mbi": {
+     "joined": 9,
+     "joined_correct": 6,
+     "kinds": {
+      "comma": 1,
+      "hyphen": 6,
+      "repeat": 1,
+      "space": 1
+     },
+     "n": 23
+    },
+    "policy_number": {
+     "joined": 30,
+     "joined_correct": 21,
+     "kinds": {
+      "comma": 10,
+      "decimal": 2,
+      "hyphen": 10,
+      "repeat": 12,
+      "space": 16
+     },
+     "n": 33
+    },
+    "vin": {
+     "joined": 18,
+     "joined_correct": 9,
+     "kinds": {
+      "comma": 7,
+      "hyphen": 14,
+      "repeat": 3,
+      "space": 5
+     },
+     "n": 29
+    },
+    "zip": {
+     "joined": 8,
+     "joined_correct": 7,
+     "kinds": {
+      "hyphen": 7,
+      "repeat": 2,
+      "space": 1
+     },
+     "n": 30
+    }
+   },
+   "g711_snr10": {
+    "mbi": {
+     "joined": 3,
+     "joined_correct": 1,
+     "kinds": {
+      "hyphen": 3
+     },
+     "n": 23
+    },
+    "policy_number": {
+     "joined": 26,
+     "joined_correct": 10,
+     "kinds": {
+      "comma": 15,
+      "decimal": 2,
+      "hyphen": 5,
+      "repeat": 9,
+      "space": 7
+     },
+     "n": 33
+    },
+    "vin": {
+     "joined": 16,
+     "joined_correct": 0,
+     "kinds": {
+      "comma": 6,
+      "decimal": 1,
+      "hyphen": 11,
+      "repeat": 2,
+      "space": 5
+     },
+     "n": 29
+    },
+    "zip": {
+     "joined": 11,
+     "joined_correct": 8,
+     "kinds": {
+      "comma": 1,
+      "decimal": 2,
+      "hyphen": 6,
+      "repeat": 2,
+      "space": 1
+     },
+     "n": 30
+    }
+   }
+  }
+ },
+ "sweep_sample": {
+  "base.en": {
+   "channels": [
+    "clean16k",
+    "g711",
+    "g711_snr10",
+    "g711_loss2"
+   ],
+   "split": "heldout"
+  },
+  "small.en": {
+   "channels": [
+    "g711",
+    "g711_snr10"
+   ],
+   "split": "heldout"
+  },
+  "tiny.en": {
+   "channels": [
+    "g711",
+    "g711_snr10"
+   ],
+   "split": "heldout"
+  }
+ },
+ "threshold_rule": {
+  "alpha": 0.05,
+  "m": {
+   "cer": 1,
+   "entity": 2,
+   "policyear": 9,
+   "wer": 1
+  },
+  "room": "either run",
+  "rule": "sign-flip-tarone",
+  "unit": "utterance"
+ },
+ "timing": {
+  "budget_h": {
+   "base.en": 1.641,
+   "render": 0.33,
+   "small.en": 0.181,
+   "tiny.en": 0.053,
+   "total": 2.205
+  },
+  "clips": {
+   "base.en": 100,
+   "small.en": 100,
+   "tiny.en": 100
+  },
+  "elapsed_s": 3254.3,
+  "render_s": 809.1,
+  "render_s_per_clip": 5.932,
+  "runs": {
+   "base": {
+    "elapsed_s": 186.441,
+    "stt_decodes": 400
+   },
+   "beam_narrow": {
+    "elapsed_s": 89.035,
+    "stt_decodes": 200
+   },
+   "discourse_filter": {
+    "elapsed_s": 0.003,
+    "stt_decodes": 0
+   },
+   "lowpass_2500": {
+    "elapsed_s": 109.862,
+    "stt_decodes": 200
+   },
+   "no_resample": {
+    "elapsed_s": 134.197,
+    "stt_decodes": 200
+   },
+   "no_vocab_prompt": {
+    "elapsed_s": 105.492,
+    "stt_decodes": 200
+   },
+   "numbers_as_words": {
+    "elapsed_s": 0.007,
+    "stt_decodes": 0
+   },
+   "repeated_digit_collapse": {
+    "elapsed_s": 0.012,
+    "stt_decodes": 0
+   },
+   "rerun-1": {
+    "elapsed_s": 98.929,
+    "stt_decodes": 200
+   },
+   "rerun-2": {
+    "elapsed_s": 100.168,
+    "stt_decodes": 200
+   },
+   "rerun-3": {
+    "elapsed_s": 97.351,
+    "stt_decodes": 200
+   },
+   "rerun-4": {
+    "elapsed_s": 110.166,
+    "stt_decodes": 200
+   },
+   "rerun-5": {
+    "elapsed_s": 117.18,
+    "stt_decodes": 200
+   },
+   "sweep-base.en": {
+    "elapsed_s": 96.965,
+    "stt_decodes": 200
+   },
+   "sweep-small.en": {
+    "elapsed_s": 258.796,
+    "stt_decodes": 200
+   },
+   "sweep-tiny.en": {
+    "elapsed_s": 59.725,
+    "stt_decodes": 200
+   },
+   "test-10": {
+    "elapsed_s": 106.763,
+    "stt_decodes": 200
+   },
+   "test-6": {
+    "elapsed_s": 103.731,
+    "stt_decodes": 200
+   },
+   "test-7": {
+    "elapsed_s": 104.288,
+    "stt_decodes": 200
+   },
+   "test-8": {
+    "elapsed_s": 103.646,
+    "stt_decodes": 200
+   },
+   "test-9": {
+    "elapsed_s": 103.703,
+    "stt_decodes": 200
+   },
+   "vad_end_timeout_short": {
+    "elapsed_s": 83.358,
+    "stt_decodes": 200
+   },
+   "vad_onset_clip": {
+    "elapsed_s": 117.334,
+    "stt_decodes": 200
+   },
+   "vocab_prompt_extended": {
+    "elapsed_s": 107.257,
+    "stt_decodes": 200
+   },
+   "zip_int_cast": {
+    "elapsed_s": 0.003,
+    "stt_decodes": 0
+   }
+  },
+  "s_per_clip": {
+   "base.en": 1.4765,
+   "small.en": 3.2657,
+   "tiny.en": 0.9487
+  },
+  "stt_decodes": 4400,
+  "timing_file": "measure/day1/timing.json"
+ },
+ "utts": 200,
+ "vad_cut_check": {
+  "base_g711_snr10_slot_free_over_seeds": {
+   "dev": [
+    17,
+    21
+   ],
+   "heldout": [
+    21,
+    24
+   ],
+   "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ]
+  },
+  "cuts": {
+   "base": {
+    "clean16k": {
+     "dev": {
+      "slot_free_only": 0,
+      "slot_segments_lost": 0,
+      "slots_lost": 0,
+      "uncut": 100
+     },
+     "heldout": {
+      "slot_free_only": 0,
+      "slot_segments_lost": 0,
+      "slots_lost": 0,
+      "uncut": 100
+     }
+    },
+    "g711": {
+     "dev": {
+      "slot_free_only": 0,
+      "slot_segments_lost": 0,
+      "slots_lost": 0,
+      "uncut": 100
+     },
+     "heldout": {
+      "slot_free_only": 0,
+      "slot_segments_lost": 0,
+      "slots_lost": 0,
+      "uncut": 100
+     }
+    },
+    "g711_loss2": {
+     "dev": {
+      "slot_free_only": 0,
+      "slot_segments_lost": 0,
+      "slots_lost": 0,
+      "uncut": 100
+     },
+     "heldout": {
+      "slot_free_only": 0,
+      "slot_segments_lost": 0,
+      "slots_lost": 0,
+      "uncut": 100
+     }
+    },
+    "g711_snr10": {
+     "dev": {
+      "slot_free_only": 18,
+      "slot_segments_lost": 0,
+      "slots_lost": 0,
+      "uncut": 82
+     },
+     "heldout": {
+      "slot_free_only": 24,
+      "slot_segments_lost": 0,
+      "slots_lost": 0,
+      "uncut": 76
+     }
+    }
+   },
+   "vad_end_timeout_short": {
+    "clean16k": {
+     "dev": {
+      "slot_free_only": 100,
+      "slot_segments_lost": 0,
+      "slots_lost": 0,
+      "uncut": 0
+     },
+     "heldout": {
+      "slot_free_only": 100,
+      "slot_segments_lost": 0,
+      "slots_lost": 0,
+      "uncut": 0
+     }
+    },
+    "g711": {
+     "dev": {
+      "slot_free_only": 100,
+      "slot_segments_lost": 0,
+      "slots_lost": 0,
+      "uncut": 0
+     },
+     "heldout": {
+      "slot_free_only": 100,
+      "slot_segments_lost": 0,
+      "slots_lost": 0,
+      "uncut": 0
+     }
+    },
+    "g711_loss2": {
+     "dev": {
+      "slot_free_only": 100,
+      "slot_segments_lost": 0,
+      "slots_lost": 0,
+      "uncut": 0
+     },
+     "heldout": {
+      "slot_free_only": 100,
+      "slot_segments_lost": 0,
+      "slots_lost": 0,
+      "uncut": 0
+     }
+    },
+    "g711_snr10": {
+     "dev": {
+      "slot_free_only": 5,
+      "slot_segments_lost": 323,
+      "slots_lost": 95,
+      "uncut": 0
+     },
+     "heldout": {
+      "slot_free_only": 7,
+      "slot_segments_lost": 315,
+      "slots_lost": 93,
+      "uncut": 0
+     }
+    }
+   }
+  },
+  "seed": 0,
+  "timeout_ms": {
+   "base": 1200,
+   "vad_end_timeout_short": 600
+  }
+ },
+ "zip_prefix_status": "typed from memory, unverified: not checked against the USPS prefix list; check it and record the file or URL here before any ZIP silent-error number is quoted"
+}

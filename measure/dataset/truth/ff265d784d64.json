@@ -1,0 +1,37 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 265,
+   "text": "um, yeah"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 880,
+   "text": "I can pay two thousand nine hundred four dollars and eighty three cents today"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "and then the rest next week if that's okay"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    19,
+    80
+   ],
+   "span_written": [
+    19,
+    28
+   ],
+   "type": "amount",
+   "value": "2904.83"
+  }
+ ],
+ "template_id": "billing_payment-03",
+ "text": "um, yeah I can pay two thousand nine hundred four dollars and eighty three cents today and then the rest next week if that's okay",
+ "utt_id": "ff265d784d64",
+ "written": "Um, yeah I can pay $2,904.83 today and then the rest next week if that's okay."
+}

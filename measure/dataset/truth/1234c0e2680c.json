@@ -1,0 +1,69 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 268,
+   "text": "yep"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 278,
+   "text": "the vehicle identification number is kilo mike hotel hotel bravo golf"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 422,
+   "text": "charlie oh eight juliet november"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 378,
+   "text": "five two two eight oh oh"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 268,
+   "text": "um, and I'd like"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 818,
+   "text": "the deductible at one thousand five hundred dollars"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "if it doesn't make the premium crazy"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    41,
+    131
+   ],
+   "span_written": [
+    41,
+    58
+   ],
+   "type": "vin",
+   "value": "KMHHBGC08JN522800"
+  },
+  {
+   "span_spoken": [
+    167,
+    200
+   ],
+   "span_written": [
+    94,
+    100
+   ],
+   "type": "deductible",
+   "value": "1500"
+  }
+ ],
+ "template_id": "quote_intake-11",
+ "text": "yep the vehicle identification number is kilo mike hotel hotel bravo golf charlie oh eight juliet november five two two eight oh oh um, and I'd like the deductible at one thousand five hundred dollars if it doesn't make the premium crazy",
+ "utt_id": "1234c0e2680c",
+ "written": "Yep the vehicle identification number is KMHHBGC08JN522800 um, and I'd like the deductible at $1,500 if it doesn't make the premium crazy."
+}

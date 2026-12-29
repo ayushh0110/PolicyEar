@@ -1,0 +1,74 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 445,
+   "text": "yep"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 353,
+   "text": "the vehicle identification number is two T one W"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 329,
+   "text": "four V V one"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 254,
+   "text": "oh V H six"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 289,
+   "text": "three four double two seven"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 297,
+   "text": "um, and I'd like"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 735,
+   "text": "the deductible at one thousand five hundred dollars"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "if it doesn't make the premium crazy"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    41,
+    104
+   ],
+   "span_written": [
+    41,
+    58
+   ],
+   "type": "vin",
+   "value": "2T1W4VV10VH634227"
+  },
+  {
+   "span_spoken": [
+    140,
+    173
+   ],
+   "span_written": [
+    94,
+    100
+   ],
+   "type": "deductible",
+   "value": "1500"
+  }
+ ],
+ "template_id": "quote_intake-11",
+ "text": "yep the vehicle identification number is two T one W four V V one oh V H six three four double two seven um, and I'd like the deductible at one thousand five hundred dollars if it doesn't make the premium crazy",
+ "utt_id": "a52e71f369b4",
+ "written": "Yep the vehicle identification number is 2T1W4VV10VH634227 um, and I'd like the deductible at $1,500 if it doesn't make the premium crazy."
+}

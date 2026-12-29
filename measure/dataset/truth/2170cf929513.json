@@ -1,0 +1,79 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 349,
+   "text": "yeah, um, okay"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 431,
+   "text": "my policy number is alpha victor"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 359,
+   "text": "seven six seven"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 352,
+   "text": "charlie four one five two"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 338,
+   "text": "and the new car, the VIN should be"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 282,
+   "text": "whiskey bravo alpha"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 417,
+   "text": "juliet juliet whiskey papa november one"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 786,
+   "text": "foxtrot kilo six triple two eight three"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "let me know when it's added"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    35,
+    89
+   ],
+   "span_written": [
+    35,
+    45
+   ],
+   "type": "policy_number",
+   "value": "AV767C4152"
+  },
+  {
+   "span_spoken": [
+    125,
+    224
+   ],
+   "span_written": [
+    81,
+    98
+   ],
+   "type": "vin",
+   "value": "WBAJJWPN1FK622283"
+  }
+ ],
+ "template_id": "policy_change-14",
+ "text": "yeah, um, okay my policy number is alpha victor seven six seven charlie four one five two and the new car, the VIN should be whiskey bravo alpha juliet juliet whiskey papa november one foxtrot kilo six triple two eight three let me know when it's added",
+ "utt_id": "2170cf929513",
+ "written": "Yeah, um, okay my policy number is AV767C4152 and the new car, the VIN should be WBAJJWPN1FK622283 let me know when it's added."
+}

@@ -1,0 +1,20 @@
+{
+ "status": "typed from memory, unverified: not checked against the USPS prefix list; check it and record the file or URL here before any ZIP silent-error number is quoted",
+ "source": "USPS three-digit ZIP Code prefix assignments (the prefix list USPS publishes with its sectional center facility directory, as summarised in Wikipedia's 'List of ZIP Code prefixes'). Typed from memory on 2026-12-25 without network access and not re-checked against the USPS file; only ranges believed to be assigned to the state are listed, so some assigned prefixes are missing and no state outside this list is used.",
+ "states": {
+  "MA": [[10, 27], [55, 55]],
+  "RI": [[28, 29]],
+  "NH": [[30, 38]],
+  "ME": [[39, 49]],
+  "VT": [[50, 54], [56, 59]],
+  "CT": [[60, 69]],
+  "NJ": [[70, 89]],
+  "PR": [[6, 7], [9, 9]],
+  "NY": [[100, 149]],
+  "PA": [[150, 196]],
+  "OH": [[430, 458]],
+  "IL": [[600, 629]],
+  "CA": [[900, 908], [910, 928], [930, 961]],
+  "TX": [[750, 770], [772, 799]]
+ }
+}

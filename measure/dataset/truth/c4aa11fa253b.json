@@ -1,0 +1,69 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 251,
+   "text": "yeah, hi, um"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 268,
+   "text": "it's H P M"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 368,
+   "text": "three two two"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 254,
+   "text": "seven three seven six"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 346,
+   "text": "and, uh, I'd like to pay"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 848,
+   "text": "six hundred fifty dollars and eighty two cents"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "and can you tell me when the next bill is due"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    18,
+    59
+   ],
+   "span_written": [
+    18,
+    28
+   ],
+   "type": "policy_number",
+   "value": "HPM3227376"
+  },
+  {
+   "span_spoken": [
+    85,
+    131
+   ],
+   "span_written": [
+    54,
+    61
+   ],
+   "type": "amount",
+   "value": "650.82"
+  }
+ ],
+ "template_id": "billing_payment-15",
+ "text": "yeah, hi, um it's H P M three two two seven three seven six and, uh, I'd like to pay six hundred fifty dollars and eighty two cents and can you tell me when the next bill is due",
+ "utt_id": "c4aa11fa253b",
+ "written": "Yeah, hi, um it's HPM3227376 and, uh, I'd like to pay $650.82 and can you tell me when the next bill is due."
+}

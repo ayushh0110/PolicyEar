@@ -1,0 +1,69 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 278,
+   "text": "okay, um"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 328,
+   "text": "it should be A V"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 428,
+   "text": "five double eight"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 410,
+   "text": "F seven three oh eight"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 372,
+   "text": "and, I mean, I'd like to pay"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 825,
+   "text": "the amount of one thousand one hundred seventy six dollars and eighty five cents"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "and please don't cancel anything, I'm paying now"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    22,
+    66
+   ],
+   "span_written": [
+    22,
+    32
+   ],
+   "type": "policy_number",
+   "value": "AV588F7308"
+  },
+  {
+   "span_spoken": [
+    110,
+    176
+   ],
+   "span_written": [
+    76,
+    85
+   ],
+   "type": "amount",
+   "value": "1176.85"
+  }
+ ],
+ "template_id": "billing_payment-07",
+ "text": "okay, um it should be A V five double eight F seven three oh eight and, I mean, I'd like to pay the amount of one thousand one hundred seventy six dollars and eighty five cents and please don't cancel anything, I'm paying now",
+ "utt_id": "e17c15c87634",
+ "written": "Okay, um it should be AV588F7308 and, I mean, I'd like to pay the amount of $1,176.85 and please don't cancel anything, I'm paying now."
+}

@@ -1,0 +1,91 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 267,
+   "text": "uh, okay"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 266,
+   "text": "my Medicare number is one H D"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 414,
+   "text": "eight A G three"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 441,
+   "text": "Q U four eight"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 272,
+   "text": "and I was, um, born"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 314,
+   "text": "the thirteenth of September, forty one"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 289,
+   "text": "and the ZIP code, uh, it's"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 757,
+   "text": "one two zero one two"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "can you transfer me to the agent now"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    31,
+    69
+   ],
+   "span_written": [
+    31,
+    42
+   ],
+   "type": "mbi",
+   "value": "1HD8AG3QU48"
+  },
+  {
+   "span_spoken": [
+    90,
+    128
+   ],
+   "span_written": [
+    63,
+    89
+   ],
+   "type": "dob",
+   "value": "1941-09-13"
+  },
+  {
+   "span_spoken": [
+    156,
+    176
+   ],
+   "span_written": [
+    117,
+    122
+   ],
+   "type": "zip",
+   "value": "12012"
+  }
+ ],
+ "template_id": "medicare_intake-14",
+ "text": "uh, okay my Medicare number is one H D eight A G three Q U four eight and I was, um, born the thirteenth of September, forty one and the ZIP code, uh, it's one two zero one two can you transfer me to the agent now",
+ "utt_id": "3ddc65722716",
+ "written": "Uh, okay my Medicare number is 1HD8AG3QU48 and I was, um, born the 13th of September, '41 and the ZIP code, uh, it's 12012 can you transfer me to the agent now."
+}

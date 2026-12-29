@@ -1,0 +1,81 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 295,
+   "text": "sure"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 439,
+   "text": "my date of birth is December twenty eighth nineteen fifty seven"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 294,
+   "text": "uh, my current insurance is"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 379,
+   "text": "Brackenfield Assurance"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 296,
+   "text": "and, I mean, I'd keep the deductible the same, so"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 769,
+   "text": "one hundred dollars"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "if you can beat my rate that'd be great"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    25,
+    68
+   ],
+   "span_written": [
+    25,
+    42
+   ],
+   "type": "dob",
+   "value": "1957-12-28"
+  },
+  {
+   "span_spoken": [
+    97,
+    119
+   ],
+   "span_written": [
+    71,
+    93
+   ],
+   "type": "carrier",
+   "value": "Brackenfield Assurance"
+  },
+  {
+   "span_spoken": [
+    170,
+    189
+   ],
+   "span_written": [
+    144,
+    148
+   ],
+   "type": "deductible",
+   "value": "100"
+  }
+ ],
+ "template_id": "quote_intake-03",
+ "text": "sure my date of birth is December twenty eighth nineteen fifty seven uh, my current insurance is Brackenfield Assurance and, I mean, I'd keep the deductible the same, so one hundred dollars if you can beat my rate that'd be great",
+ "utt_id": "3b773443605b",
+ "written": "Sure my date of birth is December 28, 1957 uh, my current insurance is Brackenfield Assurance and, I mean, I'd keep the deductible the same, so $100 if you can beat my rate that'd be great."
+}

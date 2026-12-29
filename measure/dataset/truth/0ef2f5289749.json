@@ -1,0 +1,74 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 262,
+   "text": "alright, um"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 387,
+   "text": "I'm looking at my declarations page, and"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 405,
+   "text": "it says two zero two"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 358,
+   "text": "A as in apple four two five"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 348,
+   "text": "nine seven two"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 297,
+   "text": "and, uh, the new ZIP, we just moved, it's"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 810,
+   "text": "seven double six double five"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "do I need to send anything else"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    61,
+    116
+   ],
+   "span_written": [
+    61,
+    71
+   ],
+   "type": "policy_number",
+   "value": "202A425972"
+  },
+  {
+   "span_spoken": [
+    159,
+    187
+   ],
+   "span_written": [
+    114,
+    119
+   ],
+   "type": "zip",
+   "value": "76655"
+  }
+ ],
+ "template_id": "policy_change-12",
+ "text": "alright, um I'm looking at my declarations page, and it says two zero two A as in apple four two five nine seven two and, uh, the new ZIP, we just moved, it's seven double six double five do I need to send anything else",
+ "utt_id": "0ef2f5289749",
+ "written": "Alright, um I'm looking at my declarations page, and it says 202A425972 and, uh, the new ZIP, we just moved, it's 76655 do I need to send anything else."
+}

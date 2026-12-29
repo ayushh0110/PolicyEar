@@ -1,0 +1,91 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 375,
+   "text": "yes, um"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 368,
+   "text": "I live in ZIP code zero one two double one"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 290,
+   "text": "and my, uh, date of birth is"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 447,
+   "text": "April tenth nineteen fifty six"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 421,
+   "text": "and, well, the Medicare number, I have it written down, it's"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 394,
+   "text": "one yankee echo"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 411,
+   "text": "nine whiskey tango five"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 738,
+   "text": "whiskey uniform six three"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "okay, what happens next"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    27,
+    50
+   ],
+   "span_written": [
+    27,
+    32
+   ],
+   "type": "zip",
+   "value": "01211"
+  },
+  {
+   "span_spoken": [
+    80,
+    110
+   ],
+   "span_written": [
+    62,
+    76
+   ],
+   "type": "dob",
+   "value": "1956-04-10"
+  },
+  {
+   "span_spoken": [
+    172,
+    237
+   ],
+   "span_written": [
+    138,
+    149
+   ],
+   "type": "mbi",
+   "value": "1YE9WT5WU63"
+  }
+ ],
+ "template_id": "medicare_intake-10",
+ "text": "yes, um I live in ZIP code zero one two double one and my, uh, date of birth is April tenth nineteen fifty six and, well, the Medicare number, I have it written down, it's one yankee echo nine whiskey tango five whiskey uniform six three okay, what happens next",
+ "utt_id": "f68836e41f25",
+ "written": "Yes, um I live in ZIP code 01211 and my, uh, date of birth is April 10, 1956 and, well, the Medicare number, I have it written down, it's 1YE9WT5WU63 okay, what happens next."
+}

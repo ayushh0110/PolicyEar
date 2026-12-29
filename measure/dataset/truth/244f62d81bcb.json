@@ -1,0 +1,79 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 386,
+   "text": "yeah, um, okay"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 327,
+   "text": "my policy number is Z X"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 276,
+   "text": "six two six nine"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 369,
+   "text": "three seven four five"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 423,
+   "text": "and the new car, the VIN should be"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 258,
+   "text": "one C as in cat four F as in frank S as in sam B as in boy"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 294,
+   "text": "S as in sam S as in sam zero two J as in john"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 779,
+   "text": "one seven three four seven eight"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "let me know when it's added"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    35,
+    77
+   ],
+   "span_written": [
+    35,
+    45
+   ],
+   "type": "policy_number",
+   "value": "ZX62693745"
+  },
+  {
+   "span_spoken": [
+    113,
+    250
+   ],
+   "span_written": [
+    81,
+    98
+   ],
+   "type": "vin",
+   "value": "1C4FSBSS02J173478"
+  }
+ ],
+ "template_id": "policy_change-14",
+ "text": "yeah, um, okay my policy number is Z X six two six nine three seven four five and the new car, the VIN should be one C as in cat four F as in frank S as in sam B as in boy S as in sam S as in sam zero two J as in john one seven three four seven eight let me know when it's added",
+ "utt_id": "244f62d81bcb",
+ "written": "Yeah, um, okay my policy number is ZX62693745 and the new car, the VIN should be 1C4FSBSS02J173478 let me know when it's added."
+}

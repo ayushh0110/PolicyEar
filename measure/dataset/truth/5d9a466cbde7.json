@@ -1,0 +1,84 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 450,
+   "text": "well, yeah"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 288,
+   "text": "the VIN of the car I'm adding is one G double one"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 410,
+   "text": "A L T P"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 420,
+   "text": "two eight six five"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 435,
+   "text": "two nine one six nine"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 279,
+   "text": "um, and my policy, let me look, it's"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 441,
+   "text": "C R"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 283,
+   "text": "five eight one one"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 770,
+   "text": "six six nine seven"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "my son's going to be driving it"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    44,
+    109
+   ],
+   "span_written": [
+    44,
+    61
+   ],
+   "type": "vin",
+   "value": "1G11ALTP286529169"
+  },
+  {
+   "span_spoken": [
+    147,
+    188
+   ],
+   "span_written": [
+    99,
+    109
+   ],
+   "type": "policy_number",
+   "value": "CR58116697"
+  }
+ ],
+ "template_id": "policy_change-16",
+ "text": "well, yeah the VIN of the car I'm adding is one G double one A L T P two eight six five two nine one six nine um, and my policy, let me look, it's C R five eight one one six six nine seven my son's going to be driving it",
+ "utt_id": "5d9a466cbde7",
+ "written": "Well, yeah the VIN of the car I'm adding is 1G11ALTP286529169 um, and my policy, let me look, it's CR58116697 my son's going to be driving it."
+}

@@ -1,0 +1,96 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 435,
+   "text": "um, okay"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 254,
+   "text": "the VIN, it's on the windshield, hold on"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 433,
+   "text": "one N four G"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 404,
+   "text": "X Z L R"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 385,
+   "text": "six Y Y four"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 326,
+   "text": "nine eight nine three oh"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 251,
+   "text": "and, uh, my date of birth"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 371,
+   "text": "is January fifteenth nineteen fifty"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 811,
+   "text": "and a deductible of one thousand dollars is fine"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "I just want the basics"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    50,
+    108
+   ],
+   "span_written": [
+    50,
+    67
+   ],
+   "type": "vin",
+   "value": "1N4GXZLR6YY498930"
+  },
+  {
+   "span_spoken": [
+    138,
+    170
+   ],
+   "span_written": [
+    97,
+    113
+   ],
+   "type": "dob",
+   "value": "1950-01-15"
+  },
+  {
+   "span_spoken": [
+    191,
+    211
+   ],
+   "span_written": [
+    134,
+    140
+   ],
+   "type": "deductible",
+   "value": "1000"
+  }
+ ],
+ "template_id": "quote_intake-15",
+ "text": "um, okay the VIN, it's on the windshield, hold on one N four G X Z L R six Y Y four nine eight nine three oh and, uh, my date of birth is January fifteenth nineteen fifty and a deductible of one thousand dollars is fine I just want the basics",
+ "utt_id": "3b59ad03d8f7",
+ "written": "Um, okay the VIN, it's on the windshield, hold on 1N4GXZLR6YY498930 and, uh, my date of birth is January 15, 1950 and a deductible of $1,000 is fine I just want the basics."
+}

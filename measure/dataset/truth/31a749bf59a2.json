@@ -1,0 +1,69 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 371,
+   "text": "okay so"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 353,
+   "text": "the policy number is H as in henry P as in peter M as in mary"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 289,
+   "text": "two one six"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 347,
+   "text": "oh two three two"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 290,
+   "text": "and, um, I moved, so the new ZIP code is"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 767,
+   "text": "zero five nine five four"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "same city, just a different neighborhood"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    29,
+    98
+   ],
+   "span_written": [
+    29,
+    39
+   ],
+   "type": "policy_number",
+   "value": "HPM2160232"
+  },
+  {
+   "span_spoken": [
+    140,
+    164
+   ],
+   "span_written": [
+    81,
+    86
+   ],
+   "type": "zip",
+   "value": "05954"
+  }
+ ],
+ "template_id": "policy_change-02",
+ "text": "okay so the policy number is H as in henry P as in peter M as in mary two one six oh two three two and, um, I moved, so the new ZIP code is zero five nine five four same city, just a different neighborhood",
+ "utt_id": "31a749bf59a2",
+ "written": "Okay so the policy number is HPM2160232 and, um, I moved, so the new ZIP code is 05954 same city, just a different neighborhood."
+}

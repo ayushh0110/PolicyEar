@@ -1,0 +1,69 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 283,
+   "text": "yeah"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 387,
+   "text": "my insurance now is through Marrowby Underwriters"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 361,
+   "text": "and, well, the car I need covered, the VIN is"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 369,
+   "text": "J H M four Y"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 302,
+   "text": "L J A two X"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 857,
+   "text": "Z seven oh five five two one"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "it's a used car I'm buying this weekend"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    33,
+    54
+   ],
+   "span_written": [
+    33,
+    54
+   ],
+   "type": "carrier",
+   "value": "Marrowby Underwriters"
+  },
+  {
+   "span_spoken": [
+    101,
+    154
+   ],
+   "span_written": [
+    101,
+    118
+   ],
+   "type": "vin",
+   "value": "JHM4YLJA2XZ705521"
+  }
+ ],
+ "template_id": "quote_intake-16",
+ "text": "yeah my insurance now is through Marrowby Underwriters and, well, the car I need covered, the VIN is J H M four Y L J A two X Z seven oh five five two one it's a used car I'm buying this weekend",
+ "utt_id": "109ce9f71d1a",
+ "written": "Yeah my insurance now is through Marrowby Underwriters and, well, the car I need covered, the VIN is JHM4YLJA2XZ705521 it's a used car I'm buying this weekend."
+}

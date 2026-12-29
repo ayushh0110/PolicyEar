@@ -1,0 +1,106 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 419,
+   "text": "well"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 286,
+   "text": "my policy is T C"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 359,
+   "text": "three five nine one"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 425,
+   "text": "two three six six"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 388,
+   "text": "and I'm swapping vehicles, so the, uh, new VIN"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 273,
+   "text": "it's three V W G"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 398,
+   "text": "U seven nine three"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 445,
+   "text": "four seven B seven"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 355,
+   "text": "nine five five two nine"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 370,
+   "text": "and, you know, it'll be parked at my new place, ZIP"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 865,
+   "text": "oh seven two four five"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "can you make that start today"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    18,
+    59
+   ],
+   "span_written": [
+    18,
+    28
+   ],
+   "type": "policy_number",
+   "value": "TC35912366"
+  },
+  {
+   "span_spoken": [
+    112,
+    185
+   ],
+   "span_written": [
+    81,
+    98
+   ],
+   "type": "vin",
+   "value": "3VWGU79347B795529"
+  },
+  {
+   "span_spoken": [
+    238,
+    260
+   ],
+   "span_written": [
+    151,
+    156
+   ],
+   "type": "zip",
+   "value": "07245"
+  }
+ ],
+ "template_id": "policy_change-04",
+ "text": "well my policy is T C three five nine one two three six six and I'm swapping vehicles, so the, uh, new VIN it's three V W G U seven nine three four seven B seven nine five five two nine and, you know, it'll be parked at my new place, ZIP oh seven two four five can you make that start today",
+ "utt_id": "d76fdaa8caf1",
+ "written": "Well my policy is TC35912366 and I'm swapping vehicles, so the, uh, new VIN it's 3VWGU79347B795529 and, you know, it'll be parked at my new place, ZIP 07245 can you make that start today."
+}

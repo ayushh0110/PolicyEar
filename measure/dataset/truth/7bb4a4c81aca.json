@@ -1,0 +1,74 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 274,
+   "text": "okay, um"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 423,
+   "text": "let me get my card out, okay, my Medicare number is"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 368,
+   "text": "five quebec whiskey"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 250,
+   "text": "seven mike tango nine"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 266,
+   "text": "charlie charlie eight three"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 304,
+   "text": "and, uh, my birthday is"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 784,
+   "text": "August ninth nineteen fifty nine"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "is there anything else you need from me"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    61,
+    130
+   ],
+   "span_written": [
+    61,
+    72
+   ],
+   "type": "mbi",
+   "value": "5QW7MT9CC83"
+  },
+  {
+   "span_spoken": [
+    155,
+    187
+   ],
+   "span_written": [
+    97,
+    111
+   ],
+   "type": "dob",
+   "value": "1959-08-09"
+  }
+ ],
+ "template_id": "medicare_intake-01",
+ "text": "okay, um let me get my card out, okay, my Medicare number is five quebec whiskey seven mike tango nine charlie charlie eight three and, uh, my birthday is August ninth nineteen fifty nine is there anything else you need from me",
+ "utt_id": "7bb4a4c81aca",
+ "written": "Okay, um let me get my card out, okay, my Medicare number is 5QW7MT9CC83 and, uh, my birthday is August 9, 1959 is there anything else you need from me."
+}

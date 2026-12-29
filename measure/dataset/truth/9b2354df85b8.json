@@ -1,0 +1,37 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 345,
+   "text": "well, um"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 742,
+   "text": "the new ZIP is zero five zero five eight"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "I just updated my address and wanted the car updated too"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    24,
+    49
+   ],
+   "span_written": [
+    24,
+    29
+   ],
+   "type": "zip",
+   "value": "05058"
+  }
+ ],
+ "template_id": "policy_change-09",
+ "text": "well, um the new ZIP is zero five zero five eight I just updated my address and wanted the car updated too",
+ "utt_id": "9b2354df85b8",
+ "written": "Well, um the new ZIP is 05058 I just updated my address and wanted the car updated too."
+}

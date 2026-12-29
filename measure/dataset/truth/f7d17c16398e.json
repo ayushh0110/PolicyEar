@@ -1,0 +1,74 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 421,
+   "text": "hi, yeah"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 359,
+   "text": "hold on, let me pull up the email, okay, the policy number is"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 440,
+   "text": "R J B"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 348,
+   "text": "triple one"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 348,
+   "text": "two one five four"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 365,
+   "text": "and, uh, I want to pay"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 761,
+   "text": "three thousand sixty four dollars and ninety nine cents"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "thank you so much"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    71,
+    105
+   ],
+   "span_written": [
+    71,
+    81
+   ],
+   "type": "policy_number",
+   "value": "RJB1112154"
+  },
+  {
+   "span_spoken": [
+    129,
+    184
+   ],
+   "span_written": [
+    105,
+    114
+   ],
+   "type": "amount",
+   "value": "3064.99"
+  }
+ ],
+ "template_id": "billing_payment-09",
+ "text": "hi, yeah hold on, let me pull up the email, okay, the policy number is R J B triple one two one five four and, uh, I want to pay three thousand sixty four dollars and ninety nine cents thank you so much",
+ "utt_id": "f7d17c16398e",
+ "written": "Hi, yeah hold on, let me pull up the email, okay, the policy number is RJB1112154 and, uh, I want to pay $3,064.99 thank you so much."
+}

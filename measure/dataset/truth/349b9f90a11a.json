@@ -1,0 +1,91 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 361,
+   "text": "um, okay"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 256,
+   "text": "the VIN, it's on the windshield, hold on"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 421,
+   "text": "one N four U Y"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 315,
+   "text": "K N S eight M"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 360,
+   "text": "K seven eight three three nine one"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 250,
+   "text": "and, uh, my date of birth"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 275,
+   "text": "is oh six fifteen nineteen forty one"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 899,
+   "text": "and a deductible of a thousand is fine"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "I just want the basics"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    50,
+    113
+   ],
+   "span_written": [
+    50,
+    67
+   ],
+   "type": "vin",
+   "value": "1N4UYKNS8MK783391"
+  },
+  {
+   "span_spoken": [
+    143,
+    176
+   ],
+   "span_written": [
+    97,
+    107
+   ],
+   "type": "dob",
+   "value": "1941-06-15"
+  },
+  {
+   "span_spoken": [
+    197,
+    207
+   ],
+   "span_written": [
+    128,
+    134
+   ],
+   "type": "deductible",
+   "value": "1000"
+  }
+ ],
+ "template_id": "quote_intake-15",
+ "text": "um, okay the VIN, it's on the windshield, hold on one N four U Y K N S eight M K seven eight three three nine one and, uh, my date of birth is oh six fifteen nineteen forty one and a deductible of a thousand is fine I just want the basics",
+ "utt_id": "349b9f90a11a",
+ "written": "Um, okay the VIN, it's on the windshield, hold on 1N4UYKNS8MK783391 and, uh, my date of birth is 06/15/1941 and a deductible of $1,000 is fine I just want the basics."
+}

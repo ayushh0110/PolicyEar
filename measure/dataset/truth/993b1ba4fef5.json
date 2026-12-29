@@ -1,0 +1,69 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 302,
+   "text": "uh, okay"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 346,
+   "text": "the payment is two thousand seven hundred thirty six dollars and thirty cents"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 267,
+   "text": "and, you know, the policy"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 342,
+   "text": "it's hotel papa charlie"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 334,
+   "text": "oh oh eight"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 809,
+   "text": "oh two six three"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "I think autopay failed last month"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    24,
+    86
+   ],
+   "span_written": [
+    24,
+    33
+   ],
+   "type": "amount",
+   "value": "2736.30"
+  },
+  {
+   "span_spoken": [
+    118,
+    165
+   ],
+   "span_written": [
+    65,
+    75
+   ],
+   "type": "policy_number",
+   "value": "HPC0080263"
+  }
+ ],
+ "template_id": "billing_payment-10",
+ "text": "uh, okay the payment is two thousand seven hundred thirty six dollars and thirty cents and, you know, the policy it's hotel papa charlie oh oh eight oh two six three I think autopay failed last month",
+ "utt_id": "993b1ba4fef5",
+ "written": "Uh, okay the payment is $2,736.30 and, you know, the policy it's HPC0080263 I think autopay failed last month."
+}

@@ -1,0 +1,69 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 288,
+   "text": "okay"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 344,
+   "text": "the policy number's M zero zero two"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 419,
+   "text": "six four five"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 367,
+   "text": "three zero eight"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 336,
+   "text": "and, like, the total due is"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 718,
+   "text": "three thousand four hundred seventy six dollars and twenty three cents"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "can I do that over the phone"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    25,
+    71
+   ],
+   "span_written": [
+    25,
+    35
+   ],
+   "type": "policy_number",
+   "value": "M002645308"
+  },
+  {
+   "span_spoken": [
+    100,
+    170
+   ],
+   "span_written": [
+    64,
+    73
+   ],
+   "type": "amount",
+   "value": "3476.23"
+  }
+ ],
+ "template_id": "billing_payment-13",
+ "text": "okay the policy number's M zero zero two six four five three zero eight and, like, the total due is three thousand four hundred seventy six dollars and twenty three cents can I do that over the phone",
+ "utt_id": "e4efaeaf977a",
+ "written": "Okay the policy number's M002645308 and, like, the total due is $3,476.23 can I do that over the phone."
+}

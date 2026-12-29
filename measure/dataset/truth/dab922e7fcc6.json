@@ -1,0 +1,76 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 411,
+   "text": "okay so, um"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 384,
+   "text": "my current carrier is Kestle Point Mutual"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 334,
+   "text": "and, you know, the car's garaged at"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 360,
+   "text": "ZIP seven eight nine nine seven"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 882,
+   "text": "deductible, let's do two fifty dollars"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "and that's about it"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    34,
+    53
+   ],
+   "span_written": [
+    34,
+    53
+   ],
+   "type": "carrier",
+   "value": "Kestle Point Mutual"
+  },
+  {
+   "span_spoken": [
+    94,
+    121
+   ],
+   "span_written": [
+    94,
+    99
+   ],
+   "type": "zip",
+   "value": "78997"
+  },
+  {
+   "span_spoken": [
+    143,
+    160
+   ],
+   "span_written": [
+    121,
+    125
+   ],
+   "type": "deductible",
+   "value": "250"
+  }
+ ],
+ "template_id": "quote_intake-10",
+ "text": "okay so, um my current carrier is Kestle Point Mutual and, you know, the car's garaged at ZIP seven eight nine nine seven deductible, let's do two fifty dollars and that's about it",
+ "utt_id": "dab922e7fcc6",
+ "written": "Okay so, um my current carrier is Kestle Point Mutual and, you know, the car's garaged at ZIP 78997 deductible, let's do $250 and that's about it."
+}

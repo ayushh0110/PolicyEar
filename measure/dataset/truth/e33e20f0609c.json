@@ -1,0 +1,79 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 340,
+   "text": "yeah so"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 425,
+   "text": "my policy number's K five three four"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 366,
+   "text": "double nine seven"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 434,
+   "text": "six four nine"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 358,
+   "text": "and, like, I'm replacing my car, the VIN, let me read it off the paperwork"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 286,
+   "text": "W B A V V E"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 322,
+   "text": "E four two C five"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 702,
+   "text": "seven nine nine two five two"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "did I read that right"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    27,
+    76
+   ],
+   "span_written": [
+    27,
+    37
+   ],
+   "type": "policy_number",
+   "value": "K534997649"
+  },
+  {
+   "span_spoken": [
+    152,
+    210
+   ],
+   "span_written": [
+    113,
+    130
+   ],
+   "type": "vin",
+   "value": "WBAVVEE42C5799252"
+  }
+ ],
+ "template_id": "policy_change-10",
+ "text": "yeah so my policy number's K five three four double nine seven six four nine and, like, I'm replacing my car, the VIN, let me read it off the paperwork W B A V V E E four two C five seven nine nine two five two did I read that right",
+ "utt_id": "e33e20f0609c",
+ "written": "Yeah so my policy number's K534997649 and, like, I'm replacing my car, the VIN, let me read it off the paperwork WBAVVEE42C5799252 did I read that right."
+}

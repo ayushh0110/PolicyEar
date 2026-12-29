@@ -1,0 +1,91 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 265,
+   "text": "hi, yeah"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 275,
+   "text": "the VIN should be two T one four"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 447,
+   "text": "Y U U six"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 364,
+   "text": "six eight P zero"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 342,
+   "text": "four eight seven eight eight"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 391,
+   "text": "and, um, it stays overnight at my place, so the ZIP is"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 430,
+   "text": "zero two six seven eight"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 875,
+   "text": "and I currently have Dunmere Indemnity"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "okay, what else do you need"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    27,
+    97
+   ],
+   "span_written": [
+    27,
+    44
+   ],
+   "type": "vin",
+   "value": "2T14YUU668P048788"
+  },
+  {
+   "span_spoken": [
+    153,
+    177
+   ],
+   "span_written": [
+    100,
+    105
+   ],
+   "type": "zip",
+   "value": "02678"
+  },
+  {
+   "span_spoken": [
+    199,
+    216
+   ],
+   "span_written": [
+    127,
+    144
+   ],
+   "type": "carrier",
+   "value": "Dunmere Indemnity"
+  }
+ ],
+ "template_id": "quote_intake-07",
+ "text": "hi, yeah the VIN should be two T one four Y U U six six eight P zero four eight seven eight eight and, um, it stays overnight at my place, so the ZIP is zero two six seven eight and I currently have Dunmere Indemnity okay, what else do you need",
+ "utt_id": "7cde43cd6b42",
+ "written": "Hi, yeah the VIN should be 2T14YUU668P048788 and, um, it stays overnight at my place, so the ZIP is 02678 and I currently have Dunmere Indemnity okay, what else do you need."
+}

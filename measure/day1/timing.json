@@ -1,0 +1,46 @@
+{
+ "backend": "reference",
+ "budget_h": {
+  "base.en": 5.58,
+  "small.en": 1.45,
+  "tiny.en": 0.84,
+  "total": 7.87
+ },
+ "channel": "g711",
+ "clips": {
+  "base.en": 100,
+  "small.en": 100,
+  "tiny.en": 100
+ },
+ "label": "reference engines: Kokoro-82M TTS, faster-whisper STT",
+ "load_s": {
+  "base.en": 0.281,
+  "small.en": 3.314,
+  "tiny.en": 0.294
+ },
+ "machine": {
+  "cpu_count": 4,
+  "cpu_threads_env": null,
+  "platform": "Linux-6.18.44-fc-v5705-x86_64-with-glibc2.39",
+  "python": "3.12.3"
+ },
+ "packages": {
+  "ctranslate2": "4.9.5",
+  "espeakng-loader": "0.2.4",
+  "faster-whisper": "1.2.1",
+  "huggingface-hub": "2.8.0",
+  "kokoro": "0.9.4",
+  "misaki": "0.9.4",
+  "numpy": "2.5.5",
+  "phonemizer-fork": "3.3.2",
+  "spacy": "3.8.21",
+  "torch": "2.16.0",
+  "transformers": "5.27.1"
+ },
+ "render_s_per_clip": 5.932,
+ "s_per_clip": {
+  "base.en": 1.4765,
+  "small.en": 3.2657,
+  "tiny.en": 0.9487
+ }
+}

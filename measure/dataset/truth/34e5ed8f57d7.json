@@ -1,0 +1,76 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 410,
+   "text": "well"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 353,
+   "text": "the car's parked at home, ZIP code oh six seven five oh"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 329,
+   "text": "um, insurance-wise I'm with"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 269,
+   "text": "Pell River Casualty"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 799,
+   "text": "and the deductible should be one thousand two hundred fifty"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "is that enough to get a quote"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    40,
+    60
+   ],
+   "span_written": [
+    40,
+    45
+   ],
+   "type": "zip",
+   "value": "06750"
+  },
+  {
+   "span_spoken": [
+    89,
+    108
+   ],
+   "span_written": [
+    74,
+    93
+   ],
+   "type": "carrier",
+   "value": "Pell River Casualty"
+  },
+  {
+   "span_spoken": [
+    138,
+    168
+   ],
+   "span_written": [
+    123,
+    129
+   ],
+   "type": "deductible",
+   "value": "1250"
+  }
+ ],
+ "template_id": "quote_intake-04",
+ "text": "well the car's parked at home, ZIP code oh six seven five oh um, insurance-wise I'm with Pell River Casualty and the deductible should be one thousand two hundred fifty is that enough to get a quote",
+ "utt_id": "34e5ed8f57d7",
+ "written": "Well the car's parked at home, ZIP code 06750 um, insurance-wise I'm with Pell River Casualty and the deductible should be $1,250 is that enough to get a quote."
+}

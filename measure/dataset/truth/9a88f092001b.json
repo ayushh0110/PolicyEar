@@ -1,0 +1,86 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 337,
+   "text": "okay so"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 400,
+   "text": "the VIN is one F T K H"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 417,
+   "text": "Y N F two five"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 382,
+   "text": "F four six three double one two"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 397,
+   "text": "um, and right now"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 325,
+   "text": "I'm with Torvale Insurance"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 717,
+   "text": "and I'd want the deductible at one thousand five hundred dollars"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "that's what I have now, so whatever's cheaper"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    19,
+    77
+   ],
+   "span_written": [
+    19,
+    36
+   ],
+   "type": "vin",
+   "value": "1FTKHYNF25F463112"
+  },
+  {
+   "span_spoken": [
+    105,
+    122
+   ],
+   "span_written": [
+    64,
+    81
+   ],
+   "type": "carrier",
+   "value": "Torvale Insurance"
+  },
+  {
+   "span_spoken": [
+    154,
+    187
+   ],
+   "span_written": [
+    113,
+    119
+   ],
+   "type": "deductible",
+   "value": "1500"
+  }
+ ],
+ "template_id": "quote_intake-01",
+ "text": "okay so the VIN is one F T K H Y N F two five F four six three double one two um, and right now I'm with Torvale Insurance and I'd want the deductible at one thousand five hundred dollars that's what I have now, so whatever's cheaper",
+ "utt_id": "9a88f092001b",
+ "written": "Okay so the VIN is 1FTKHYNF25F463112 um, and right now I'm with Torvale Insurance and I'd want the deductible at $1,500 that's what I have now, so whatever's cheaper."
+}

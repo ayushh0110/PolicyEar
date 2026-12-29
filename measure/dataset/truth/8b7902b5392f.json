@@ -1,0 +1,59 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 394,
+   "text": "yeah, um"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 270,
+   "text": "currently it's Brinemoor Casualty"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 271,
+   "text": "and for the deductible, I guess"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 762,
+   "text": "five hundred"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "thanks so much, have a good one"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    24,
+    42
+   ],
+   "span_written": [
+    24,
+    42
+   ],
+   "type": "carrier",
+   "value": "Brinemoor Casualty"
+  },
+  {
+   "span_spoken": [
+    75,
+    87
+   ],
+   "span_written": [
+    75,
+    79
+   ],
+   "type": "deductible",
+   "value": "500"
+  }
+ ],
+ "template_id": "quote_intake-02",
+ "text": "yeah, um currently it's Brinemoor Casualty and for the deductible, I guess five hundred thanks so much, have a good one",
+ "utt_id": "8b7902b5392f",
+ "written": "Yeah, um currently it's Brinemoor Casualty and for the deductible, I guess $500 thanks so much, have a good one."
+}

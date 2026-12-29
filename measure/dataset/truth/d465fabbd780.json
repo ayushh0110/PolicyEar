@@ -1,0 +1,69 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 289,
+   "text": "uh, okay"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 392,
+   "text": "the payment is five hundred twenty six dollars and eighty five cents"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 408,
+   "text": "and, you know, the policy"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 409,
+   "text": "it's M six four three"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 430,
+   "text": "two five one"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 877,
+   "text": "six seven three"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "I think autopay failed last month"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    24,
+    77
+   ],
+   "span_written": [
+    24,
+    31
+   ],
+   "type": "amount",
+   "value": "526.85"
+  },
+  {
+   "span_spoken": [
+    109,
+    154
+   ],
+   "span_written": [
+    63,
+    73
+   ],
+   "type": "policy_number",
+   "value": "M643251673"
+  }
+ ],
+ "template_id": "billing_payment-10",
+ "text": "uh, okay the payment is five hundred twenty six dollars and eighty five cents and, you know, the policy it's M six four three two five one six seven three I think autopay failed last month",
+ "utt_id": "d465fabbd780",
+ "written": "Uh, okay the payment is $526.85 and, you know, the policy it's M643251673 I think autopay failed last month."
+}

@@ -1,0 +1,84 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 424,
+   "text": "yeah, hi"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 347,
+   "text": "my policy number, let me grab it"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 272,
+   "text": "T C"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 374,
+   "text": "five eight five seven"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 305,
+   "text": "seven three nine zero"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 328,
+   "text": "and I'm adding, um, a car I just bought, the VIN is"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 406,
+   "text": "whiskey bravo alpha yankee zulu zulu"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 252,
+   "text": "mike six two november seven"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 706,
+   "text": "six nine four double zero four"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "I picked it up yesterday"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    42,
+    89
+   ],
+   "span_written": [
+    42,
+    52
+   ],
+   "type": "policy_number",
+   "value": "TC58577390"
+  },
+  {
+   "span_spoken": [
+    142,
+    237
+   ],
+   "span_written": [
+    105,
+    122
+   ],
+   "type": "vin",
+   "value": "WBAYZZM62N7694004"
+  }
+ ],
+ "template_id": "policy_change-01",
+ "text": "yeah, hi my policy number, let me grab it T C five eight five seven seven three nine zero and I'm adding, um, a car I just bought, the VIN is whiskey bravo alpha yankee zulu zulu mike six two november seven six nine four double zero four I picked it up yesterday",
+ "utt_id": "10ebe583d37b",
+ "written": "Yeah, hi my policy number, let me grab it TC58577390 and I'm adding, um, a car I just bought, the VIN is WBAYZZM62N7694004 I picked it up yesterday."
+}

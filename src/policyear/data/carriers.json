@@ -1,0 +1,26 @@
+{
+ "notes": "Invented carrier names and policy-number formats for the PolicyEar benchmark. None is a real insurer; any resemblance to a real company is accidental. Letters in formats exclude I, O and Q, so a spoken 'oh' is always a zero. The first ten carriers are in the base STT vocabulary prompt.",
+ "deductibles": [100, 250, 500, 750, 1000, 1250, 1500, 2000, 2500],
+ "carriers": [
+  {"name": "Quillon Indemnity", "policy_format": "KL\\d{8}", "example": "KL40718823", "in_base_prompt": true},
+  {"name": "Harrowgate Mutual", "policy_format": "HPM\\d{7}", "example": "HPM4471234", "in_base_prompt": true},
+  {"name": "Pell River Casualty", "policy_format": "\\d{10}", "example": "3308125947", "in_base_prompt": true},
+  {"name": "Brackenfield Assurance", "policy_format": "\\d{3}[A-HJ-NPR-Z]\\d{6}", "example": "512T009861", "in_base_prompt": true},
+  {"name": "Torvale Insurance", "policy_format": "[A-HJ-NPR-Z]{3}\\d{7}", "example": "TVA2208813", "in_base_prompt": true},
+  {"name": "Marrowby Underwriters", "policy_format": "M\\d{9}", "example": "M600412775", "in_base_prompt": true},
+  {"name": "Ostrand Casualty", "policy_format": "\\d{2}[A-HJ-NPR-Z]{2}\\d{6}", "example": "07RC551203", "in_base_prompt": true},
+  {"name": "Kestle Point Mutual", "policy_format": "KPM\\d{7}", "example": "KPM9013377", "in_base_prompt": true},
+  {"name": "Veloria Assurance", "policy_format": "[A-HJ-NPR-Z]{2}\\d{8}", "example": "VA11029384", "in_base_prompt": true},
+  {"name": "Dunmere Indemnity", "policy_format": "D\\d{9}", "example": "D284400716", "in_base_prompt": true},
+  {"name": "Calloway Ridge Insurance", "policy_format": "CR\\d{8}", "example": "CR62005518", "in_base_prompt": false},
+  {"name": "Fennick Hollow Mutual", "policy_format": "\\d{10}", "example": "7712093846", "in_base_prompt": false},
+  {"name": "Brinemoor Casualty", "policy_format": "[A-HJ-NPR-Z]\\d{9}", "example": "B300551829", "in_base_prompt": false},
+  {"name": "Ambervale Insurance", "policy_format": "AV\\d{3}[A-HJ-NPR-Z]\\d{4}", "example": "AV118K2290", "in_base_prompt": false},
+  {"name": "Tilbury Crest Assurance", "policy_format": "TC\\d{8}", "example": "TC90012647", "in_base_prompt": false},
+  {"name": "Wrenfield Mutual", "policy_format": "\\d{3}[A-HJ-NPR-Z]\\d{6}", "example": "448W102936", "in_base_prompt": false},
+  {"name": "Corrin Bay Indemnity", "policy_format": "[A-HJ-NPR-Z]{3}\\d{7}", "example": "CBX5503318", "in_base_prompt": false},
+  {"name": "Halvard Casualty", "policy_format": "H\\d{9}", "example": "H071148820", "in_base_prompt": false},
+  {"name": "Northmoor Assurance", "policy_format": "\\d{2}[A-HJ-NPR-Z]{2}\\d{6}", "example": "31NM774102", "in_base_prompt": false},
+  {"name": "Larkspur Valley Insurance", "policy_format": "LV\\d{8}", "example": "LV27730914", "in_base_prompt": false}
+ ]
+}

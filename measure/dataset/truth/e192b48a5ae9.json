@@ -1,0 +1,69 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 291,
+   "text": "well"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 447,
+   "text": "the policy is C R"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 379,
+   "text": "eight three two four"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 281,
+   "text": "double nine eight eight"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 407,
+   "text": "and, um, the bill says I owe"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 788,
+   "text": "two thousand forty one dollars and fifty one cents"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "so I'd like to take care of that"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    19,
+    67
+   ],
+   "span_written": [
+    19,
+    29
+   ],
+   "type": "policy_number",
+   "value": "CR83249988"
+  },
+  {
+   "span_spoken": [
+    97,
+    147
+   ],
+   "span_written": [
+    59,
+    68
+   ],
+   "type": "amount",
+   "value": "2041.51"
+  }
+ ],
+ "template_id": "billing_payment-04",
+ "text": "well the policy is C R eight three two four double nine eight eight and, um, the bill says I owe two thousand forty one dollars and fifty one cents so I'd like to take care of that",
+ "utt_id": "e192b48a5ae9",
+ "written": "Well the policy is CR83249988 and, um, the bill says I owe $2,041.51 so I'd like to take care of that."
+}

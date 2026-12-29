@@ -1,0 +1,91 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 299,
+   "text": "yes, um"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 384,
+   "text": "I live in ZIP code one eight five five four"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 411,
+   "text": "and my, uh, date of birth is"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 266,
+   "text": "the tenth of December, forty four"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 377,
+   "text": "and, well, the Medicare number, I have it written down, it's"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 343,
+   "text": "two U as in uncle C as in cat"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 293,
+   "text": "six T as in tom Y as in yellow oh"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 872,
+   "text": "P as in peter R as in robert double seven"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "okay, what happens next"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    27,
+    51
+   ],
+   "span_written": [
+    27,
+    32
+   ],
+   "type": "zip",
+   "value": "18554"
+  },
+  {
+   "span_spoken": [
+    81,
+    114
+   ],
+   "span_written": [
+    62,
+    87
+   ],
+   "type": "dob",
+   "value": "1944-12-10"
+  },
+  {
+   "span_spoken": [
+    176,
+    281
+   ],
+   "span_written": [
+    149,
+    160
+   ],
+   "type": "mbi",
+   "value": "2UC6TY0PR77"
+  }
+ ],
+ "template_id": "medicare_intake-10",
+ "text": "yes, um I live in ZIP code one eight five five four and my, uh, date of birth is the tenth of December, forty four and, well, the Medicare number, I have it written down, it's two U as in uncle C as in cat six T as in tom Y as in yellow oh P as in peter R as in robert double seven okay, what happens next",
+ "utt_id": "e1c6e7dca752",
+ "written": "Yes, um I live in ZIP code 18554 and my, uh, date of birth is the 10th of December, '44 and, well, the Medicare number, I have it written down, it's 2UC6TY0PR77 okay, what happens next."
+}

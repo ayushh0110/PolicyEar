@@ -1,0 +1,86 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 396,
+   "text": "hi, yeah"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 295,
+   "text": "the VIN should be W B A N P"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 419,
+   "text": "M C W six X"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 279,
+   "text": "oh one six two four four two"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 383,
+   "text": "and, um, it stays overnight at my place, so the ZIP is"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 421,
+   "text": "oh six four six seven"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 877,
+   "text": "and I currently have Corrin Bay Indemnity"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "okay, what else do you need"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    27,
+    77
+   ],
+   "span_written": [
+    27,
+    44
+   ],
+   "type": "vin",
+   "value": "WBANPMCW6X0162442"
+  },
+  {
+   "span_spoken": [
+    133,
+    154
+   ],
+   "span_written": [
+    100,
+    105
+   ],
+   "type": "zip",
+   "value": "06467"
+  },
+  {
+   "span_spoken": [
+    176,
+    196
+   ],
+   "span_written": [
+    127,
+    147
+   ],
+   "type": "carrier",
+   "value": "Corrin Bay Indemnity"
+  }
+ ],
+ "template_id": "quote_intake-07",
+ "text": "hi, yeah the VIN should be W B A N P M C W six X oh one six two four four two and, um, it stays overnight at my place, so the ZIP is oh six four six seven and I currently have Corrin Bay Indemnity okay, what else do you need",
+ "utt_id": "32a4c8c48481",
+ "written": "Hi, yeah the VIN should be WBANPMCW6X0162442 and, um, it stays overnight at my place, so the ZIP is 06467 and I currently have Corrin Bay Indemnity okay, what else do you need."
+}

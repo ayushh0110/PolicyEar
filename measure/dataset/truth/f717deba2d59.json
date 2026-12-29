@@ -1,0 +1,69 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 390,
+   "text": "well"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 313,
+   "text": "the policy is six eight nine"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 425,
+   "text": "T as in tom seven three one"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 267,
+   "text": "one one six"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 441,
+   "text": "and, um, the bill says I owe"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 735,
+   "text": "one thousand seven hundred seventy two dollars and thirty one cents"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "so I'd like to take care of that"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    19,
+    73
+   ],
+   "span_written": [
+    19,
+    29
+   ],
+   "type": "policy_number",
+   "value": "689T731116"
+  },
+  {
+   "span_spoken": [
+    103,
+    170
+   ],
+   "span_written": [
+    59,
+    68
+   ],
+   "type": "amount",
+   "value": "1772.31"
+  }
+ ],
+ "template_id": "billing_payment-04",
+ "text": "well the policy is six eight nine T as in tom seven three one one one six and, um, the bill says I owe one thousand seven hundred seventy two dollars and thirty one cents so I'd like to take care of that",
+ "utt_id": "f717deba2d59",
+ "written": "Well the policy is 689T731116 and, um, the bill says I owe $1,772.31 so I'd like to take care of that."
+}

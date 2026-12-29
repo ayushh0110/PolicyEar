@@ -1,0 +1,38 @@
+.venv/
+build/
+__pycache__/
+*.wav
+*.egg-info/
+.venv-reference/
+measure-day1.zip
+# measure/ is the reference run's output. Only what `make reproduce` and the README checker read is tracked
+# (MEASURE.md, What ships): bench.json, the logs, the day-1 timing file, the dataset's text files and each run's
+# run.json and transcripts.jsonl. Never audio, and never the per-clip raw decodes (runs/*/clips/).
+measure/*
+!measure/bench.json
+!measure/bench-m4.json
+!measure/bench-sdM.json
+!measure/bench-signflipM.json
+!measure/rescore.log
+!measure/full-run.log
+!measure/day1/
+measure/day1/*
+!measure/day1/timing.json
+!measure/dataset/
+measure/dataset/*
+!measure/dataset/manifest.json
+!measure/dataset/utterances.jsonl
+!measure/dataset/truth/
+!measure/runs/
+measure/runs/*/*
+!measure/runs/*/run.json
+!measure/runs/*/transcripts.jsonl
+# The one sealed run: only bench.json and run.log are tracked, never the sealed dataset or transcripts.
+measure-sealed/*
+!measure-sealed/bench.json
+!measure-sealed/run.log
+# The v2 sealed run (SEALED.md, v2 run plan): the same, bench.json and run.log only.
+measure-sealed-v2/*
+!measure-sealed-v2/bench.json
+!measure-sealed-v2/run.log
+measure-sealed-v2.log

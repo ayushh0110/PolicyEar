@@ -1,0 +1,37 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 292,
+   "text": "well, um"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 878,
+   "text": "I'm only looking to pay three thousand eight hundred seventy nine dollars and twenty two cents"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "I don't want my coverage to lapse"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    33,
+    103
+   ],
+   "span_written": [
+    33,
+    42
+   ],
+   "type": "amount",
+   "value": "3879.22"
+  }
+ ],
+ "template_id": "billing_payment-12",
+ "text": "well, um I'm only looking to pay three thousand eight hundred seventy nine dollars and twenty two cents I don't want my coverage to lapse",
+ "utt_id": "7fd566f23370",
+ "written": "Well, um I'm only looking to pay $3,879.22 I don't want my coverage to lapse."
+}

@@ -1,0 +1,91 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 422,
+   "text": "alright"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 401,
+   "text": "my date of birth is the twenty eighth of March, forty"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 433,
+   "text": "and I'm at, um"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 448,
+   "text": "seven seven three eight one"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 314,
+   "text": "and you wanted the Medicare number too, right, okay, it's"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 324,
+   "text": "three november oh eight"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 322,
+   "text": "november quebec six"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 760,
+   "text": "victor uniform double nine"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "that's everything on the card"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    28,
+    61
+   ],
+   "span_written": [
+    28,
+    50
+   ],
+   "type": "dob",
+   "value": "1940-03-28"
+  },
+  {
+   "span_spoken": [
+    77,
+    104
+   ],
+   "span_written": [
+    66,
+    71
+   ],
+   "type": "zip",
+   "value": "77381"
+  },
+  {
+   "span_spoken": [
+    163,
+    233
+   ],
+   "span_written": [
+    130,
+    143
+   ],
+   "type": "mbi",
+   "value": "3N08NQ6VU99"
+  }
+ ],
+ "template_id": "medicare_intake-06",
+ "text": "alright my date of birth is the twenty eighth of March, forty and I'm at, um seven seven three eight one and you wanted the Medicare number too, right, okay, it's three november oh eight november quebec six victor uniform double nine that's everything on the card",
+ "utt_id": "3d303364fc6a",
+ "written": "Alright my date of birth is the 28th of March, '40 and I'm at, um 77381 and you wanted the Medicare number too, right, okay, it's 3N08-NQ6-VU99 that's everything on the card."
+}

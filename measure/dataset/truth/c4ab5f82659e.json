@@ -1,0 +1,69 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 348,
+   "text": "yep"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 371,
+   "text": "the vehicle identification number is K M H R W M"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 379,
+   "text": "Y zero one seven P"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 271,
+   "text": "double zero four five zero eight"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 440,
+   "text": "um, and I'd like"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 825,
+   "text": "the deductible at one thousand five hundred"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "if it doesn't make the premium crazy"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    41,
+    104
+   ],
+   "span_written": [
+    41,
+    58
+   ],
+   "type": "vin",
+   "value": "KMHRWMY017P004508"
+  },
+  {
+   "span_spoken": [
+    140,
+    165
+   ],
+   "span_written": [
+    94,
+    100
+   ],
+   "type": "deductible",
+   "value": "1500"
+  }
+ ],
+ "template_id": "quote_intake-11",
+ "text": "yep the vehicle identification number is K M H R W M Y zero one seven P double zero four five zero eight um, and I'd like the deductible at one thousand five hundred if it doesn't make the premium crazy",
+ "utt_id": "c4ab5f82659e",
+ "written": "Yep the vehicle identification number is KMHRWMY017P004508 um, and I'd like the deductible at $1,500 if it doesn't make the premium crazy."
+}

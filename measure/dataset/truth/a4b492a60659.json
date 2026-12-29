@@ -1,0 +1,69 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 394,
+   "text": "sure, um"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 261,
+   "text": "I'm paying two thousand three hundred twelve dollars and five cents"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 395,
+   "text": "and, uh, my policy number is"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 289,
+   "text": "F D"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 311,
+   "text": "four three four five"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 863,
+   "text": "zero six six two"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "and that's all I needed today"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    20,
+    76
+   ],
+   "span_written": [
+    20,
+    29
+   ],
+   "type": "amount",
+   "value": "2312.05"
+  },
+  {
+   "span_spoken": [
+    106,
+    147
+   ],
+   "span_written": [
+    59,
+    69
+   ],
+   "type": "policy_number",
+   "value": "FD43450662"
+  }
+ ],
+ "template_id": "billing_payment-14",
+ "text": "sure, um I'm paying two thousand three hundred twelve dollars and five cents and, uh, my policy number is F D four three four five zero six six two and that's all I needed today",
+ "utt_id": "a4b492a60659",
+ "written": "Sure, um I'm paying $2,312.05 and, uh, my policy number is FD43450662 and that's all I needed today."
+}

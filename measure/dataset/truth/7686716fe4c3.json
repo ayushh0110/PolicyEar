@@ -1,0 +1,86 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 286,
+   "text": "okay so"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 267,
+   "text": "the VIN is W B A W U"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 393,
+   "text": "nine five R X five"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 254,
+   "text": "A nine five seven nine six nine"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 317,
+   "text": "um, and right now"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 377,
+   "text": "I'm with Larkspur Valley Insurance"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 848,
+   "text": "and I'd want the deductible at two fifty dollars"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "that's what I have now, so whatever's cheaper"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    19,
+    79
+   ],
+   "span_written": [
+    19,
+    36
+   ],
+   "type": "vin",
+   "value": "WBAWU95RX5A957969"
+  },
+  {
+   "span_spoken": [
+    107,
+    132
+   ],
+   "span_written": [
+    64,
+    89
+   ],
+   "type": "carrier",
+   "value": "Larkspur Valley Insurance"
+  },
+  {
+   "span_spoken": [
+    164,
+    181
+   ],
+   "span_written": [
+    121,
+    125
+   ],
+   "type": "deductible",
+   "value": "250"
+  }
+ ],
+ "template_id": "quote_intake-01",
+ "text": "okay so the VIN is W B A W U nine five R X five A nine five seven nine six nine um, and right now I'm with Larkspur Valley Insurance and I'd want the deductible at two fifty dollars that's what I have now, so whatever's cheaper",
+ "utt_id": "7686716fe4c3",
+ "written": "Okay so the VIN is WBAWU95RX5A957969 um, and right now I'm with Larkspur Valley Insurance and I'd want the deductible at $250 that's what I have now, so whatever's cheaper."
+}

@@ -1,0 +1,69 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 396,
+   "text": "well"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 324,
+   "text": "I was born September fifteenth nineteen sixty"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 338,
+   "text": "and the, um, the Medicare number, hold on, I need my glasses"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 301,
+   "text": "it's three C as in cat P as in peter four"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 356,
+   "text": "D as in david H as in henry zero"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 867,
+   "text": "E as in edward R as in robert eight four"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "I hope I read that right"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    16,
+    50
+   ],
+   "span_written": [
+    16,
+    34
+   ],
+   "type": "dob",
+   "value": "1960-09-15"
+  },
+  {
+   "span_spoken": [
+    117,
+    227
+   ],
+   "span_written": [
+    101,
+    114
+   ],
+   "type": "mbi",
+   "value": "3CP4DH0ER84"
+  }
+ ],
+ "template_id": "medicare_intake-02",
+ "text": "well I was born September fifteenth nineteen sixty and the, um, the Medicare number, hold on, I need my glasses it's three C as in cat P as in peter four D as in david H as in henry zero E as in edward R as in robert eight four I hope I read that right",
+ "utt_id": "549cb353c643",
+ "written": "Well I was born September 15, 1960 and the, um, the Medicare number, hold on, I need my glasses it's 3CP4-DH0-ER84 I hope I read that right."
+}

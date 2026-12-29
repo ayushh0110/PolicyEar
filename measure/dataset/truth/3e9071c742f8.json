@@ -1,0 +1,69 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 422,
+   "text": "yeah so"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 271,
+   "text": "I want to put one thousand four hundred two dollars and eighty eight cents on it"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 409,
+   "text": "and, like, that's for policy"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 431,
+   "text": "kilo papa mike"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 391,
+   "text": "nine eight two"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 899,
+   "text": "double eight two three"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "same card as last time please"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    22,
+    82
+   ],
+   "span_written": [
+    22,
+    31
+   ],
+   "type": "amount",
+   "value": "1402.88"
+  },
+  {
+   "span_spoken": [
+    118,
+    170
+   ],
+   "span_written": [
+    67,
+    77
+   ],
+   "type": "policy_number",
+   "value": "KPM9828823"
+  }
+ ],
+ "template_id": "billing_payment-06",
+ "text": "yeah so I want to put one thousand four hundred two dollars and eighty eight cents on it and, like, that's for policy kilo papa mike nine eight two double eight two three same card as last time please",
+ "utt_id": "3e9071c742f8",
+ "written": "Yeah so I want to put $1,402.88 on it and, like, that's for policy KPM9828823 same card as last time please."
+}

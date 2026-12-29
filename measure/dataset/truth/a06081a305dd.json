@@ -1,0 +1,47 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 301,
+   "text": "sure, um"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 280,
+   "text": "the VIN on the new truck is three victor whiskey yankee romeo"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 341,
+   "text": "yankee nine alpha three eight"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 819,
+   "text": "eight five two eight seven one five"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "and I'm trading in the old car, so take that off please"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    37,
+    136
+   ],
+   "span_written": [
+    37,
+    54
+   ],
+   "type": "vin",
+   "value": "3VWYRY9A388528715"
+  }
+ ],
+ "template_id": "policy_change-03",
+ "text": "sure, um the VIN on the new truck is three victor whiskey yankee romeo yankee nine alpha three eight eight five two eight seven one five and I'm trading in the old car, so take that off please",
+ "utt_id": "a06081a305dd",
+ "written": "Sure, um the VIN on the new truck is 3VWYRY9A388528715 and I'm trading in the old car, so take that off please."
+}

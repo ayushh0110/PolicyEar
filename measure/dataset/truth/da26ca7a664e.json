@@ -1,0 +1,89 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 326,
+   "text": "yeah, hi"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 327,
+   "text": "my policy number, let me grab it"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 278,
+   "text": "A V"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 447,
+   "text": "three three oh"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 409,
+   "text": "F three six three six"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 262,
+   "text": "and I'm adding, um, a car I just bought, the VIN is"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 410,
+   "text": "two T one Y"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 258,
+   "text": "J C V F"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 292,
+   "text": "seven R four six"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 821,
+   "text": "four double two oh nine"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "I picked it up yesterday"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    42,
+    82
+   ],
+   "span_written": [
+    42,
+    52
+   ],
+   "type": "policy_number",
+   "value": "AV330F3636"
+  },
+  {
+   "span_spoken": [
+    135,
+    195
+   ],
+   "span_written": [
+    105,
+    122
+   ],
+   "type": "vin",
+   "value": "2T1YJCVF7R4642209"
+  }
+ ],
+ "template_id": "policy_change-01",
+ "text": "yeah, hi my policy number, let me grab it A V three three oh F three six three six and I'm adding, um, a car I just bought, the VIN is two T one Y J C V F seven R four six four double two oh nine I picked it up yesterday",
+ "utt_id": "da26ca7a664e",
+ "written": "Yeah, hi my policy number, let me grab it AV330F3636 and I'm adding, um, a car I just bought, the VIN is 2T1YJCVF7R4642209 I picked it up yesterday."
+}

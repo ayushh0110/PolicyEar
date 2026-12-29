@@ -1,0 +1,47 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 431,
+   "text": "yes"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 289,
+   "text": "the number on my red, white and blue card is two hotel alpha nine"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 375,
+   "text": "tango double four"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 846,
+   "text": "mike victor seven one"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "is that the number you wanted"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    49,
+    109
+   ],
+   "span_written": [
+    49,
+    62
+   ],
+   "type": "mbi",
+   "value": "2HA9T44MV71"
+  }
+ ],
+ "template_id": "medicare_intake-03",
+ "text": "yes the number on my red, white and blue card is two hotel alpha nine tango double four mike victor seven one is that the number you wanted",
+ "utt_id": "315ddab29ab7",
+ "written": "Yes the number on my red, white and blue card is 2HA9-T44-MV71 is that the number you wanted."
+}

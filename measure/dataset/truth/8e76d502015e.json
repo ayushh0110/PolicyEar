@@ -1,0 +1,69 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 397,
+   "text": "yeah, um, okay"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 361,
+   "text": "policy K P M"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 306,
+   "text": "two four oh"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 257,
+   "text": "five seven one eight"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 299,
+   "text": "and, um, I'd like to pay, uh"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 715,
+   "text": "nine hundred forty five dollars and fifty eight cents"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "whatever the minimum due is, I think that's it"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    22,
+    60
+   ],
+   "span_written": [
+    22,
+    32
+   ],
+   "type": "policy_number",
+   "value": "KPM2405718"
+  },
+  {
+   "span_spoken": [
+    90,
+    143
+   ],
+   "span_written": [
+    62,
+    69
+   ],
+   "type": "amount",
+   "value": "945.58"
+  }
+ ],
+ "template_id": "billing_payment-11",
+ "text": "yeah, um, okay policy K P M two four oh five seven one eight and, um, I'd like to pay, uh nine hundred forty five dollars and fifty eight cents whatever the minimum due is, I think that's it",
+ "utt_id": "8e76d502015e",
+ "written": "Yeah, um, okay policy KPM2405718 and, um, I'd like to pay, uh $945.58 whatever the minimum due is, I think that's it."
+}

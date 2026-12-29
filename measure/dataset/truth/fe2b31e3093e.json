@@ -1,0 +1,101 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 422,
+   "text": "um, yeah"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 338,
+   "text": "policy number R R Z"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 321,
+   "text": "nine one nine"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 287,
+   "text": "double three one nine"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 255,
+   "text": "and, I mean, we moved last month, so"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 291,
+   "text": "the garaging ZIP is now oh oh nine eight eight"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 336,
+   "text": "and the car we're adding, uh, the VIN is"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 389,
+   "text": "one N four R three"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 375,
+   "text": "K M W four six"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 791,
+   "text": "A zero nine seven seven seven one"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "sorry, I know that's a lot"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    23,
+    64
+   ],
+   "span_written": [
+    23,
+    33
+   ],
+   "type": "policy_number",
+   "value": "RRZ9193319"
+  },
+  {
+   "span_spoken": [
+    126,
+    148
+   ],
+   "span_written": [
+    95,
+    100
+   ],
+   "type": "zip",
+   "value": "00988"
+  },
+  {
+   "span_spoken": [
+    190,
+    257
+   ],
+   "span_written": [
+    142,
+    159
+   ],
+   "type": "vin",
+   "value": "1N4R3KMW46A097771"
+  }
+ ],
+ "template_id": "policy_change-08",
+ "text": "um, yeah policy number R R Z nine one nine double three one nine and, I mean, we moved last month, so the garaging ZIP is now oh oh nine eight eight and the car we're adding, uh, the VIN is one N four R three K M W four six A zero nine seven seven seven one sorry, I know that's a lot",
+ "utt_id": "fe2b31e3093e",
+ "written": "Um, yeah policy number RRZ9193319 and, I mean, we moved last month, so the garaging ZIP is now 00988 and the car we're adding, uh, the VIN is 1N4R3KMW46A097771 sorry, I know that's a lot."
+}

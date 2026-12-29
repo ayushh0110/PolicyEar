@@ -1,0 +1,79 @@
+{
+ "segments": [
+  {
+   "kind": "opener",
+   "pause_after_ms": 396,
+   "text": "well, yeah"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 357,
+   "text": "the VIN of the car I'm adding is two T one X nine"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 419,
+   "text": "five six four eight M"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 415,
+   "text": "W oh five one four oh oh"
+  },
+  {
+   "kind": "filler",
+   "pause_after_ms": 445,
+   "text": "um, and my policy, let me look, it's"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 338,
+   "text": "three one two"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 333,
+   "text": "two eight zero"
+  },
+  {
+   "kind": "slot",
+   "pause_after_ms": 851,
+   "text": "one nine six eight"
+  },
+  {
+   "kind": "closer",
+   "pause_after_ms": 0,
+   "text": "my son's going to be driving it"
+  }
+ ],
+ "slots": [
+  {
+   "span_spoken": [
+    44,
+    107
+   ],
+   "span_written": [
+    44,
+    61
+   ],
+   "type": "vin",
+   "value": "2T1X95648MW051400"
+  },
+  {
+   "span_spoken": [
+    145,
+    192
+   ],
+   "span_written": [
+    99,
+    109
+   ],
+   "type": "policy_number",
+   "value": "3122801968"
+  }
+ ],
+ "template_id": "policy_change-16",
+ "text": "well, yeah the VIN of the car I'm adding is two T one X nine five six four eight M W oh five one four oh oh um, and my policy, let me look, it's three one two two eight zero one nine six eight my son's going to be driving it",
+ "utt_id": "4f2208f3a7a2",
+ "written": "Well, yeah the VIN of the car I'm adding is 2T1X95648MW051400 um, and my policy, let me look, it's 3122801968 my son's going to be driving it."
+}
